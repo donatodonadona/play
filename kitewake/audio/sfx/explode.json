@@ -1,0 +1,128 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "小型の撃墜（約 0.9 秒）。鳴らす側が pitch -2〜2 で揺らす。4 層: 低い胴鳴り（正弦 95Hz が落ちる・歪み）+ 中域の破裂（粗い雑音を低域フィルタで閉じていく）+ 高域の「パッ」（白色雑音の一瞬、左右に開く）+ 水晶の砕け（硝子の打音 3 つを 15〜60ms の間にばらまく）。残響つき。変化 6 通り（砕けの高さ ±3 半音・時刻 ±20ms、破裂のフィルタ）と鳴らすたびの ±1 半音",
+  "layers": [
+    {
+      "wave": "sine",
+      "freq": 95,
+      "env": {
+        "attack": 0,
+        "sustain": 25,
+        "decay": 380,
+        "punch": 0.6,
+        "curve": 2.5
+      },
+      "slide": -70,
+      "drive": 0.45,
+      "gainDb": -4,
+      "send": 0.1,
+      "jitter": {
+        "semis": 1.5
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 16000,
+      "env": {
+        "attack": 0,
+        "sustain": 20,
+        "decay": 420,
+        "punch": 0.8,
+        "curve": 2
+      },
+      "lpf": {
+        "cutoff": 4400,
+        "sweep": -2.6,
+        "resonance": 0.25
+      },
+      "gainDb": -2,
+      "jitter": {
+        "semis": 2,
+        "cutoff": 0.3
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 0,
+        "sustain": 8,
+        "decay": 170,
+        "punch": 0.5,
+        "curve": 2.6
+      },
+      "hpf": {
+        "cutoff": 2600
+      },
+      "gainDb": -1,
+      "width": 7
+    },
+    {
+      "wave": "sine",
+      "freq": 3136,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 240,
+        "curve": 4
+      },
+      "at": 14,
+      "gainDb": -14,
+      "pan": -0.4,
+      "jitter": {
+        "semis": 3,
+        "ms": 20
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 4699,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 200,
+        "curve": 4
+      },
+      "at": 38,
+      "gainDb": -16,
+      "pan": 0.45,
+      "jitter": {
+        "semis": 3,
+        "ms": 25
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 2349,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 260,
+        "curve": 4
+      },
+      "at": 62,
+      "gainDb": -17,
+      "pan": 0.1,
+      "jitter": {
+        "semis": 3,
+        "ms": 30
+      }
+    }
+  ],
+  "volume": 0.503,
+  "reverb": {
+    "size": 0.72,
+    "damp": 0.45,
+    "mix": 0.26,
+    "predelay": 14,
+    "lowCut": 260
+  },
+  "variants": 6,
+  "vary": {
+    "pitch": 1
+  },
+  "priority": 65,
+  "maxInstances": 3,
+  "minIntervalMs": 30,
+  "saturate": 0.15
+}

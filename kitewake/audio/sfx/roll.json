@@ -1,0 +1,97 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "ローリング（約 0.65 秒）。風を切って回る「ヒュルン」: 帯域を絞った風の雑音を左 → 右に 2 本ずらして（回る向きの流れ）+ 翼の布がはためく音（低い雑音を 45ms で刻む）+ 風切りの笛（正弦が上がって下がる）",
+  "layers": [
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 60,
+        "sustain": 80,
+        "decay": 300,
+        "curve": 1.6
+      },
+      "lpf": {
+        "cutoff": 2600,
+        "sweep": 1.2
+      },
+      "hpf": {
+        "cutoff": 700
+      },
+      "pan": -0.75,
+      "gainDb": -4,
+      "jitter": {
+        "cutoff": 0.3
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 60,
+        "sustain": 80,
+        "decay": 300,
+        "curve": 1.6
+      },
+      "lpf": {
+        "cutoff": 3200,
+        "sweep": -1
+      },
+      "hpf": {
+        "cutoff": 700
+      },
+      "pan": 0.75,
+      "at": 140,
+      "gainDb": -4,
+      "jitter": {
+        "cutoff": 0.3
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 3000,
+      "env": {
+        "attack": 0,
+        "sustain": 300,
+        "decay": 120
+      },
+      "lpf": {
+        "cutoff": 900
+      },
+      "repeatMs": 45,
+      "gainDb": -12
+    },
+    {
+      "wave": "sine",
+      "freq": 900,
+      "env": {
+        "attack": 80,
+        "sustain": 120,
+        "decay": 260,
+        "curve": 1.5
+      },
+      "slide": 12,
+      "vibrato": {
+        "depth": 0.8,
+        "speed": 6
+      },
+      "gainDb": -17,
+      "pan": 0.2
+    }
+  ],
+  "volume": 0.579,
+  "reverb": {
+    "size": 0.55,
+    "damp": 0.5,
+    "mix": 0.18,
+    "predelay": 8,
+    "lowCut": 300
+  },
+  "variants": 4,
+  "vary": {
+    "pitch": 0.5
+  },
+  "priority": 50,
+  "maxInstances": 1,
+  "minIntervalMs": 120
+}

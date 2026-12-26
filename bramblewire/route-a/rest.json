@@ -1,0 +1,27 @@
+{
+  "frameWidth": 32,
+  "frameHeight": 48,
+  "anchor": [
+    16,
+    48
+  ],
+  "animations": {
+    "idle": {
+      "frames": [
+        0
+      ],
+      "fps": 1,
+      "loop": true
+    },
+    "active": {
+      "frames": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 8,
+      "loop": true
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "昇降機の起動（契約 4.2・10.7）。止まっていた台のモーターが回り始める: 低い鋸歯状波が上がる",
+  "wave": "saw",
+  "env": {
+    "attack": 25,
+    "sustain": 260,
+    "decay": 160
+  },
+  "freq": 70,
+  "slide": 26,
+  "vibrato": {
+    "depth": 0.3,
+    "speed": 18
+  },
+  "lpf": {
+    "cutoff": 900,
+    "sweep": 0.6
+  },
+  "volume": 0.42,
+  "priority": 45,
+  "maxInstances": 1,
+  "minIntervalMs": 200
+}

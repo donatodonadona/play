@@ -1,0 +1,95 @@
+{
+  "format": "gamekit-chip/1",
+  "title": "Bramblewire (Opening)",
+  "notes": "オープニングの曲（2026-11-04、games/pilot/opening/opening.json の台本と小節で合わせる）。80 BPM・4/4 で 1 小節 3 秒、カットの切替を小節線に置く。D マイナー。タイトル曲と a2 の主題（D-A-D'-C の上行と B♭-A-G-F の下行）を、冒頭は音価を倍にして遠くから、目覚めの後は title と同じ音価で歌わせ、そのままタイトル曲の頭（Dm）へ受け渡す。構成: I 乾いた土地（風と持続音、鐘がまばら）2 小節 → S 播く人（主題が遠くで）2 → H 植える手 2 → C 冠と星（鐘の分散和音が昇る）1 → G 調速機（拍ごとの刻みと D の保続）2 → F 眠り（下行、楽器が抜ける）2 → Q 継ぎ目（ほぼ無音）2 → W 火花・目覚め・伝票（鐘の目覚めの動機 → 主題）3 → E 結び（B♭ の上で A へ下りる半終止でタイトルへ）1 → Z 無音 3。60 秒。台本は 51 秒で終わり、最後の無音の小節はループの継ぎ目の保険（この曲はタイトルが替わりに鳴るまでの間だけ流す）。2026-11-05 3 周目: 台本を 63 → 51 秒に詰めたのに合わせ、I・S を 3 → 2 小節、C・E を 2 → 1 小節にした（主題の上行 D-A-D′-C と下行 B♭-A は残す）",
+  "tempo": 80,
+  "meter": [4, 4],
+  "master": { "volume": 0.24 },
+  "delay": { "beats": 0.75, "feedback": 0.42, "mix": 0.65, "damp": 0.6 },
+
+  "channels": [
+    { "id": "lead",  "kind": "pulse",    "inst": "lead",  "volume": 1.0, "pan": 0 },
+    { "id": "bell",  "kind": "wave",     "inst": "bell",  "volume": 1.0, "pan": 0.4 },
+    { "id": "pad",   "kind": "wave",     "inst": "pad",   "volume": 1.0, "pan": -0.35 },
+    { "id": "bass",  "kind": "triangle", "inst": "bass",  "volume": 1.0, "pan": 0 },
+    { "id": "kick",  "kind": "triangle", "inst": "tick",  "volume": 1.0, "pan": 0 },
+    { "id": "drums", "kind": "noise",    "inst": "hat",   "volume": 1.0, "pan": -0.15 }
+  ],
+
+  "instruments": {
+    "lead":  { "wave": "pulse", "dutySeq": [50, 50, 25], "env": { "a": 60, "d": 900, "s": 0.55, "r": 400 }, "volume": 0.4, "vibrato": { "depth": 22, "rate": 4.5, "delay": 380 }, "delay": 0.42 },
+    "bell":  { "wave": "wave", "table": [9, 12, 13, 12, 12, 12, 12, 11, 10, 9, 9, 11, 14, 15, 14, 10, 6, 3, 2, 3, 3, 3, 3, 4, 5, 6, 6, 4, 1, 0, 1, 5], "env": { "a": 1, "d": 1100, "s": 0, "r": 300 }, "volume": 0.34, "delay": 0.6 },
+    "pad":   { "wave": "wave", "table": [8, 9, 11, 12, 13, 14, 15, 15, 15, 15, 14, 13, 12, 11, 9, 8, 7, 6, 4, 3, 2, 1, 0, 0, 0, 0, 1, 2, 3, 4, 6, 7], "env": { "a": 700, "d": 1200, "s": 0.7, "r": 1200 }, "volume": 0.3, "arpSpeed": 9, "delay": 0.4 },
+    "bass":  { "wave": "triangle", "env": { "a": 30, "d": 0, "s": 1, "r": 300 }, "volume": 0.5, "volSteps": 0 },
+    "tick":  { "wave": "triangle", "sweep": { "semis": 24, "ms": 40 }, "env": { "a": 0, "d": 90, "s": 0, "r": 10 }, "volume": 0.42, "volSteps": 0 },
+    "hat":   { "wave": "noise", "noisePeriod": 0, "env": { "a": 0, "d": 30, "s": 0, "r": 5 }, "volume": 0.1 }
+  },
+
+  "kit": {
+    "K": { "inst": "tick", "note": "d2" },
+    "H": { "inst": "hat" }
+  },
+
+  "patterns": {
+    "PADm": "q8 {0 3 7} o3 d1 |",
+    "PADm7": "q8 {0 7} o3 d1 |",
+    "PBb": "q8 {0 4 7} o2 b-1 |",
+    "PC": "q8 {0 4 7} o3 c1 |",
+    "PAm": "q8 {0 3 7} o2 a1 |",
+    "PA": "q8 {0 7} o2 a1 |",
+    "PQ1": "q8 v9 {0 7} o2 d1 |",
+    "PQ2": "q6 v6 {0 7} o2 d2 r2 |",
+    "PW": "q8 v10 {0 7} o3 d1 |",
+    "R": "r1 |",
+
+    "BI": ["r2 o5 d4 a4 |", "o6 d2. r4 |"],
+    "BH": ["r1 |", "r2 o6 c4 e4 |"],
+    "BC": ["l8 o5 b- o6 d f b- o5 b- o6 d f b- |"],
+    "BG": ["r1 |", "r2. o5 a4 |"],
+    "BW": ["r4 o6 a4 r2 |", "o5 d4 a4 o6 d2 |", "r1 |"],
+
+    "LS": ["q7 o4 d2 a2 |", "o5 d4 c4 o4 b-4 a4 |"],
+    "LH": ["q7 o4 g2 c4 e4 |", "o4 a1 |"],
+    "LC": ["q8 o5 d1 |"],
+    "LF": ["q7 o5 d2 c2 |", "o4 b-2 a2 |"],
+    "LW": ["q7 o4 d4 a4 o5 d4. c8 |"],
+    "LE": ["q7 o4 b-4 g4 a2 |"],
+
+    "BS1": "q8 o2 d1 |",
+    "BB": "q8 o1 b-1 |",
+    "BCc": "q8 o2 c1 |",
+    "BA": "q8 o1 a1 |",
+    "BGo": "q6 l8 o2 d d a d d d a d |",
+    "BWh": "q7 o2 d4. d8 a4 d4 |",
+    "BBA": "q8 o1 b-2 a2 |",
+
+    "KT": "K4 K4 K4 K4 |",
+    "HW": "r8 H8 r8 H8 r8 H8 r8 H8 |"
+  },
+
+  "sections": [
+    { "name": "I", "bars": 2, "harmony": "Dm Dm",
+      "tracks": { "pad": "PADm*2", "bell": "BI", "bass": "BS1*2" } },
+    { "name": "S", "bars": 2, "harmony": "Dm Bb",
+      "tracks": { "lead": "LS", "pad": "PADm PBb", "bass": "BS1 BB" } },
+    { "name": "H", "bars": 2, "harmony": "C A",
+      "tracks": { "lead": "LH", "bell": "BH", "pad": "PC PA", "bass": "BCc BA" } },
+    { "name": "C", "bars": 1, "harmony": "Bb",
+      "tracks": { "lead": "LC", "bell": "BC", "pad": "PBb", "bass": "BB" } },
+    { "name": "G", "bars": 2, "harmony": "Dm Dm",
+      "tracks": { "pad": "PADm7*2", "bell": "BG", "bass": "BGo*2", "kick": "KT*2" } },
+    { "name": "F", "bars": 2, "harmony": "Bb A",
+      "tracks": { "lead": "LF", "pad": "PBb PA", "bass": "BB BA" } },
+    { "name": "Q", "bars": 2, "harmony": "Dm Dm",
+      "tracks": { "pad": "PQ1 PQ2" } },
+    { "name": "W", "bars": 3, "harmony": "Dm Dm Dm",
+      "tracks": { "bell": "BW", "pad": "PW PADm PADm", "lead": "_ _ LW", "bass": "_ BS1 BWh", "drums": "_ _ HW" } },
+    { "name": "E", "bars": 1, "harmony": "Bb",
+      "tracks": { "lead": "LE", "pad": "PBb", "bass": "BBA", "drums": "HW" } },
+    { "name": "Z", "bars": 3, "harmony": "Dm Dm Dm",
+      "tracks": { "pad": "R*3" } }
+  ],
+
+  "order": ["I", "S", "H", "C", "G", "F", "Q", "W", "E", "Z"],
+  "loop": "I"
+}

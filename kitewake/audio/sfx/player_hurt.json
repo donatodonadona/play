@@ -1,0 +1,110 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "自機の被弾の中・高域（約 0.45 秒。hurt_thud と同時に鳴る）。機体の金属が裂ける「ギャッ」: 歪ませた矩形が震えながら落ちる + 粗い雑音の擦れ（中域で閉じる）+ 電気の弾け（高域の雑音を 30ms で刻む）+ 金属の響き（非整数倍の正弦 2 つ）",
+  "layers": [
+    {
+      "wave": "square",
+      "freq": 700,
+      "env": {
+        "attack": 0,
+        "sustain": 40,
+        "decay": 300,
+        "punch": 0.7,
+        "curve": 1.8
+      },
+      "duty": 0.5,
+      "slide": -55,
+      "vibrato": {
+        "depth": 1.2,
+        "speed": 28
+      },
+      "drive": 0.5,
+      "lpf": {
+        "cutoff": 3800
+      },
+      "gainDb": -3
+    },
+    {
+      "wave": "noise",
+      "freq": 16000,
+      "env": {
+        "attack": 0,
+        "sustain": 30,
+        "decay": 280,
+        "punch": 0.7,
+        "curve": 2
+      },
+      "lpf": {
+        "cutoff": 4200,
+        "sweep": -2.2
+      },
+      "hpf": {
+        "cutoff": 400
+      },
+      "gainDb": -4,
+      "jitter": {
+        "cutoff": 0.3
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 0,
+        "sustain": 120,
+        "decay": 60
+      },
+      "hpf": {
+        "cutoff": 3000
+      },
+      "repeatMs": 30,
+      "gainDb": -11,
+      "width": 6
+    },
+    {
+      "wave": "sine",
+      "freq": 1240,
+      "env": {
+        "attack": 0,
+        "sustain": 4,
+        "decay": 360,
+        "curve": 3
+      },
+      "gainDb": -14,
+      "pan": -0.3,
+      "jitter": {
+        "semis": 1
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 1735,
+      "env": {
+        "attack": 0,
+        "sustain": 4,
+        "decay": 300,
+        "curve": 3
+      },
+      "gainDb": -16,
+      "pan": 0.3,
+      "jitter": {
+        "semis": 1
+      }
+    }
+  ],
+  "volume": 0.452,
+  "reverb": {
+    "size": 0.55,
+    "damp": 0.5,
+    "mix": 0.18,
+    "predelay": 8,
+    "lowCut": 300
+  },
+  "variants": 4,
+  "vary": {
+    "pitch": 0.4
+  },
+  "priority": 90,
+  "maxInstances": 1,
+  "minIntervalMs": 100
+}

@@ -1,0 +1,201 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "ボス接近の警報（約 1.7 秒）。遠い霧笛のような低い金管「ブォーン」を 2 回: のこぎり波 3 本（A2 と少しずらした A2、1 オクターブ上）が共鳴つきのフィルタを開いて閉じる + 下の矩形 A1 + 頭の雑音の息。灯台の霧笛に寄せた（世界観の音）",
+  "layers": [
+    {
+      "wave": "saw",
+      "freq": 110,
+      "env": {
+        "attack": 40,
+        "sustain": 420,
+        "decay": 260,
+        "curve": 1.6
+      },
+      "lpf": {
+        "cutoff": 500,
+        "sweep": 1.2,
+        "resonance": 0.45
+      },
+      "drive": 0.25,
+      "gainDb": -4,
+      "pan": -0.3,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "saw",
+      "freq": 110.9,
+      "env": {
+        "attack": 40,
+        "sustain": 420,
+        "decay": 260,
+        "curve": 1.6
+      },
+      "lpf": {
+        "cutoff": 500,
+        "sweep": 1.2,
+        "resonance": 0.45
+      },
+      "drive": 0.25,
+      "gainDb": -4,
+      "pan": 0.3,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "saw",
+      "freq": 220,
+      "env": {
+        "attack": 40,
+        "sustain": 420,
+        "decay": 260,
+        "curve": 1.6
+      },
+      "lpf": {
+        "cutoff": 500,
+        "sweep": 1.2,
+        "resonance": 0.45
+      },
+      "drive": 0.25,
+      "gainDb": -10,
+      "pan": 0,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "saw",
+      "freq": 110,
+      "env": {
+        "attack": 40,
+        "sustain": 420,
+        "decay": 380,
+        "curve": 1.6
+      },
+      "lpf": {
+        "cutoff": 500,
+        "sweep": 1.2,
+        "resonance": 0.45
+      },
+      "drive": 0.25,
+      "at": 820,
+      "gainDb": -4,
+      "pan": -0.3,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "saw",
+      "freq": 110.9,
+      "env": {
+        "attack": 40,
+        "sustain": 420,
+        "decay": 380,
+        "curve": 1.6
+      },
+      "lpf": {
+        "cutoff": 500,
+        "sweep": 1.2,
+        "resonance": 0.45
+      },
+      "drive": 0.25,
+      "at": 820,
+      "gainDb": -4,
+      "pan": 0.3,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "saw",
+      "freq": 220,
+      "env": {
+        "attack": 40,
+        "sustain": 420,
+        "decay": 380,
+        "curve": 1.6
+      },
+      "lpf": {
+        "cutoff": 500,
+        "sweep": 1.2,
+        "resonance": 0.45
+      },
+      "drive": 0.25,
+      "at": 820,
+      "gainDb": -10,
+      "pan": 0,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "square",
+      "freq": 55,
+      "env": {
+        "attack": 40,
+        "sustain": 420,
+        "decay": 260
+      },
+      "duty": 0.5,
+      "lpf": {
+        "cutoff": 300
+      },
+      "gainDb": -8,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "square",
+      "freq": 55,
+      "env": {
+        "attack": 40,
+        "sustain": 420,
+        "decay": 380
+      },
+      "duty": 0.5,
+      "lpf": {
+        "cutoff": 300
+      },
+      "at": 820,
+      "gainDb": -8,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 30,
+        "sustain": 60,
+        "decay": 200
+      },
+      "lpf": {
+        "cutoff": 1500
+      },
+      "hpf": {
+        "cutoff": 300
+      },
+      "gainDb": -16
+    }
+  ],
+  "volume": 0.325,
+  "reverb": {
+    "size": 0.86,
+    "damp": 0.4,
+    "mix": 0.34,
+    "predelay": 22,
+    "lowCut": 220
+  },
+  "variants": 1,
+  "vary": {
+    "pitch": 0
+  },
+  "priority": 80,
+  "maxInstances": 1,
+  "minIntervalMs": 1000
+}

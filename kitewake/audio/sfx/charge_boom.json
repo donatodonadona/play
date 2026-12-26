@@ -1,0 +1,124 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "溜め弾の炸裂（約 1.1 秒）。小型の爆発より重く、灯の光が弾ける明るさを足す: 低い胴鳴り（正弦 75Hz）+ 中域の破裂（雑音のフィルタを閉じる）+ 高域の噴き出し + 光の和音のきらめき（正弦の A・E・A の 3 音が速く減衰）+ 残響",
+  "layers": [
+    {
+      "wave": "sine",
+      "freq": 75,
+      "env": {
+        "attack": 0,
+        "sustain": 40,
+        "decay": 520,
+        "punch": 0.7,
+        "curve": 2.3
+      },
+      "slide": -50,
+      "drive": 0.5,
+      "gainDb": -4,
+      "send": 0.1,
+      "jitter": {
+        "semis": 1
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 12000,
+      "env": {
+        "attack": 0,
+        "sustain": 30,
+        "decay": 560,
+        "punch": 0.8,
+        "curve": 2
+      },
+      "lpf": {
+        "cutoff": 3000,
+        "sweep": -2.2,
+        "resonance": 0.3
+      },
+      "gainDb": -2,
+      "jitter": {
+        "semis": 2,
+        "cutoff": 0.25
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 0,
+        "sustain": 10,
+        "decay": 200,
+        "punch": 0.5,
+        "curve": 2.6
+      },
+      "hpf": {
+        "cutoff": 2400
+      },
+      "gainDb": -1,
+      "width": 8
+    },
+    {
+      "wave": "sine",
+      "freq": 1760,
+      "env": {
+        "attack": 0,
+        "sustain": 4,
+        "decay": 420,
+        "curve": 3
+      },
+      "at": 8,
+      "gainDb": -13,
+      "pan": -0.3,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 2637,
+      "env": {
+        "attack": 0,
+        "sustain": 4,
+        "decay": 380,
+        "curve": 3
+      },
+      "at": 20,
+      "gainDb": -15,
+      "pan": 0.3,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 3520,
+      "env": {
+        "attack": 0,
+        "sustain": 4,
+        "decay": 300,
+        "curve": 3
+      },
+      "at": 32,
+      "gainDb": -17,
+      "jitter": {
+        "semis": 0
+      }
+    }
+  ],
+  "volume": 0.64,
+  "reverb": {
+    "size": 0.86,
+    "damp": 0.4,
+    "mix": 0.34,
+    "predelay": 22,
+    "lowCut": 220
+  },
+  "variants": 4,
+  "vary": {
+    "pitch": 0.6
+  },
+  "priority": 75,
+  "maxInstances": 2,
+  "minIntervalMs": 60,
+  "saturate": 0.15
+}

@@ -1,0 +1,24 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "花が咲く（契約 4.2・10.5）。柔らかい「ポワン」: 正弦波が上がり、80ms で 5 度上へ開く",
+  "wave": "sine",
+  "env": {
+    "attack": 6,
+    "sustain": 70,
+    "decay": 220
+  },
+  "freq": 440,
+  "slide": 18,
+  "arp": {
+    "semis": 7,
+    "ms": 80
+  },
+  "vibrato": {
+    "depth": 0.3,
+    "speed": 12
+  },
+  "volume": 0.36,
+  "priority": 50,
+  "maxInstances": 1,
+  "minIntervalMs": 80
+}

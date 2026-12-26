@@ -1,0 +1,10 @@
+Bramblewire / Kitewake
+======================
+
+Game, art, music and sound: made by the developer. All rights reserved.
+
+Third-party software and fonts
+------------------------------
+Phaser 3 - MIT Licence (licences/phaser-LICENSE.txt)
+three.js - MIT Licence (licences/three-LICENSE.txt)
+DotGothic16 Regular - SIL Open Font License 1.1 (licences/DotGothic16-OFL.txt)

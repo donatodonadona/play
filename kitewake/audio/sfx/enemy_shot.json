@@ -1,0 +1,91 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "敵が弾を撃った（約 0.3 秒）。鳴らす側が pitch -2〜0 で揺らす。水晶が光を吐く「ヒュン」: FM 風の正弦の下降（2 本を少しずらす）+ 硝子の打音の頭 + 小さな雑音の息。自機の射撃（矩形）と音色で分ける",
+  "layers": [
+    {
+      "wave": "sine",
+      "freq": 1200,
+      "env": {
+        "attack": 0,
+        "sustain": 20,
+        "decay": 220,
+        "curve": 2
+      },
+      "slide": -30,
+      "vibrato": {
+        "depth": 0.6,
+        "speed": 40
+      },
+      "gainDb": -4,
+      "jitter": {
+        "semis": 0.8
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 1212,
+      "env": {
+        "attack": 0,
+        "sustain": 20,
+        "decay": 220,
+        "curve": 2
+      },
+      "slide": -30,
+      "vibrato": {
+        "depth": 0.6,
+        "speed": 37
+      },
+      "gainDb": -6,
+      "pan": 0.4,
+      "jitter": {
+        "semis": 0.8
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 3300,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 90,
+        "curve": 3
+      },
+      "gainDb": -12,
+      "jitter": {
+        "semis": 1
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 0,
+        "sustain": 10,
+        "decay": 80,
+        "curve": 2
+      },
+      "hpf": {
+        "cutoff": 2500
+      },
+      "lpf": {
+        "cutoff": 8000
+      },
+      "gainDb": -16
+    }
+  ],
+  "volume": 0.454,
+  "reverb": {
+    "size": 0.55,
+    "damp": 0.5,
+    "mix": 0.18,
+    "predelay": 8,
+    "lowCut": 300
+  },
+  "variants": 4,
+  "vary": {
+    "pitch": 0.4
+  },
+  "priority": 30,
+  "maxInstances": 3,
+  "minIntervalMs": 40
+}

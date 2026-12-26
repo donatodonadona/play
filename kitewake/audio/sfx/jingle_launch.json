@@ -1,0 +1,439 @@
+{
+ "format": "gamekit-chip/1",
+ "title": "Kite Flight, launch",
+ "notes": "発進のジングル（約 3.1 秒 + 余韻。灯台の岬から凧が風に乗る場面）。ステージ曲と同じ A ミクソリディアン・156 BPM で、ステージ曲のイントロ 2 小節（G → A）と同時に始まり、同じ和音の上に乗る。管弦楽の短いファンファーレ: トランペットが 8 分 3 連の D-G-B から高い D へ、ホルンが和音を支え、金管の刻み・弦の和音・ハープの駆け上がり・ティンパニの連打で溜め、2 小節目で E-A-C# の 3 連から高い E へ抜けてシンバルと大太鼓（♭VII → I）。BGM は止めず、鳴っている間だけ -5 dB 下げる",
+ "tempo": 156,
+ "meter": [
+  4,
+  4
+ ],
+ "master": {
+  "volume": 0.215
+ },
+ "delay": {
+  "beats": 0.5,
+  "feedback": 0.25,
+  "mix": 0.25,
+  "damp": 0.6
+ },
+ "reverb": {
+  "size": 0.86,
+  "damp": 0.4,
+  "mix": 0.36,
+  "predelay": 20,
+  "lowCut": 220
+ },
+ "sfx": {
+  "priority": 90,
+  "maxInstances": 1,
+  "minIntervalMs": 1000,
+  "duckDb": -5
+ },
+ "channels": [
+  {
+   "id": "lead",
+   "kind": "saw",
+   "inst": "trumpet",
+   "volume": 0.95,
+   "pan": 0
+  },
+  {
+   "id": "horn",
+   "kind": "square",
+   "inst": "horn",
+   "volume": 0.85,
+   "pan": -0.3
+  },
+  {
+   "id": "brass",
+   "kind": "saw",
+   "inst": "brass",
+   "volume": 0.8,
+   "pan": 0.25
+  },
+  {
+   "id": "strings",
+   "kind": "saw",
+   "inst": "strings",
+   "volume": 0.85,
+   "pan": 0
+  },
+  {
+   "id": "harp",
+   "kind": "sine",
+   "inst": "harp",
+   "volume": 0.8,
+   "pan": -0.4
+  },
+  {
+   "id": "timp",
+   "kind": "sine",
+   "inst": "timp",
+   "volume": 0.6,
+   "pan": -0.1
+  },
+  {
+   "id": "snare",
+   "kind": "sine",
+   "inst": "snare",
+   "volume": 0.45,
+   "pan": 0.1
+  },
+  {
+   "id": "bd",
+   "kind": "sine",
+   "inst": "bd",
+   "volume": 0.6,
+   "pan": 0
+  },
+  {
+   "id": "cym",
+   "kind": "white",
+   "inst": "crash",
+   "volume": 0.8,
+   "pan": 0.3
+  }
+ ],
+ "instruments": {
+  "trumpet": {
+   "wave": "saw",
+   "unison": {
+    "voices": 2,
+    "detune": 7,
+    "spread": 0.2
+   },
+   "filter": {
+    "cutoff": 1600,
+    "q": 1,
+    "env": 1.3,
+    "attack": 30,
+    "decay": 320,
+    "sustain": 0.55,
+    "keytrack": 0.7
+   },
+   "env": {
+    "a": 22,
+    "d": 220,
+    "s": 0.82,
+    "r": 140
+   },
+   "vibrato": {
+    "depth": 16,
+    "rate": 5.4,
+    "delay": 320
+   },
+   "delay": 0.12,
+   "reverb": 0.32,
+   "volume": 0.5
+  },
+  "horn": {
+   "wave": "square",
+   "duty": 45,
+   "unison": {
+    "voices": 2,
+    "detune": 5,
+    "spread": 0.35
+   },
+   "filter": {
+    "cutoff": 650,
+    "q": 0.8,
+    "env": 1.1,
+    "attack": 90,
+    "decay": 420,
+    "sustain": 0.6,
+    "keytrack": 0.5
+   },
+   "env": {
+    "a": 55,
+    "d": 200,
+    "s": 0.9,
+    "r": 220
+   },
+   "vibrato": {
+    "depth": 8,
+    "rate": 4.8,
+    "delay": 400
+   },
+   "reverb": 0.48,
+   "volume": 0.46
+  },
+  "brass": {
+   "wave": "saw",
+   "chord": true,
+   "unison": {
+    "voices": 2,
+    "detune": 10,
+    "spread": 0.5
+   },
+   "filter": {
+    "cutoff": 650,
+    "q": 0.9,
+    "env": 2,
+    "attack": 40,
+    "decay": 340,
+    "sustain": 0.45,
+    "keytrack": 0.6
+   },
+   "env": {
+    "a": 22,
+    "d": 260,
+    "s": 0.75,
+    "r": 150
+   },
+   "reverb": 0.36,
+   "volume": 0.4
+  },
+  "brass_long": {
+   "wave": "saw",
+   "chord": true,
+   "unison": {
+    "voices": 2,
+    "detune": 10,
+    "spread": 0.5
+   },
+   "filter": {
+    "cutoff": 600,
+    "q": 0.9,
+    "env": 1.6,
+    "attack": 220,
+    "decay": 700,
+    "sustain": 0.55,
+    "keytrack": 0.6
+   },
+   "env": {
+    "a": 120,
+    "d": 300,
+    "s": 0.85,
+    "r": 320
+   },
+   "reverb": 0.4,
+   "volume": 0.4
+  },
+  "strings": {
+   "wave": "saw",
+   "chord": true,
+   "unison": {
+    "voices": 2,
+    "detune": 16,
+    "spread": 0.9
+   },
+   "filter": {
+    "cutoff": 3400,
+    "q": 0.6,
+    "keytrack": 0.4
+   },
+   "env": {
+    "a": 260,
+    "d": 0,
+    "s": 1,
+    "r": 650
+   },
+   "vibrato": {
+    "depth": 8,
+    "rate": 5.2,
+    "delay": 260
+   },
+   "reverb": 0.55,
+   "volume": 0.3
+  },
+  "harp": {
+   "wave": "sine",
+   "fm": {
+    "ratio": 1,
+    "index": 2.4,
+    "decay": 90,
+    "sustain": 0.12
+   },
+   "env": {
+    "a": 1,
+    "d": 1300,
+    "s": 0,
+    "r": 500
+   },
+   "delay": 0.14,
+   "reverb": 0.45,
+   "volume": 0.38
+  },
+  "timp": {
+   "wave": "sine",
+   "sweep": {
+    "semis": 2.5,
+    "ms": 50
+   },
+   "noiseMix": 0.07,
+   "drive": 0.12,
+   "env": {
+    "a": 1,
+    "d": 1000,
+    "s": 0,
+    "r": 250
+   },
+   "reverb": 0.42,
+   "volume": 0.85
+  },
+  "timp_roll": {
+   "wave": "sine",
+   "sweep": {
+    "semis": 1.5,
+    "ms": 30
+   },
+   "noiseMix": 0.07,
+   "drive": 0.1,
+   "env": {
+    "a": 1,
+    "d": 260,
+    "s": 0,
+    "r": 80
+   },
+   "reverb": 0.42,
+   "volume": 0.6
+  },
+  "snare": {
+   "wave": "sine",
+   "sweep": {
+    "semis": 6,
+    "ms": 18
+   },
+   "noiseMix": 0.72,
+   "filter": {
+    "cutoff": 6500,
+    "q": 0.7
+   },
+   "env": {
+    "a": 0,
+    "d": 170,
+    "s": 0,
+    "r": 25
+   },
+   "reverb": 0.32,
+   "volume": 0.9
+  },
+  "bd": {
+   "wave": "sine",
+   "sweep": {
+    "semis": 14,
+    "ms": 55
+   },
+   "drive": 0.3,
+   "noiseMix": 0.04,
+   "env": {
+    "a": 0,
+    "d": 520,
+    "s": 0,
+    "r": 60
+   },
+   "reverb": 0.3,
+   "volume": 1
+  },
+  "crash": {
+   "wave": "white",
+   "filter": {
+    "type": "hp",
+    "cutoff": 3400,
+    "q": 0.5
+   },
+   "env": {
+    "a": 0,
+    "d": 1900,
+    "s": 0,
+    "r": 400
+   },
+   "reverb": 0.35,
+   "volume": 0.5
+  },
+  "swell": {
+   "wave": "white",
+   "filter": {
+    "type": "hp",
+    "cutoff": 3000,
+    "q": 0.5
+   },
+   "env": {
+    "a": 1500,
+    "d": 0,
+    "s": 1,
+    "r": 80
+   },
+   "reverb": 0.45,
+   "volume": 0.17
+  }
+ },
+ "kit": {
+  "K": {
+   "inst": "bd",
+   "note": "a1"
+  },
+  "S": {
+   "inst": "snare",
+   "note": "g3"
+  },
+  "C": {
+   "inst": "crash",
+   "note": "c6"
+  },
+  "W": {
+   "inst": "swell",
+   "note": "c6"
+  }
+ },
+ "patterns": {
+  "lead": [
+   "q7 o4 d12 g12 b12 o5 d4 r8 o4 b8 o5 d8 g8 |",
+   "o5 e12 a12 o6 c+12 q8 e2. |"
+  ],
+  "horn": [
+   "q6 o4 b4 b4 r8 g8 b8 o5 d8 |",
+   "q8 o5 c+1 |"
+  ],
+  "brass": [
+   "o3 {0 4 7 12} g4. g8 r8 g8 g4 |",
+   "@brass_long o3 {0 4 7 12} a1 |"
+  ],
+  "strings": [
+   "o3 {0 4 7 12} g1 |",
+   "o3 {0 4 7 12} a1 |"
+  ],
+  "harp": [
+   "o4 l16 g b o5 d g b o6 d g b r2 |",
+   "o4 l16 a o5 c+ e a o6 c+ e a e r2 |"
+  ],
+  "timp": [
+   "@timp_roll o2 l16 g g g g g g g g g g g g g g g g |",
+   "@timp o2 a2. r4 |"
+  ],
+  "snare": [
+   "S12 S12 S12 r4 S16 S16 S16 S16 S8 S8 |",
+   "S4 r2. |"
+  ],
+  "bd": [
+   "r1 |",
+   "K2 r2 |"
+  ],
+  "cym": [
+   "W1 |",
+   "C2 r2 |"
+  ]
+ },
+ "sections": [
+  {
+   "name": "J",
+   "bars": 2,
+   "harmony": "G A",
+   "tracks": {
+    "lead": "lead",
+    "horn": "horn",
+    "brass": "brass",
+    "strings": "strings",
+    "harp": "harp",
+    "timp": "timp",
+    "snare": "snare",
+    "bd": "bd",
+    "cym": "cym"
+   }
+  }
+ ],
+ "order": [
+  "J"
+ ],
+ "loop": null
+}

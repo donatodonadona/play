@@ -1,0 +1,11 @@
+{
+  "format": "gamekit-sfx/1",
+  "wave": "triangle",
+  "env": { "attack": 0, "sustain": 18, "punch": 0.3, "decay": 60 },
+  "freq": 200,
+  "slide": 220,
+  "volume": 0.22,
+  "priority": 25,
+  "maxInstances": 1,
+  "minIntervalMs": 120
+}

@@ -1,0 +1,132 @@
+{
+  "format": "gamekit-chip/1",
+  "title": "Pick",
+  "notes": "小さな取得のジングル（契約 4.2。押し葉・屑鉄）。F 長調、180 BPM、2/4 × 1 小節。C-F-A と上がって高い C で鳴らし切る 4 音。大きな取得と同じ F の和音（同じ家族）で、短く・低音なし。BGM を -6 dB だけ下げる。",
+  "tempo": 180,
+  "meter": [
+    2,
+    4
+  ],
+  "master": {
+    "volume": 0.3
+  },
+  "delay": {
+    "beats": 0.25,
+    "feedback": 0.3,
+    "mix": 0.4,
+    "damp": 0.6
+  },
+  "sfx": {
+    "priority": 80,
+    "maxInstances": 1,
+    "minIntervalMs": 150,
+    "duckDb": -6
+  },
+  "channels": [
+    {
+      "id": "lead",
+      "kind": "pulse",
+      "inst": "lead",
+      "volume": 1.0,
+      "pan": 0
+    },
+    {
+      "id": "harm",
+      "kind": "pulse",
+      "inst": "harm",
+      "volume": 1.0,
+      "pan": 0.3
+    }
+  ],
+  "instruments": {
+    "lead": {
+      "wave": "pulse",
+      "dutySeq": [
+        50,
+        50,
+        25
+      ],
+      "env": {
+        "a": 1,
+        "d": 220,
+        "s": 0.55,
+        "r": 100
+      },
+      "volume": 0.42,
+      "vibrato": {
+        "depth": 22,
+        "rate": 6,
+        "delay": 160
+      },
+      "delay": 0.2
+    },
+    "harm": {
+      "wave": "pulse",
+      "duty": 25,
+      "env": {
+        "a": 1,
+        "d": 220,
+        "s": 0.45,
+        "r": 100
+      },
+      "volume": 0.26,
+      "delay": 0.15
+    },
+    "fade": {
+      "wave": "pulse",
+      "dutySeq": [
+        50,
+        50,
+        25
+      ],
+      "env": {
+        "a": 1,
+        "d": 700,
+        "s": 0.0,
+        "r": 200
+      },
+      "volume": 0.42,
+      "vibrato": {
+        "depth": 22,
+        "rate": 6,
+        "delay": 160
+      },
+      "delay": 0.3
+    },
+    "fadeH": {
+      "wave": "pulse",
+      "duty": 25,
+      "env": {
+        "a": 1,
+        "d": 700,
+        "s": 0.0,
+        "r": 200
+      },
+      "volume": 0.26,
+      "delay": 0.2
+    }
+  },
+  "patterns": {
+    "L": [
+      "q7 o6 c16 f16 a8 q8 @fade o7 c4 |"
+    ],
+    "H": [
+      "q7 o5 a16 o6 c16 f8 q8 @fadeH a4 |"
+    ]
+  },
+  "sections": [
+    {
+      "name": "J",
+      "bars": 1,
+      "harmony": "F",
+      "tracks": {
+        "lead": "L",
+        "harm": "H"
+      }
+    }
+  ],
+  "order": [
+    "J"
+  ],
+  "loop": null
+}

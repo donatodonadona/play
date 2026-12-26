@@ -1,0 +1,15 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "ため始め〜満タン手前まで（約 0.67 秒 = 54-14 フレーム）上がり続ける音。途中で離すと stopSfx で切る",
+  "wave": "square",
+  "duty": 0.125,
+  "dutySweep": 0.4,
+  "env": { "attack": 60, "sustain": 560, "decay": 60 },
+  "freq": 220,
+  "slide": 30,
+  "vibrato": { "depth": 0.4, "speed": 18 },
+  "lpf": { "cutoff": 2800, "resonance": 0.3 },
+  "volume": 0.13,
+  "priority": 35,
+  "maxInstances": 1
+}

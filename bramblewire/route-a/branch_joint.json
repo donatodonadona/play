@@ -1,0 +1,54 @@
+{
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "anchor": [
+    8,
+    8
+  ],
+  "animations": {
+    "open": {
+      "frames": [
+        0
+      ],
+      "fps": 1,
+      "loop": true
+    },
+    "spliced": {
+      "frames": [
+        1,
+        2,
+        3
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "overgrown": {
+      "frames": [
+        4,
+        5
+      ],
+      "fps": 3,
+      "loop": true
+    },
+    "to_spliced": {
+      "frames": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "fps": 8,
+      "loop": false
+    },
+    "to_overgrown": {
+      "frames": [
+        10,
+        11,
+        12,
+        4
+      ],
+      "fps": 8,
+      "loop": false
+    }
+  }
+}

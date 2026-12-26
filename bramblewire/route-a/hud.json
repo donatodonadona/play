@@ -1,0 +1,80 @@
+{
+  "frameWidth": 8,
+  "frameHeight": 8,
+  "anchor": [
+    0,
+    0
+  ],
+  "panelCols": 7,
+  "gauge": [
+    7,
+    12,
+    40,
+    3
+  ],
+  "animations": {
+    "hp_full": {
+      "frames": [
+        0
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "hp_empty": {
+      "frames": [
+        1
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "panel": {
+      "frames": [
+        2,
+        3,
+        4,
+        5,
+        5,
+        5,
+        6,
+        7,
+        8,
+        8,
+        8,
+        8,
+        9,
+        10
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "gauge_fill": {
+      "frames": [
+        11
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "gauge_full": {
+      "frames": [
+        12,
+        13
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "weapon_rivet": {
+      "frames": [
+        14
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "weapon_seed": {
+      "frames": [
+        15
+      ],
+      "fps": 1,
+      "loop": false
+    }
+  }
+}

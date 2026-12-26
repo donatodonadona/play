@@ -1,0 +1,1209 @@
+{
+  "tileSize": 16,
+  "tiles": {
+    "ground_top": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "ground_fill": [
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    "ground_top_left": [
+      0,
+      2
+    ],
+    "ground_top_right": [
+      1,
+      2
+    ],
+    "ground_left": [
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "ground_right": [
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        2
+      ]
+    ],
+    "ground_bottom": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "ground_bottom_left": [
+      3,
+      3
+    ],
+    "ground_bottom_right": [
+      4,
+      3
+    ],
+    "platform": [
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        7,
+        3
+      ]
+    ],
+    "trunk": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "trunk_clamp": [
+      3,
+      4
+    ],
+    "trunk_insulator": [
+      4,
+      4
+    ],
+    "trunk_dormant": [
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        7,
+        4
+      ]
+    ],
+    "trunk_powered": [
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "trunk_insulator_powered": [
+      3,
+      5
+    ],
+    "moss_soil": [
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        5
+      ]
+    ],
+    "moss_soil_fill": [
+      6,
+      5
+    ],
+    "bramble_wall": [
+      [
+        7,
+        5
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "bramble_bridge": [
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        6
+      ]
+    ],
+    "catwalk": [
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "wire_h": [
+      5,
+      6
+    ],
+    "wire_h_lit": [
+      6,
+      6
+    ],
+    "wire_h_lit2": [
+      7,
+      6
+    ],
+    "wire_v": [
+      0,
+      7
+    ],
+    "wire_v_lit": [
+      1,
+      7
+    ],
+    "wire_v_lit2": [
+      2,
+      7
+    ],
+    "wire_bend_ld": [
+      3,
+      7
+    ],
+    "wire_bend_ld_lit": [
+      4,
+      7
+    ],
+    "wire_bend_ld_lit2": [
+      5,
+      7
+    ],
+    "wire_bend_lu": [
+      6,
+      7
+    ],
+    "wire_bend_lu_lit": [
+      7,
+      7
+    ],
+    "wire_bend_lu_lit2": [
+      0,
+      8
+    ],
+    "wire_bend_rd": [
+      1,
+      8
+    ],
+    "wire_bend_rd_lit": [
+      2,
+      8
+    ],
+    "wire_bend_rd_lit2": [
+      3,
+      8
+    ],
+    "wire_bend_ru": [
+      4,
+      8
+    ],
+    "wire_bend_ru_lit": [
+      5,
+      8
+    ],
+    "wire_bend_ru_lit2": [
+      6,
+      8
+    ],
+    "wire_end_l": [
+      7,
+      8
+    ],
+    "wire_end_l_lit": [
+      0,
+      9
+    ],
+    "wire_end_l_lit2": [
+      1,
+      9
+    ],
+    "wire_end_r": [
+      2,
+      9
+    ],
+    "wire_end_r_lit": [
+      3,
+      9
+    ],
+    "wire_end_r_lit2": [
+      4,
+      9
+    ],
+    "wire_end_u": [
+      5,
+      9
+    ],
+    "wire_end_u_lit": [
+      6,
+      9
+    ],
+    "wire_end_u_lit2": [
+      7,
+      9
+    ],
+    "wire_end_d": [
+      0,
+      10
+    ],
+    "wire_end_d_lit": [
+      1,
+      10
+    ],
+    "wire_end_d_lit2": [
+      2,
+      10
+    ],
+    "wire_tee_u": [
+      3,
+      10
+    ],
+    "wire_tee_u_lit": [
+      4,
+      10
+    ],
+    "wire_tee_u_lit2": [
+      5,
+      10
+    ],
+    "wire_tee_d": [
+      6,
+      10
+    ],
+    "wire_tee_d_lit": [
+      7,
+      10
+    ],
+    "wire_tee_d_lit2": [
+      0,
+      11
+    ],
+    "wire_tee_l": [
+      1,
+      11
+    ],
+    "wire_tee_l_lit": [
+      2,
+      11
+    ],
+    "wire_tee_l_lit2": [
+      3,
+      11
+    ],
+    "wire_tee_r": [
+      4,
+      11
+    ],
+    "wire_tee_r_lit": [
+      5,
+      11
+    ],
+    "wire_tee_r_lit2": [
+      6,
+      11
+    ],
+    "wire_bramble_h": [
+      [
+        7,
+        11
+      ],
+      [
+        0,
+        12
+      ]
+    ],
+    "wire_bramble_v": [
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        12
+      ]
+    ],
+    "rail": [
+      3,
+      12
+    ],
+    "rail_warn": [
+      4,
+      12
+    ],
+    "rail_powered": [
+      5,
+      12
+    ],
+    "rail_powered2": [
+      6,
+      12
+    ],
+    "rail_spark": [
+      7,
+      12
+    ],
+    "rail_spark2": [
+      0,
+      13
+    ],
+    "rail_dormant": [
+      1,
+      13
+    ],
+    "lift_rail_v": [
+      2,
+      13
+    ],
+    "lift_rail_h": [
+      3,
+      13
+    ],
+    "lift_rail_end_u": [
+      4,
+      13
+    ],
+    "lift_rail_end_d": [
+      5,
+      13
+    ],
+    "lift_rail_end_l": [
+      6,
+      13
+    ],
+    "lift_rail_end_r": [
+      7,
+      13
+    ],
+    "lift_rail_mark_v": [
+      0,
+      14
+    ],
+    "lift_rail_mark_h": [
+      1,
+      14
+    ],
+    "brass_block": [
+      2,
+      14
+    ],
+    "cis_tank": [
+      [
+        0,
+        20
+      ],
+      [
+        1,
+        20
+      ],
+      [
+        3,
+        20
+      ],
+      [
+        4,
+        20
+      ]
+    ],
+    "cis_tank_top": [
+      [
+        6,
+        20
+      ],
+      [
+        7,
+        20
+      ]
+    ],
+    "cis_tank_bottom": [
+      4,
+      25
+    ],
+    "cis_waterline": [
+      [
+        4,
+        26
+      ],
+      [
+        4,
+        27
+      ]
+    ],
+    "cis_rivet_plate": [
+      [
+        4,
+        28
+      ],
+      [
+        4,
+        29
+      ]
+    ],
+    "cis_stone": [
+      [
+        5,
+        34
+      ],
+      [
+        6,
+        34
+      ],
+      [
+        7,
+        34
+      ]
+    ],
+    "cis_stone_top": [
+      [
+        5,
+        35
+      ],
+      [
+        6,
+        35
+      ]
+    ],
+    "cis_drain": [
+      7,
+      35
+    ],
+    "cis_grate": [
+      [
+        5,
+        36
+      ],
+      [
+        6,
+        36
+      ]
+    ],
+    "cis_vine_rung": [
+      7,
+      36
+    ],
+    "cis_vine": [
+      [
+        5,
+        37
+      ],
+      [
+        6,
+        37
+      ]
+    ],
+    "cis_vine_end": [
+      7,
+      37
+    ],
+    "cis_valve": [
+      6,
+      38
+    ],
+    "cis_outlet": [
+      7,
+      38
+    ],
+    "cis_vent_frame": [
+      6,
+      39
+    ],
+    "cis_pipe_h": [
+      7,
+      39
+    ],
+    "cis_pipe_v": [
+      6,
+      40
+    ],
+    "cis_pipe_bend": [
+      7,
+      40
+    ],
+    "cis_weed": [
+      [
+        6,
+        41
+      ],
+      [
+        7,
+        41
+      ]
+    ]
+  },
+  "decor": {
+    "sprinkler_pipe": {
+      "at": [
+        3,
+        14
+      ],
+      "w": 2,
+      "h": 1,
+      "place": "ceiling",
+      "weight": 2
+    },
+    "seed_tray": {
+      "at": [
+        5,
+        14
+      ],
+      "w": 2,
+      "h": 1,
+      "place": "floor",
+      "weight": 0
+    },
+    "wall_pipe_l": {
+      "at": [
+        7,
+        14
+      ],
+      "w": 1,
+      "h": 2,
+      "place": "wall_left",
+      "weight": 2
+    },
+    "wall_pipe_r": {
+      "at": [
+        0,
+        15
+      ],
+      "w": 1,
+      "h": 2,
+      "place": "wall_right",
+      "weight": 2
+    },
+    "hanging_vine": {
+      "at": [
+        1,
+        15
+      ],
+      "w": 1,
+      "h": 2,
+      "place": "ceiling",
+      "weight": 2
+    },
+    "valve": {
+      "at": [
+        2,
+        15
+      ],
+      "w": 1,
+      "h": 1,
+      "place": "floor",
+      "weight": 1
+    },
+    "planter": {
+      "at": [
+        3,
+        15
+      ],
+      "w": 1,
+      "h": 1,
+      "place": "floor",
+      "weight": 0
+    },
+    "moss_floor": {
+      "at": [
+        4,
+        15
+      ],
+      "w": 1,
+      "h": 1,
+      "place": "floor",
+      "weight": 3
+    },
+    "nameplate": {
+      "at": [
+        5,
+        15
+      ],
+      "w": 1,
+      "h": 1,
+      "place": "backwall",
+      "weight": 1
+    },
+    "nameplate_tag": {
+      "at": [
+        6,
+        15
+      ],
+      "w": 1,
+      "h": 1,
+      "place": "backwall",
+      "weight": 1
+    },
+    "nameplate_oval": {
+      "at": [
+        2,
+        16
+      ],
+      "w": 1,
+      "h": 1,
+      "place": "backwall",
+      "weight": 1
+    },
+    "hanging_basket": {
+      "at": [
+        3,
+        16
+      ],
+      "w": 1,
+      "h": 2,
+      "place": "ceiling",
+      "weight": 2
+    },
+    "pulley_hook": {
+      "at": [
+        4,
+        16
+      ],
+      "w": 1,
+      "h": 2,
+      "place": "ceiling",
+      "weight": 1
+    },
+    "gauge": {
+      "at": [
+        5,
+        16
+      ],
+      "w": 1,
+      "h": 1,
+      "place": "backwall",
+      "weight": 1
+    },
+    "patina_drip": {
+      "at": [
+        6,
+        16
+      ],
+      "w": 1,
+      "h": 1,
+      "place": "ceiling",
+      "weight": 3
+    },
+    "door_exit": {
+      "at": [
+        0,
+        17
+      ],
+      "w": 2,
+      "h": 3,
+      "place": "floor",
+      "weight": 0
+    },
+    "lamp_post": {
+      "at": [
+        7,
+        16
+      ],
+      "w": 1,
+      "h": 2,
+      "place": "floor",
+      "weight": 0
+    },
+    "pit_abyss": {
+      "at": [
+        2,
+        17
+      ],
+      "w": 1,
+      "h": 4,
+      "place": "floor",
+      "weight": 0
+    },
+    "pit_abyss_b": {
+      "at": [
+        5,
+        17
+      ],
+      "w": 1,
+      "h": 4,
+      "place": "floor",
+      "weight": 0
+    },
+    "pit_warning": {
+      "at": [
+        6,
+        17
+      ],
+      "w": 1,
+      "h": 1,
+      "place": "floor",
+      "weight": 0
+    },
+    "bramble_drape": {
+      "at": [
+        3,
+        18
+      ],
+      "w": 2,
+      "h": 1,
+      "place": "ceiling",
+      "weight": 0
+    },
+    "bramble_creep": {
+      "at": [
+        6,
+        18
+      ],
+      "w": 1,
+      "h": 1,
+      "place": "floor",
+      "weight": 0
+    },
+    "bramble_climb": {
+      "at": [
+        7,
+        18
+      ],
+      "w": 1,
+      "h": 2,
+      "place": "wall_left",
+      "weight": 0
+    },
+    "insulator_live": {
+      "at": [
+        3,
+        19
+      ],
+      "w": 1,
+      "h": 1,
+      "place": "ceiling",
+      "weight": 0
+    },
+    "lamp_live": {
+      "at": [
+        4,
+        19
+      ],
+      "w": 1,
+      "h": 1,
+      "place": "backwall",
+      "weight": 0
+    },
+    "gauge_live": {
+      "at": [
+        6,
+        19
+      ],
+      "w": 1,
+      "h": 1,
+      "place": "backwall",
+      "weight": 0
+    },
+    "root_engine": {
+      "at": [
+        0,
+        21
+      ],
+      "w": 5,
+      "h": 4,
+      "place": "backwall",
+      "weight": 0
+    },
+    "giant_bloom": {
+      "at": [
+        0,
+        25
+      ],
+      "w": 4,
+      "h": 5,
+      "place": "backwall",
+      "weight": 0
+    },
+    "switchboard": {
+      "at": [
+        0,
+        30
+      ],
+      "w": 5,
+      "h": 4,
+      "place": "backwall",
+      "weight": 0
+    },
+    "switchboard_lit": {
+      "at": [
+        0,
+        34
+      ],
+      "w": 5,
+      "h": 4,
+      "place": "backwall",
+      "weight": 0
+    },
+    "bell_jar": {
+      "at": [
+        5,
+        21
+      ],
+      "w": 3,
+      "h": 3,
+      "place": "backwall",
+      "weight": 0
+    },
+    "root_knot": {
+      "at": [
+        0,
+        38
+      ],
+      "w": 6,
+      "h": 4,
+      "place": "backwall",
+      "weight": 0
+    },
+    "giant_gear": {
+      "at": [
+        0,
+        42
+      ],
+      "w": 5,
+      "h": 5,
+      "place": "backwall",
+      "weight": 0
+    },
+    "transformer": {
+      "at": [
+        5,
+        24
+      ],
+      "w": 3,
+      "h": 5,
+      "place": "backwall",
+      "weight": 0
+    },
+    "transformer_lit": {
+      "at": [
+        5,
+        29
+      ],
+      "w": 3,
+      "h": 5,
+      "place": "backwall",
+      "weight": 0
+    },
+    "giant_pulley": {
+      "at": [
+        0,
+        47
+      ],
+      "w": 4,
+      "h": 4,
+      "place": "backwall",
+      "weight": 0
+    },
+    "gardener_statue": {
+      "at": [
+        4,
+        47
+      ],
+      "w": 4,
+      "h": 6,
+      "place": "backwall",
+      "weight": 0
+    },
+    "gardener_statue_lit": {
+      "at": [
+        0,
+        51
+      ],
+      "w": 4,
+      "h": 6,
+      "place": "backwall",
+      "weight": 0
+    },
+    "root_curtain": {
+      "at": [
+        0,
+        57
+      ],
+      "w": 6,
+      "h": 3,
+      "place": "backwall",
+      "weight": 0
+    },
+    "weir_gate": {
+      "at": [
+        0,
+        60
+      ],
+      "w": 5,
+      "h": 12,
+      "place": "backwall",
+      "weight": 0
+    },
+    "weir_gate_lit": {
+      "at": [
+        0,
+        72
+      ],
+      "w": 5,
+      "h": 12,
+      "place": "backwall",
+      "weight": 0
+    },
+    "grand_arch": {
+      "at": [
+        0,
+        84
+      ],
+      "w": 8,
+      "h": 7,
+      "place": "backwall",
+      "weight": 0
+    },
+    "grand_arch_lit": {
+      "at": [
+        0,
+        91
+      ],
+      "w": 8,
+      "h": 7,
+      "place": "backwall",
+      "weight": 0
+    },
+    "arch_column": {
+      "at": [
+        6,
+        53
+      ],
+      "w": 2,
+      "h": 7,
+      "place": "backwall",
+      "weight": 0
+    },
+    "drain_vortex": {
+      "at": [
+        0,
+        98
+      ],
+      "w": 5,
+      "h": 5,
+      "place": "backwall",
+      "weight": 0
+    },
+    "drain_vortex_lit": {
+      "at": [
+        0,
+        103
+      ],
+      "w": 5,
+      "h": 5,
+      "place": "backwall",
+      "weight": 0
+    },
+    "flywheel": {
+      "at": [
+        0,
+        108
+      ],
+      "w": 5,
+      "h": 5,
+      "place": "backwall",
+      "weight": 0
+    },
+    "flywheel_lit": {
+      "at": [
+        0,
+        113
+      ],
+      "w": 5,
+      "h": 5,
+      "place": "backwall",
+      "weight": 0
+    },
+    "pump_column": {
+      "at": [
+        5,
+        42
+      ],
+      "w": 3,
+      "h": 5,
+      "place": "backwall",
+      "weight": 0
+    },
+    "pump_column_lit": {
+      "at": [
+        5,
+        60
+      ],
+      "w": 3,
+      "h": 5,
+      "place": "backwall",
+      "weight": 0
+    },
+    "winch": {
+      "at": [
+        0,
+        118
+      ],
+      "w": 4,
+      "h": 6,
+      "place": "backwall",
+      "weight": 0
+    },
+    "winch_lit": {
+      "at": [
+        4,
+        118
+      ],
+      "w": 4,
+      "h": 6,
+      "place": "backwall",
+      "weight": 0
+    },
+    "fan_grille": {
+      "at": [
+        0,
+        124
+      ],
+      "w": 5,
+      "h": 5,
+      "place": "backwall",
+      "weight": 0
+    },
+    "fan_grille_lit": {
+      "at": [
+        0,
+        129
+      ],
+      "w": 5,
+      "h": 5,
+      "place": "backwall",
+      "weight": 0
+    },
+    "sunken_boat": {
+      "at": [
+        0,
+        134
+      ],
+      "w": 6,
+      "h": 3,
+      "place": "backwall",
+      "weight": 0
+    },
+    "sunken_boat_lit": {
+      "at": [
+        0,
+        137
+      ],
+      "w": 6,
+      "h": 3,
+      "place": "backwall",
+      "weight": 0
+    },
+    "wrecked_lift": {
+      "at": [
+        0,
+        140
+      ],
+      "w": 5,
+      "h": 6,
+      "place": "backwall",
+      "weight": 0
+    }
+  }
+}

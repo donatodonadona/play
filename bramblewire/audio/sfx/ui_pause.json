@@ -1,0 +1,12 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "ポーズを開く（契約 11.4、約 0.2 秒）。三角波のオクターブ上下の 2 打（ロックマンの一時停止の「ポン・ポン」の型、推定）。BGM が鳴り続けても埋もれないよう効果音の中では中程度の音量",
+  "wave": "triangle",
+  "env": { "attack": 0, "sustain": 90, "punch": 0.5, "decay": 110 },
+  "freq": 784,
+  "arp": { "semis": 12, "ms": 70 },
+  "volume": 0.26,
+  "priority": 60,
+  "maxInstances": 1,
+  "minIntervalMs": 120
+}

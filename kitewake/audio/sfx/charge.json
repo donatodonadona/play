@@ -1,0 +1,97 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "溜め始め（約 0.65 秒で上がり切る）。灯が溜まる唸り: のこぎり波 2 本（少しずらした唸り）が 1 オクターブ半上がり、低域のフィルタが開いていく + 高域の雑音の吸い込み（だんだん強く）+ 速い揺れの細い矩形。途中で離したら鳴らす側が止める",
+  "layers": [
+    {
+      "wave": "saw",
+      "freq": 220,
+      "env": {
+        "attack": 60,
+        "sustain": 520,
+        "decay": 80
+      },
+      "slide": 30,
+      "lpf": {
+        "cutoff": 600,
+        "sweep": 2.6,
+        "resonance": 0.35
+      },
+      "gainDb": -4,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "saw",
+      "freq": 221.5,
+      "env": {
+        "attack": 60,
+        "sustain": 520,
+        "decay": 80
+      },
+      "slide": 30,
+      "lpf": {
+        "cutoff": 600,
+        "sweep": 2.6,
+        "resonance": 0.35
+      },
+      "gainDb": -4,
+      "pan": 0.4,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 400,
+        "sustain": 200,
+        "decay": 60
+      },
+      "hpf": {
+        "cutoff": 3000,
+        "sweep": 1
+      },
+      "gainDb": -14,
+      "width": 8
+    },
+    {
+      "wave": "square",
+      "freq": 660,
+      "env": {
+        "attack": 40,
+        "sustain": 520,
+        "decay": 80
+      },
+      "duty": 0.125,
+      "slide": 30,
+      "vibrato": {
+        "depth": 0.3,
+        "speed": 22
+      },
+      "lpf": {
+        "cutoff": 4000
+      },
+      "gainDb": -14,
+      "jitter": {
+        "semis": 0
+      }
+    }
+  ],
+  "volume": 0.357,
+  "reverb": {
+    "size": 0.55,
+    "damp": 0.5,
+    "mix": 0.18,
+    "predelay": 8,
+    "lowCut": 300
+  },
+  "variants": 1,
+  "vary": {
+    "pitch": 0
+  },
+  "priority": 35,
+  "maxInstances": 1,
+  "minIntervalMs": 0
+}

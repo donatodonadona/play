@@ -1,0 +1,15 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "床に電気が走る（契約 12.5、0.6 秒）。低い鋸歯の唸り（40Hz の揺れ）にフェイザーと共振する LPF を掛け、後半で絞る",
+  "wave": "saw",
+  "env": { "attack": 10, "sustain": 380, "punch": 0.3, "decay": 210 },
+  "freq": 110,
+  "vibrato": { "depth": 0.8, "speed": 40 },
+  "phaser": { "offsetMs": 1, "sweepMs": 5 },
+  "lpf": { "cutoff": 2600, "sweep": -0.8, "resonance": 0.55 },
+  "hpf": { "cutoff": 60 },
+  "volume": 0.38,
+  "priority": 70,
+  "maxInstances": 1,
+  "minIntervalMs": 200
+}

@@ -1,0 +1,13 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "engine/audio の REQUIRED_SFX の穴埋め（本作では鳴らさない）。短く控えめなノイズ",
+  "wave": "noise",
+  "env": { "attack": 0, "sustain": 8, "punch": 0.4, "decay": 60 },
+  "freq": 5000,
+  "slide": -50,
+  "lpf": { "cutoff": 1400, "sweep": -3 },
+  "volume": 0.2,
+  "priority": 25,
+  "maxInstances": 1,
+  "minIntervalMs": 60
+}

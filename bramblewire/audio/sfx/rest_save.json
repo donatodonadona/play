@@ -1,0 +1,144 @@
+{
+  "format": "gamekit-chip/1",
+  "title": "Rest",
+  "notes": "休憩所に触れて記録した（契約 4.2。体力が満ちる）。F 長調、110 BPM、2/4 × 1 小節。柔らかい細い矩形波で F-A と上がり高い C を鳴らし、下の声部が F の和音を支える（落ち着く 3 音）。BGM を -5 dB 下げる。",
+  "tempo": 110,
+  "meter": [
+    2,
+    4
+  ],
+  "master": {
+    "volume": 0.45
+  },
+  "delay": {
+    "beats": 0.5,
+    "feedback": 0.35,
+    "mix": 0.5,
+    "damp": 0.6
+  },
+  "sfx": {
+    "priority": 75,
+    "maxInstances": 1,
+    "minIntervalMs": 1000,
+    "duckDb": -5
+  },
+  "channels": [
+    {
+      "id": "lead",
+      "kind": "pulse",
+      "inst": "lead",
+      "volume": 1.0,
+      "pan": 0
+    },
+    {
+      "id": "harm",
+      "kind": "pulse",
+      "inst": "harm",
+      "volume": 1.0,
+      "pan": 0.3
+    }
+  ],
+  "instruments": {
+    "lead": {
+      "wave": "pulse",
+      "dutySeq": [
+        50,
+        50,
+        25
+      ],
+      "env": {
+        "a": 1,
+        "d": 220,
+        "s": 0.55,
+        "r": 100
+      },
+      "volume": 0.42,
+      "vibrato": {
+        "depth": 22,
+        "rate": 6,
+        "delay": 160
+      },
+      "delay": 0.2
+    },
+    "soft": {
+      "wave": "pulse",
+      "duty": 12.5,
+      "env": {
+        "a": 4,
+        "d": 300,
+        "s": 0.4,
+        "r": 120
+      },
+      "volume": 0.36,
+      "delay": 0.3
+    },
+    "fade": {
+      "wave": "pulse",
+      "dutySeq": [
+        50,
+        50,
+        25
+      ],
+      "env": {
+        "a": 1,
+        "d": 700,
+        "s": 0.0,
+        "r": 200
+      },
+      "volume": 0.42,
+      "vibrato": {
+        "depth": 22,
+        "rate": 6,
+        "delay": 160
+      },
+      "delay": 0.3
+    },
+    "fadeH": {
+      "wave": "pulse",
+      "duty": 25,
+      "env": {
+        "a": 1,
+        "d": 700,
+        "s": 0.0,
+        "r": 200
+      },
+      "volume": 0.26,
+      "delay": 0.2
+    },
+    "harm": {
+      "wave": "pulse",
+      "duty": 25,
+      "env": {
+        "a": 1,
+        "d": 220,
+        "s": 0.45,
+        "r": 100
+      },
+      "volume": 0.26,
+      "delay": 0.15
+    }
+  },
+  "patterns": {
+    "L": [
+      "q8 @soft o5 f8 a8 @fade o6 c4 |"
+    ],
+    "H": [
+      "q8 @fadeH o4 a4 o5 c4 |"
+    ]
+  },
+  "sections": [
+    {
+      "name": "J",
+      "bars": 1,
+      "harmony": "F",
+      "tracks": {
+        "lead": "L",
+        "harm": "H"
+      }
+    }
+  ],
+  "order": [
+    "J"
+  ],
+  "loop": null
+}

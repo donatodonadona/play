@@ -1,0 +1,15 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "睡蓮機雷の破裂（A3）。explode（ノイズの轟き）と聞き分けるため、正弦の泡が上へ跳ねる『ぼこっ』を 60ms ごとに巻き戻して泡の連なりにする",
+  "wave": "sine",
+  "env": { "attack": 0, "sustain": 30, "punch": 0.9, "decay": 260 },
+  "freq": 190,
+  "slide": 70,
+  "repeatMs": 60,
+  "vibrato": { "depth": 0.6, "speed": 28 },
+  "lpf": { "cutoff": 2400, "resonance": 0.3 },
+  "volume": 0.42,
+  "priority": 65,
+  "maxInstances": 2,
+  "minIntervalMs": 60
+}

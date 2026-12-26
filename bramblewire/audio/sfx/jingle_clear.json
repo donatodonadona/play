@@ -1,0 +1,48 @@
+{
+  "format": "gamekit-chip/1",
+  "title": "Clear",
+  "notes": "クリアのジングル（契約 11.4。BGM は止めずに重なり、鳴っている間だけ -8 dB 下げる）。F 長調、170 BPM。8 分 3 連の上行（C-F-A）→ 高い C → A-B♭-C-D の駆け上がり → F の和音で止める。苗床区の曲（D マイナー）の平行調なので、a2 の上に重なっても濁りにくい。ボス撃破のジングル（jingle_boss_down、C の和音で止まる）の後に鳴ると、C → F の属音から主音への解決になる。手本はロックマンのステージクリア・マリオのゴールの短いファンファーレの型（推定）。",
+  "tempo": 170,
+  "meter": [4, 4],
+  "master": { "volume": 0.26 },
+  "delay": { "beats": 0.5, "feedback": 0.3, "mix": 0.45, "damp": 0.6 },
+  "sfx": { "priority": 92, "maxInstances": 1, "minIntervalMs": 500, "duckDb": -8 },
+
+  "channels": [
+    { "id": "lead",  "kind": "pulse",    "inst": "lead",  "volume": 1.0, "pan": 0 },
+    { "id": "harm",  "kind": "pulse",    "inst": "harm",  "volume": 1.0, "pan": 0.3 },
+    { "id": "bass",  "kind": "triangle", "inst": "bass",  "volume": 1.0, "pan": 0 },
+    { "id": "drums", "kind": "noise",    "inst": "snare", "volume": 1.0, "pan": -0.2 }
+  ],
+
+  "instruments": {
+    "lead":  { "wave": "pulse", "dutySeq": [50, 50, 25], "env": { "a": 1, "d": 260, "s": 0.55, "r": 120 }, "volume": 0.42, "vibrato": { "depth": 22, "rate": 6, "delay": 160 }, "delay": 0.2 },
+    "harm":  { "wave": "pulse", "duty": 25, "env": { "a": 1, "d": 260, "s": 0.45, "r": 120 }, "volume": 0.26, "delay": 0.15 },
+    "bass":  { "wave": "triangle", "env": { "a": 1, "d": 0, "s": 1, "r": 60 }, "volume": 0.6, "volSteps": 0 },
+    "fade":  { "wave": "pulse", "dutySeq": [50, 50, 25], "env": { "a": 1, "d": 700, "s": 0.0, "r": 200 }, "volume": 0.42, "vibrato": { "depth": 22, "rate": 6, "delay": 160 }, "delay": 0.3 },
+    "fadeH": { "wave": "pulse", "duty": 25, "env": { "a": 1, "d": 700, "s": 0.0, "r": 200 }, "volume": 0.26, "delay": 0.2 },
+    "fadeB": { "wave": "triangle", "env": { "a": 1, "d": 800, "s": 0.0, "r": 100 }, "volume": 0.6, "volSteps": 0 },
+    "snare": { "wave": "noise", "noisePeriod": 5, "sweep": { "semis": 10, "ms": 30 }, "env": { "a": 0, "d": 120, "s": 0, "r": 10 }, "volume": 0.3 },
+    "hat":   { "wave": "noise", "noisePeriod": 0, "env": { "a": 0, "d": 30, "s": 0, "r": 5 }, "volume": 0.14 },
+    "crash": { "wave": "noise", "noisePeriod": 3, "env": { "a": 0, "d": 800, "s": 0, "r": 60 }, "volume": 0.2 }
+  },
+
+  "kit": {
+    "S": { "inst": "snare" },
+    "H": { "inst": "hat" },
+    "C": { "inst": "crash" }
+  },
+
+  "patterns": {
+    "L": ["q7 o5 c12 f12 a12 o6 c4 o5 a8 b-8 o6 c8 d8 |", "q8 @fade o6 f2 r2 |"],
+    "H": ["q7 o4 a12 o5 c12 f12 a4 f8 g8 a8 b-8 |", "q8 @fadeH o5 a2 r2 |"],
+    "B": ["q6 o2 f4 o3 c4 o2 b-4 o3 c4 |", "q8 @fadeB o2 f2 r2 |"],
+    "D": ["S12 S12 S12 H4 H8 H8 S8 S8 |", "C2 r2 |"]
+  },
+
+  "sections": [
+    { "name": "J", "bars": 2, "harmony": "F F", "tracks": { "lead": "L", "harm": "H", "bass": "B", "drums": "D" } }
+  ],
+  "order": ["J"],
+  "loop": null
+}

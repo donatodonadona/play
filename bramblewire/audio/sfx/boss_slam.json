@@ -1,0 +1,14 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "床を叩いた（契約 12.5、0.3 秒）。三角波の急降下（重い打撃）を 4bit に粗くして、床の衝撃波の始まりを知らせる",
+  "wave": "triangle",
+  "env": { "attack": 0, "sustain": 30, "punch": 1.0, "decay": 260 },
+  "freq": 180,
+  "slide": -60,
+  "minFreq": 35,
+  "crush": { "bits": 4 },
+  "volume": 0.6,
+  "priority": 75,
+  "maxInstances": 1,
+  "minIntervalMs": 150
+}

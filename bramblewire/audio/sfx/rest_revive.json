@@ -1,0 +1,20 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "倒れて休憩所から再開した（契約 4.2）。光の柱が立つ「フワァ」: ゆっくり立ち上がって上がる正弦波",
+  "wave": "sine",
+  "env": {
+    "attack": 160,
+    "sustain": 200,
+    "decay": 420
+  },
+  "freq": 294,
+  "slide": 10,
+  "vibrato": {
+    "depth": 0.3,
+    "speed": 6
+  },
+  "volume": 0.31,
+  "priority": 70,
+  "maxInstances": 1,
+  "minIntervalMs": 500
+}

@@ -1,0 +1,185 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "大型・ボスの部位・中ボスの撃墜（約 1.8 秒）。6 層: 深い胴鳴り（正弦 62Hz が落ちる・強く歪ませる）+ 120ms 後の 2 発目の爆発（正弦 80Hz）+ 中域の轟き（粗い雑音を共鳴つきのフィルタでゆっくり閉じる）+ 高域の破裂（白色雑音の頭）+ 低い余韻の地鳴り（遅い雑音を 600Hz 以下で 1.4 秒）+ 水晶の崩落（硝子の打音 4 つを 30〜220ms にばらまく）。広い残響",
+  "layers": [
+    {
+      "wave": "sine",
+      "freq": 62,
+      "env": {
+        "attack": 0,
+        "sustain": 60,
+        "decay": 820,
+        "punch": 0.7,
+        "curve": 2.2
+      },
+      "slide": -26,
+      "drive": 0.55,
+      "gainDb": -4,
+      "send": 0.1,
+      "jitter": {
+        "semis": 1.2
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 80,
+      "env": {
+        "attack": 0,
+        "sustain": 40,
+        "decay": 500,
+        "punch": 0.5,
+        "curve": 2.5
+      },
+      "slide": -40,
+      "drive": 0.4,
+      "at": 120,
+      "gainDb": -6,
+      "send": 0.1,
+      "jitter": {
+        "semis": 1.5,
+        "ms": 25
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 9000,
+      "env": {
+        "attack": 0,
+        "sustain": 70,
+        "decay": 900,
+        "punch": 0.9,
+        "curve": 1.8
+      },
+      "lpf": {
+        "cutoff": 2400,
+        "sweep": -1.4,
+        "resonance": 0.35
+      },
+      "gainDb": -2,
+      "jitter": {
+        "semis": 2,
+        "cutoff": 0.25
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 0,
+        "sustain": 12,
+        "decay": 240,
+        "punch": 0.5,
+        "curve": 2.6
+      },
+      "hpf": {
+        "cutoff": 2200
+      },
+      "gainDb": -1,
+      "width": 10
+    },
+    {
+      "wave": "noise",
+      "freq": 2400,
+      "env": {
+        "attack": 30,
+        "sustain": 200,
+        "decay": 1400,
+        "curve": 1.6
+      },
+      "lpf": {
+        "cutoff": 600,
+        "sweep": -0.5
+      },
+      "gainDb": -4,
+      "at": 60,
+      "width": 12,
+      "jitter": {
+        "semis": 2
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 2093,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 380,
+        "curve": 4
+      },
+      "at": 30,
+      "gainDb": -15,
+      "pan": -0.5,
+      "jitter": {
+        "semis": 3,
+        "ms": 25
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 3520,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 320,
+        "curve": 4
+      },
+      "at": 90,
+      "gainDb": -17,
+      "pan": 0.5,
+      "jitter": {
+        "semis": 3,
+        "ms": 30
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 2794,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 420,
+        "curve": 4
+      },
+      "at": 150,
+      "gainDb": -17,
+      "pan": -0.1,
+      "jitter": {
+        "semis": 3,
+        "ms": 35
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 4186,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 300,
+        "curve": 4
+      },
+      "at": 220,
+      "gainDb": -19,
+      "pan": 0.3,
+      "jitter": {
+        "semis": 3,
+        "ms": 40
+      }
+    }
+  ],
+  "volume": 0.321,
+  "reverb": {
+    "size": 0.86,
+    "damp": 0.4,
+    "mix": 0.34,
+    "predelay": 22,
+    "lowCut": 220
+  },
+  "variants": 4,
+  "vary": {
+    "pitch": 0.8
+  },
+  "priority": 80,
+  "maxInstances": 2,
+  "minIntervalMs": 60,
+  "saturate": 0.15
+}

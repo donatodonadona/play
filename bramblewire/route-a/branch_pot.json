@@ -1,0 +1,34 @@
+{
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "anchor": [
+    8,
+    16
+  ],
+  "animations": {
+    "dry": {
+      "frames": [
+        0
+      ],
+      "fps": 1,
+      "loop": true
+    },
+    "hit": {
+      "frames": [
+        1,
+        2,
+        0
+      ],
+      "fps": 12,
+      "loop": false
+    },
+    "overgrown": {
+      "frames": [
+        3,
+        4
+      ],
+      "fps": 3,
+      "loop": true
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "ローリングで敵の弾を弾き返した（約 0.55 秒）。金属の跳ね返り「キィン！」: 硝子の打音（正弦 2.1kHz・非整数倍 2.4 倍）+ 跳弾の上がる笛（矩形が速く上がる）+ 頭の「カン」（高域の雑音）+ 残響。変化 4 通り（±1 半音）",
+  "layers": [
+    {
+      "wave": "sine",
+      "freq": 2093,
+      "env": {
+        "attack": 0,
+        "sustain": 4,
+        "decay": 420,
+        "curve": 3
+      },
+      "gainDb": -3,
+      "jitter": {
+        "semis": 1
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 5023,
+      "env": {
+        "attack": 0,
+        "sustain": 3,
+        "decay": 240,
+        "curve": 3.5
+      },
+      "gainDb": -10,
+      "pan": 0.35,
+      "jitter": {
+        "semis": 1
+      }
+    },
+    {
+      "wave": "square",
+      "freq": 1200,
+      "env": {
+        "attack": 0,
+        "sustain": 30,
+        "decay": 140,
+        "curve": 2
+      },
+      "duty": 0.25,
+      "slide": 80,
+      "lpf": {
+        "cutoff": 6000
+      },
+      "hpf": {
+        "cutoff": 600
+      },
+      "gainDb": -11,
+      "at": 10,
+      "jitter": {
+        "semis": 1
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 22
+      },
+      "hpf": {
+        "cutoff": 3000
+      },
+      "gainDb": -5
+    },
+    {
+      "wave": "triangle",
+      "freq": 600,
+      "env": {
+        "attack": 0,
+        "sustain": 4,
+        "decay": 50,
+        "curve": 2
+      },
+      "slide": -400,
+      "gainDb": -8,
+      "send": 0
+    }
+  ],
+  "volume": 0.643,
+  "reverb": {
+    "size": 0.72,
+    "damp": 0.45,
+    "mix": 0.26,
+    "predelay": 14,
+    "lowCut": 260
+  },
+  "variants": 4,
+  "vary": {
+    "pitch": 0.4
+  },
+  "priority": 70,
+  "maxInstances": 2,
+  "minIntervalMs": 40
+}

@@ -1,0 +1,83 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "閉じた核の盾に当たった（約 0.8 秒）。低い「ゴォン」: 正弦 110Hz と 1.5 倍・2.4 倍（ゆっくりうなる）の重い鐘 + 頭の鈍い打撃（雑音を 1.2kHz 以下で）+ 残響。高い clink と重ねる",
+  "layers": [
+    {
+      "wave": "sine",
+      "freq": 110,
+      "env": {
+        "attack": 0,
+        "sustain": 20,
+        "decay": 700,
+        "curve": 2.2
+      },
+      "vibrato": {
+        "depth": 0.08,
+        "speed": 3
+      },
+      "gainDb": -2,
+      "jitter": {
+        "semis": 0.5
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 165.5,
+      "env": {
+        "attack": 0,
+        "sustain": 20,
+        "decay": 600,
+        "curve": 2.4
+      },
+      "gainDb": -8,
+      "pan": -0.3,
+      "jitter": {
+        "semis": 0.5
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 264,
+      "env": {
+        "attack": 0,
+        "sustain": 10,
+        "decay": 480,
+        "curve": 2.8
+      },
+      "gainDb": -12,
+      "pan": 0.3,
+      "jitter": {
+        "semis": 0.5
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 4000,
+      "env": {
+        "attack": 0,
+        "sustain": 10,
+        "decay": 90,
+        "curve": 2
+      },
+      "lpf": {
+        "cutoff": 1200
+      },
+      "gainDb": -6
+    }
+  ],
+  "volume": 0.646,
+  "reverb": {
+    "size": 0.72,
+    "damp": 0.45,
+    "mix": 0.26,
+    "predelay": 14,
+    "lowCut": 260
+  },
+  "variants": 3,
+  "vary": {
+    "pitch": 0.3
+  },
+  "priority": 50,
+  "maxInstances": 1,
+  "minIntervalMs": 80
+}

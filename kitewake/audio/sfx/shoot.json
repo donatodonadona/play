@@ -1,0 +1,95 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "連射の 1 発（約 0.12 秒、秒 10 発）。灯の光弾: 中域の芯（細い矩形の速い下降「ピュッ」）+ 低い胴鳴り（正弦 190Hz の一瞬の落ち）+ 高域の空気（白色雑音の短い擦れ、左右に開く）+ 小さな残響。変化 6 通り（高さ ±0.6 半音・フィルタ）と鳴らすたびの ±0.5 半音で、連打でも同じ音が続かない。頻繁なので音量は控えめ",
+  "layers": [
+    {
+      "wave": "square",
+      "freq": 1500,
+      "env": {
+        "attack": 0,
+        "sustain": 8,
+        "decay": 70,
+        "punch": 0.5,
+        "curve": 2
+      },
+      "duty": 0.22,
+      "dutySweep": 2,
+      "slide": -260,
+      "lpf": {
+        "cutoff": 6500
+      },
+      "hpf": {
+        "cutoff": 500
+      },
+      "jitter": {
+        "semis": 0.6,
+        "cutoff": 0.2
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 190,
+      "env": {
+        "attack": 0,
+        "sustain": 6,
+        "decay": 55,
+        "curve": 2.5
+      },
+      "slide": -160,
+      "gainDb": -3,
+      "send": 0,
+      "jitter": {
+        "semis": 0.8
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 0,
+        "sustain": 4,
+        "decay": 45,
+        "curve": 3
+      },
+      "hpf": {
+        "cutoff": 4200
+      },
+      "gainDb": -9,
+      "width": 4,
+      "jitter": {
+        "semis": 0,
+        "cutoff": 0.3
+      }
+    },
+    {
+      "wave": "triangle",
+      "freq": 3000,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 30,
+        "curve": 2
+      },
+      "slide": -400,
+      "gainDb": -14,
+      "jitter": {
+        "semis": 1
+      }
+    }
+  ],
+  "volume": 0.462,
+  "reverb": {
+    "size": 0.55,
+    "damp": 0.5,
+    "mix": 0.18,
+    "predelay": 8,
+    "lowCut": 300
+  },
+  "variants": 6,
+  "vary": {
+    "pitch": 0.5
+  },
+  "priority": 20,
+  "maxInstances": 4,
+  "minIntervalMs": 40
+}

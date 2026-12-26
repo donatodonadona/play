@@ -1,0 +1,300 @@
+{
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "anchor": [
+    16,
+    32
+  ],
+  "animations": {
+    "idle": {
+      "frames": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        0,
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "run": {
+      "frames": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "fps": 12,
+      "loop": true
+    },
+    "jump": {
+      "frames": [
+        16,
+        17
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "apex": {
+      "frames": [
+        18
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "jump_start": {
+      "frames": [
+        19,
+        20
+      ],
+      "fps": 30,
+      "loop": false
+    },
+    "land": {
+      "frames": [
+        21,
+        22,
+        23
+      ],
+      "fps": 20,
+      "loop": false
+    },
+    "fall": {
+      "frames": [
+        24,
+        25
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "shoot": {
+      "frames": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "fps": 20,
+      "loop": false
+    },
+    "run_shoot": {
+      "frames": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "fps": 12,
+      "loop": true
+    },
+    "air_shoot": {
+      "frames": [
+        39,
+        40
+      ],
+      "fps": 16,
+      "loop": false
+    },
+    "shoot_up": {
+      "frames": [
+        41,
+        42,
+        43
+      ],
+      "fps": 16,
+      "loop": false
+    },
+    "run_shoot_up": {
+      "frames": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "fps": 12,
+      "loop": true
+    },
+    "air_shoot_up": {
+      "frames": [
+        52,
+        53
+      ],
+      "fps": 16,
+      "loop": false
+    },
+    "hurt": {
+      "frames": [
+        54,
+        55,
+        56,
+        57
+      ],
+      "fps": 12,
+      "loop": false
+    },
+    "dead": {
+      "frames": [
+        58
+      ],
+      "fps": 1,
+      "loop": false
+    },
+    "cheer": {
+      "frames": [
+        59,
+        60,
+        61,
+        62
+      ],
+      "fps": 10,
+      "loop": true
+    },
+    "dash": {
+      "frames": [
+        63,
+        64
+      ],
+      "fps": 20,
+      "loop": true
+    },
+    "wall_slide": {
+      "frames": [
+        65,
+        66
+      ],
+      "fps": 10,
+      "loop": true
+    },
+    "wall_kick": {
+      "frames": [
+        67,
+        68,
+        69
+      ],
+      "fps": 12,
+      "loop": false
+    },
+    "idle_charge": {
+      "frames": [
+        70,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "run_charge": {
+      "frames": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "fps": 12,
+      "loop": true
+    },
+    "jump_charge": {
+      "frames": [
+        83,
+        84
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "apex_charge": {
+      "frames": [
+        85
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "fall_charge": {
+      "frames": [
+        86,
+        87
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "dash_charge": {
+      "frames": [
+        88,
+        89
+      ],
+      "fps": 20,
+      "loop": true
+    },
+    "wall_slide_charge": {
+      "frames": [
+        90,
+        91
+      ],
+      "fps": 10,
+      "loop": true
+    },
+    "run_joy": {
+      "frames": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "fps": 12,
+      "loop": true
+    },
+    "jump_joy": {
+      "frames": [
+        100,
+        101
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "apex_joy": {
+      "frames": [
+        102
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "fall_joy": {
+      "frames": [
+        103,
+        104
+      ],
+      "fps": 8,
+      "loop": true
+    }
+  }
+}

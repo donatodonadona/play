@@ -1,0 +1,109 @@
+{
+  "format": "gamekit-chip/1",
+  "title": "Bramblewire (Title)",
+  "notes": "タイトル曲。苗床区の曲 a2「Insulator Hymn」の主題（L_a の D-A-D'-C の上行と B♭-A-G-F の下行）を、同じ D マイナー・同じ和声（Dm Bb C Am Dm Bb Gm A）のまま音価を倍に延ばして歌わせる変奏。100 BPM、4/4。イントロ 2 小節（鐘の分散和音。ループしない）→ A 8 小節（主題の変奏。鐘が長い音の間に答える）→ B 8 小節（平行調 F へ寄って明るむ。スネアが入る）→ A へ。ループ 16 小節 = 38.4 秒。タイトルは聞き流される場面なので、短いループで主題を 1 周に 1 度確実に聞かせ、本編に入ったとき a2 の主題を「知っている」と思わせるのが狙い。",
+  "tempo": 100,
+  "meter": [4, 4],
+  "master": { "volume": 0.2 },
+  "delay": { "beats": 0.75, "feedback": 0.38, "mix": 0.6, "damp": 0.6 },
+
+  "channels": [
+    { "id": "lead",  "kind": "pulse",    "inst": "lead",  "volume": 1.0, "pan": 0 },
+    { "id": "bell",  "kind": "wave",     "inst": "bell",  "volume": 1.0, "pan": 0.4 },
+    { "id": "pad",   "kind": "wave",     "inst": "pad",   "volume": 1.0, "pan": -0.35 },
+    { "id": "bass",  "kind": "triangle", "inst": "bass",  "volume": 1.0, "pan": 0 },
+    { "id": "kick",  "kind": "triangle", "inst": "kick",  "volume": 1.0, "pan": 0 },
+    { "id": "drums", "kind": "noise",    "inst": "hat",   "volume": 1.0, "pan": -0.15 }
+  ],
+
+  "instruments": {
+    "lead":  { "wave": "pulse", "dutySeq": [50, 50, 25], "env": { "a": 4, "d": 420, "s": 0.6, "r": 160 }, "volume": 0.42, "vibrato": { "depth": 20, "rate": 5, "delay": 280 }, "delay": 0.3 },
+    "bell":  { "wave": "wave", "table": [9, 12, 13, 12, 12, 12, 12, 11, 10, 9, 9, 11, 14, 15, 14, 10, 6, 3, 2, 3, 3, 3, 3, 4, 5, 6, 6, 4, 1, 0, 1, 5], "env": { "a": 1, "d": 700, "s": 0, "r": 200 }, "volume": 0.32, "delay": 0.5 },
+    "pad":   { "wave": "wave", "table": [8, 9, 11, 12, 13, 14, 15, 15, 15, 15, 14, 13, 12, 11, 9, 8, 7, 6, 4, 3, 2, 1, 0, 0, 0, 0, 1, 2, 3, 4, 6, 7], "env": { "a": 6, "d": 520, "s": 0.32, "r": 220 }, "volume": 0.3, "delay": 0.34 },
+    "bass":  { "wave": "triangle", "env": { "a": 2, "d": 0, "s": 1, "r": 40 }, "volume": 0.58, "volSteps": 0 },
+    "kick":  { "wave": "triangle", "sweep": { "semis": 24, "ms": 55 }, "env": { "a": 0, "d": 130, "s": 0, "r": 10 }, "volume": 0.65, "volSteps": 0 },
+    "snare": { "wave": "noise", "noisePeriod": 5, "sweep": { "semis": 10, "ms": 30 }, "env": { "a": 0, "d": 170, "s": 0, "r": 10 }, "volume": 0.28 },
+    "hat":   { "wave": "noise", "noisePeriod": 0, "env": { "a": 0, "d": 30, "s": 0, "r": 5 }, "volume": 0.12 }
+  },
+
+  "kit": {
+    "K": { "inst": "kick", "note": "a1" },
+    "S": { "inst": "snare" },
+    "H": { "inst": "hat" }
+  },
+
+  "patterns": {
+    "TL_a": [
+      "q7 o4 d4 a4 o5 d4. c8 |",
+      "o4 b-4. a8 g4 f4 |",
+      "o4 g4 c4 e4 g4 |",
+      "o4 a2. r4 |",
+      "o4 d4 a4 o5 d4. e8 |",
+      "o5 f4. e-8 d4 c4 |",
+      "o4 b-4 o5 d4 g4. f8 |",
+      "o5 e2 c+4 o4 a4 |"
+    ],
+    "TL_b": [
+      "q7 o5 c4 f4 a2 |",
+      "o5 g4. f8 e4 c4 |",
+      "o5 d4 f4 b-4. a8 |",
+      "o5 a4 g8 f8 c2 |",
+      "o5 d4 g4 b-4 a8 g8 |",
+      "o5 g4. f8 e4 g4 |",
+      "o5 d2. e4 |",
+      "o5 c+2 e4 o4 a4 |"
+    ],
+
+    "TB_i": ["o5 d8 a8 o6 d8 f8 a4 f4 |", "o6 e4 c+4 o5 a4 e4 |"],
+    "TB_a": ["r1 |", "r1 |", "r1 |", "r2 o5 e8 a8 o6 c8 e8 |", "r1 |", "r1 |", "r1 |", "r2 o5 a8 o6 c+8 e8 g8 |"],
+    "TB_b": ["r1 |", "r1 |", "r1 |", "r2 o6 c8 o5 a8 f8 c8 |", "r1 |", "r1 |", "r1 |", "r2 o5 a8 o6 c+8 e8 a8 |"],
+
+    "P_m8": "l8 o3 d a o4 d f a f d o3 a |",
+    "P_M8": "l8 o3 d a o4 d f+ a f+ d o3 a |",
+    "P_s8": "l8 o3 d a o4 d g a g d o3 a |",
+
+    "TB_h": "q7 o2 d4. d8 a4 d4 |",
+    "TB_l": ["q8 o2 d1 |", "o1 a1 |"],
+
+    "TK_a": "K2 r2 |",
+    "TK_b": "K4 r8 K8 K4 r4 |",
+    "TD_a": "r8 H8 r8 H8 r8 H8 r8 H8 |",
+    "TD_b": "H8 H8 S8 H8 H8 H8 S8 H8 |",
+    "TD_f": "S16 S16 H8 S8 H8 S16 S16 S16 S16 S8 S8 |"
+  },
+
+  "sections": [
+    {
+      "name": "I", "bars": 2,
+      "harmony": "Dm A",
+      "tracks": { "bell": "TB_i", "pad": "P_m8 P_M8-5", "bass": "TB_l" }
+    },
+    {
+      "name": "A", "bars": 8,
+      "harmony": "Dm Bb C Am Dm Bb Gm A",
+      "tracks": {
+        "lead":  "TL_a",
+        "bell":  "TB_a",
+        "pad":   "P_m8 P_M8-4 P_M8-2 P_m8-5 P_m8 P_M8-4 P_m8-7 P_M8-5",
+        "bass":  "TB_h TB_h-4 TB_h-2 TB_h-5 TB_h TB_h-4 TB_h+5 TB_h-5",
+        "kick":  "TK_a*8",
+        "drums": "TD_a*8"
+      }
+    },
+    {
+      "name": "B", "bars": 8,
+      "harmony": "F C Bb F Gm C Asus4 A",
+      "tracks": {
+        "lead":  "TL_b",
+        "bell":  "TB_b",
+        "pad":   "P_M8+3 P_M8-2 P_M8-4 P_M8+3 P_m8-7 P_M8-2 P_s8-5 P_M8-5",
+        "bass":  "TB_h+3 TB_h-2 TB_h-4 TB_h+3 TB_h+5 TB_h-2 TB_h-5 TB_h-5",
+        "kick":  "TK_b*8",
+        "drums": "TD_b*7 TD_f"
+      }
+    }
+  ],
+
+  "order": ["I", "A", "B"],
+  "loop": "A"
+}

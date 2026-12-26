@@ -1,0 +1,46 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "自機の被弾の低い衝撃（約 0.4 秒。player_hurt の下に重ねる）。体に来る「ドッ」: 正弦 85Hz の速い落ち（歪み）+ 遅い雑音の塊（700Hz 以下で閉じる）",
+  "layers": [
+    {
+      "wave": "sine",
+      "freq": 85,
+      "env": {
+        "attack": 0,
+        "sustain": 20,
+        "decay": 320,
+        "punch": 0.8,
+        "curve": 2.5
+      },
+      "slide": -90,
+      "drive": 0.5,
+      "gainDb": 0,
+      "send": 0
+    },
+    {
+      "wave": "noise",
+      "freq": 2600,
+      "env": {
+        "attack": 0,
+        "sustain": 25,
+        "decay": 260,
+        "punch": 0.8,
+        "curve": 2
+      },
+      "lpf": {
+        "cutoff": 800,
+        "sweep": -2,
+        "resonance": 0.2
+      },
+      "gainDb": -3
+    }
+  ],
+  "volume": 0.62,
+  "variants": 3,
+  "vary": {
+    "pitch": 0.4
+  },
+  "priority": 88,
+  "maxInstances": 1,
+  "minIntervalMs": 100
+}

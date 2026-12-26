@@ -1,0 +1,101 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "溜め終わり（約 0.5 秒の明るい合図）。灯がともる「キィン」: 硝子の鐘（正弦 1760Hz と 5 度上・2 オクターブ上を重ね、長く残る）+ 矩形の 5 度の往復（きらめき）+ 頭の雑音の一閃",
+  "layers": [
+    {
+      "wave": "sine",
+      "freq": 1760,
+      "env": {
+        "attack": 0,
+        "sustain": 10,
+        "decay": 480,
+        "curve": 2.5
+      },
+      "gainDb": -3,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 2637,
+      "env": {
+        "attack": 0,
+        "sustain": 8,
+        "decay": 380,
+        "curve": 3
+      },
+      "gainDb": -9,
+      "pan": -0.3,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 7040,
+      "env": {
+        "attack": 0,
+        "sustain": 4,
+        "decay": 200,
+        "curve": 3
+      },
+      "gainDb": -16,
+      "pan": 0.4,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "square",
+      "freq": 1760,
+      "env": {
+        "attack": 0,
+        "sustain": 60,
+        "decay": 120,
+        "curve": 2
+      },
+      "duty": 0.25,
+      "arp": {
+        "semis": 7,
+        "ms": 25
+      },
+      "repeatMs": 50,
+      "hpf": {
+        "cutoff": 600
+      },
+      "gainDb": -12,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 30
+      },
+      "hpf": {
+        "cutoff": 6000
+      },
+      "gainDb": -14
+    }
+  ],
+  "volume": 0.491,
+  "reverb": {
+    "size": 0.72,
+    "damp": 0.45,
+    "mix": 0.26,
+    "predelay": 14,
+    "lowCut": 260
+  },
+  "variants": 1,
+  "vary": {
+    "pitch": 0
+  },
+  "priority": 45,
+  "maxInstances": 1,
+  "minIntervalMs": 100
+}

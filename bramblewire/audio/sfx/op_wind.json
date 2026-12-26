@@ -1,0 +1,24 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "オープニング カット 1（乾いた土地）の風。暗い長いノイズがゆっくり膨らんで引く。0・3.5・6.5 秒に重ねて鳴らす",
+  "wave": "noise",
+  "env": {
+    "attack": 1100,
+    "sustain": 1200,
+    "decay": 1500
+  },
+  "freq": 2600,
+  "vibrato": {
+    "depth": 3,
+    "speed": 0.6
+  },
+  "lpf": {
+    "cutoff": 700,
+    "sweep": 0.25,
+    "resonance": 0.3
+  },
+  "volume": 0.5,
+  "priority": 30,
+  "maxInstances": 3,
+  "minIntervalMs": 500
+}

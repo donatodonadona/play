@@ -1,0 +1,76 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "ロックオンで敵を捕まえた（約 0.35 秒）。鳴らす側が捕まえた数で pitch 3/6/9 に上げる。照準の電子音（矩形の 2 音、5 度上へ跳ぶ）+ 硝子のきらめき（正弦の 2 倍の高さ、遅れて入り長く残る）+ 頭の小さな「チッ」。高さが情報なので鳴らすたびの揺らぎは掛けない",
+  "layers": [
+    {
+      "wave": "square",
+      "freq": 1320,
+      "env": {
+        "attack": 0,
+        "sustain": 40,
+        "decay": 90,
+        "curve": 2
+      },
+      "duty": 0.5,
+      "arp": {
+        "semis": 7,
+        "ms": 45
+      },
+      "lpf": {
+        "cutoff": 5200
+      },
+      "hpf": {
+        "cutoff": 400
+      },
+      "gainDb": -3,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 3955,
+      "env": {
+        "attack": 0,
+        "sustain": 10,
+        "decay": 260,
+        "curve": 3
+      },
+      "at": 45,
+      "gainDb": -8,
+      "pan": 0.3,
+      "width": 6,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 0,
+        "sustain": 1,
+        "decay": 12
+      },
+      "hpf": {
+        "cutoff": 5000
+      },
+      "gainDb": -12
+    }
+  ],
+  "volume": 0.635,
+  "reverb": {
+    "size": 0.72,
+    "damp": 0.45,
+    "mix": 0.26,
+    "predelay": 14,
+    "lowCut": 260
+  },
+  "variants": 2,
+  "vary": {
+    "pitch": 0
+  },
+  "priority": 55,
+  "maxInstances": 2,
+  "minIntervalMs": 40
+}

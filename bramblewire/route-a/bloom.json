@@ -1,0 +1,69 @@
+{
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "anchor": [
+    16,
+    32
+  ],
+  "pad": -24,
+  "animations": {
+    "bud": {
+      "frames": [
+        0,
+        1
+      ],
+      "fps": 2,
+      "loop": true
+    },
+    "open": {
+      "frames": [
+        2,
+        3,
+        4
+      ],
+      "fps": 12,
+      "loop": false
+    },
+    "bloom": {
+      "frames": [
+        5,
+        6
+      ],
+      "fps": 3,
+      "loop": true
+    },
+    "wilt": {
+      "frames": [
+        7,
+        8
+      ],
+      "fps": 6,
+      "loop": true
+    },
+    "wither": {
+      "frames": [
+        9,
+        10,
+        11
+      ],
+      "fps": 10,
+      "loop": false
+    },
+    "bloom_powered": {
+      "frames": [
+        12,
+        13
+      ],
+      "fps": 4,
+      "loop": true
+    },
+    "wilt_powered": {
+      "frames": [
+        14,
+        15
+      ],
+      "fps": 8,
+      "loop": true
+    }
+  }
+}

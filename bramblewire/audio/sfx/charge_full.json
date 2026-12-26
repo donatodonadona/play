@@ -1,0 +1,14 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "満タンの合図。高い 2 音のきらめき",
+  "wave": "square",
+  "duty": 0.5,
+  "env": { "attack": 0, "sustain": 50, "decay": 180 },
+  "freq": 1320,
+  "arp": { "semis": 7, "ms": 45 },
+  "vibrato": { "depth": 0.3, "speed": 30 },
+  "hpf": { "cutoff": 400 },
+  "volume": 0.16,
+  "priority": 50,
+  "maxInstances": 1
+}

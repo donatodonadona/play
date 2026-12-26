@@ -1,0 +1,29 @@
+{
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "anchor": [
+    8,
+    8
+  ],
+  "animations": {
+    "play": {
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "fps": 30,
+      "loop": false
+    },
+    "charged": {
+      "frames": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 24,
+      "loop": false
+    }
+  }
+}

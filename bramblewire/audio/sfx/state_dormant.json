@@ -1,0 +1,167 @@
+{
+  "format": "gamekit-chip/1",
+  "title": "Power Down",
+  "notes": "通電 → 休眠の切替（契約 4.2。エリアの状態が変わる大きな演出）。150 BPM、2/4 × 1 小節。通電の逆: 矩形波が D マイナーの分散和音を 32 分で駆け下り、三角波が上から唸り落ちて、低い D で電気が抜けきる。ノイズも上から下へ落ちる。鳴っている間 BGM を -6 dB 下げる（休眠の編成への切替を隠す）。",
+  "tempo": 150,
+  "meter": [
+    2,
+    4
+  ],
+  "master": {
+    "volume": 0.3
+  },
+  "delay": {
+    "beats": 0.25,
+    "feedback": 0.35,
+    "mix": 0.45,
+    "damp": 0.5
+  },
+  "sfx": {
+    "priority": 88,
+    "maxInstances": 1,
+    "minIntervalMs": 600,
+    "duckDb": -6
+  },
+  "channels": [
+    {
+      "id": "lead",
+      "kind": "pulse",
+      "inst": "arp",
+      "volume": 1.0,
+      "pan": 0.15
+    },
+    {
+      "id": "harm",
+      "kind": "pulse",
+      "inst": "arp",
+      "volume": 0.8,
+      "pan": -0.25
+    },
+    {
+      "id": "bass",
+      "kind": "triangle",
+      "inst": "fall",
+      "volume": 1.0,
+      "pan": 0
+    },
+    {
+      "id": "noise",
+      "kind": "noise",
+      "inst": "zipd",
+      "volume": 1.0,
+      "pan": 0
+    }
+  ],
+  "instruments": {
+    "arp": {
+      "wave": "pulse",
+      "duty": 12.5,
+      "env": {
+        "a": 0,
+        "d": 60,
+        "s": 0.6,
+        "r": 30
+      },
+      "volume": 0.34,
+      "delay": 0.3
+    },
+    "fade": {
+      "wave": "pulse",
+      "dutySeq": [
+        50,
+        50,
+        25
+      ],
+      "env": {
+        "a": 1,
+        "d": 700,
+        "s": 0.0,
+        "r": 200
+      },
+      "volume": 0.42,
+      "vibrato": {
+        "depth": 22,
+        "rate": 6,
+        "delay": 160
+      },
+      "delay": 0.3
+    },
+    "fadeH": {
+      "wave": "pulse",
+      "duty": 25,
+      "env": {
+        "a": 1,
+        "d": 700,
+        "s": 0.0,
+        "r": 200
+      },
+      "volume": 0.26,
+      "delay": 0.2
+    },
+    "fall": {
+      "wave": "triangle",
+      "sweep": {
+        "semis": 24,
+        "ms": 600
+      },
+      "env": {
+        "a": 1,
+        "d": 900,
+        "s": 0.0,
+        "r": 120
+      },
+      "volume": 0.7,
+      "volSteps": 0
+    },
+    "zipd": {
+      "wave": "noise",
+      "sweep": {
+        "semis": 36,
+        "ms": 700
+      },
+      "env": {
+        "a": 0,
+        "d": 900,
+        "s": 0,
+        "r": 80
+      },
+      "volume": 0.22
+    }
+  },
+  "kit": {
+    "Z": {
+      "inst": "zipd"
+    }
+  },
+  "patterns": {
+    "L": [
+      "q6 o6 a32 f32 d32 o5 a32 f32 d32 o4 a32 f32 q8 @fade o4 d4 |"
+    ],
+    "H": [
+      "r8 q6 o5 d32 o4 a32 f32 d32 q8 @fadeH o3 a4 |"
+    ],
+    "B": [
+      "q8 o2 d2 |"
+    ],
+    "N": [
+      "Z2 |"
+    ]
+  },
+  "sections": [
+    {
+      "name": "J",
+      "bars": 1,
+      "harmony": "Dm",
+      "tracks": {
+        "lead": "L",
+        "harm": "H",
+        "bass": "B",
+        "noise": "N"
+      }
+    }
+  ],
+  "order": [
+    "J"
+  ],
+  "loop": null
+}

@@ -1,0 +1,1 @@
+var e=new URL(`bgm-worklet-CLj7U-nK.js`,import.meta.url).href;export{e as default};

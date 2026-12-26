@@ -1,0 +1,15 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "決定（契約 11.4、約 0.15 秒）。ui_move と同じ高さの帯から 5 度上・オクターブ上へ 2 段で上がる（「進む」）",
+  "wave": "square",
+  "duty": 0.25,
+  "env": { "attack": 0, "sustain": 70, "punch": 0.4, "decay": 90 },
+  "freq": 1047,
+  "arp": { "semis": 7, "ms": 45 },
+  "repeatMs": 90,
+  "hpf": { "cutoff": 300 },
+  "volume": 0.18,
+  "priority": 40,
+  "maxInstances": 1,
+  "minIntervalMs": 60
+}

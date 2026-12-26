@@ -1,0 +1,81 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "ポーズ（約 0.5 秒）。灯を落とす柔らかい 2 音（A5 → E5、正弦と三角波）+ 低い風の雑音",
+  "layers": [
+    {
+      "wave": "sine",
+      "freq": 880,
+      "env": {
+        "attack": 0,
+        "sustain": 40,
+        "decay": 120,
+        "curve": 2
+      },
+      "gainDb": -5,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 659,
+      "env": {
+        "attack": 0,
+        "sustain": 60,
+        "decay": 300,
+        "curve": 2.5
+      },
+      "at": 90,
+      "gainDb": -5,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "triangle",
+      "freq": 330,
+      "env": {
+        "attack": 0,
+        "sustain": 60,
+        "decay": 300,
+        "curve": 2
+      },
+      "at": 90,
+      "gainDb": -12,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 20,
+        "sustain": 40,
+        "decay": 200
+      },
+      "lpf": {
+        "cutoff": 1500
+      },
+      "hpf": {
+        "cutoff": 300
+      },
+      "gainDb": -20
+    }
+  ],
+  "volume": 0.602,
+  "reverb": {
+    "size": 0.72,
+    "damp": 0.45,
+    "mix": 0.26,
+    "predelay": 14,
+    "lowCut": 260
+  },
+  "variants": 1,
+  "vary": {
+    "pitch": 0
+  },
+  "priority": 45,
+  "maxInstances": 1,
+  "minIntervalMs": 80
+}

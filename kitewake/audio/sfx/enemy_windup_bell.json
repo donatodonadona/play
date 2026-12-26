@@ -1,0 +1,125 @@
+{
+ "format": "gamekit-chip/1",
+ "title": "Choir windup (battery)",
+ "notes": "地上の砲台（bell）の予兆（約 0.46 秒 + 余韻）。空の敵の水晶の和音（enemy_windup）と取り違えないよう、金属の打撃（高域の雑音の一瞬）で頭を立て、低い A の 5 度と 8 度を鐘（非整数倍 3.5 の FM）で打って減衰させる。和音は毎秒 4 半音だけ上げて「構えた」と分かる程度。A の音だけ。1 拍 = 0.46 秒（130 BPM・1/4 拍子）",
+ "tempo": 130,
+ "meter": [
+  1,
+  4
+ ],
+ "master": {
+  "volume": 0.284
+ },
+ "reverb": {
+  "size": 0.6,
+  "damp": 0.5,
+  "mix": 0.2,
+  "predelay": 10,
+  "lowCut": 280
+ },
+ "sfx": {
+  "priority": 42,
+  "maxInstances": 2,
+  "minIntervalMs": 80
+ },
+ "channels": [
+  {
+   "id": "strike",
+   "kind": "white",
+   "inst": "strike",
+   "volume": 1,
+   "pan": 0.1
+  },
+  {
+   "id": "bell",
+   "kind": "sine",
+   "inst": "bell",
+   "volume": 1,
+   "pan": -0.1
+  },
+  {
+   "id": "low",
+   "kind": "sine",
+   "inst": "low",
+   "volume": 0.8,
+   "pan": 0
+  }
+ ],
+ "instruments": {
+  "strike": {
+   "wave": "white",
+   "filter": {
+    "type": "bp",
+    "cutoff": 3200,
+    "q": 1.5
+   },
+   "env": {
+    "a": 0,
+    "d": 60,
+    "s": 0,
+    "r": 20
+   },
+   "reverb": 0.3,
+   "volume": 0.6
+  },
+  "bell": {
+   "wave": "sine",
+   "fm": {
+    "ratio": 3.5,
+    "index": 2.2,
+    "decay": 700,
+    "sustain": 0.12
+   },
+   "env": {
+    "a": 1,
+    "d": 700,
+    "s": 0,
+    "r": 300
+   },
+   "delay": 0.25,
+   "reverb": 0.45,
+   "volume": 0.36,
+   "chord": true,
+   "slide": 4
+  },
+  "low": {
+   "wave": "sine",
+   "slide": 4,
+   "env": {
+    "a": 2,
+    "d": 500,
+    "s": 0,
+    "r": 150
+   },
+   "reverb": 0.3,
+   "volume": 0.6
+  }
+ },
+ "kit": {
+  "X": {
+   "inst": "strike",
+   "note": "c6"
+  }
+ },
+ "patterns": {
+  "strike": "X16 r8. |",
+  "bell": "q8 o4 {0 7 12} a4 |",
+  "low": "q8 o3 a4 |"
+ },
+ "sections": [
+  {
+   "name": "J",
+   "bars": 1,
+   "harmony": "A",
+   "tracks": {
+    "strike": "strike",
+    "bell": "bell",
+    "low": "low"
+   }
+  }
+ ],
+ "order": [
+  "J"
+ ],
+ "loop": null
+}

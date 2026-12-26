@@ -1,0 +1,13 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "撃破の爆発の連鎖の 1 つ（契約 12.5、0.25 秒。鳴らす側が爆発ごとに高さを替える）。雑魚の explode より短く、間が 5 歩まで詰まっても重なりで濁らないよう尾を早く閉じる",
+  "wave": "noise",
+  "env": { "attack": 0, "sustain": 30, "punch": 0.8, "decay": 220 },
+  "freq": 7000,
+  "slide": -40,
+  "lpf": { "cutoff": 3200, "sweep": -2.5, "resonance": 0.15 },
+  "volume": 0.2,
+  "priority": 72,
+  "maxInstances": 4,
+  "minIntervalMs": 40
+}

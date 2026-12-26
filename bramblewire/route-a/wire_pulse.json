@@ -1,0 +1,18 @@
+{
+  "frameWidth": 8,
+  "frameHeight": 8,
+  "anchor": [
+    4,
+    4
+  ],
+  "animations": {
+    "run": {
+      "frames": [
+        0,
+        1
+      ],
+      "fps": 12,
+      "loop": true
+    }
+  }
+}

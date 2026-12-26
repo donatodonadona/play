@@ -1,0 +1,14 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "気流の送風口（A3）。ゆっくり膨らんで抜ける風。共振の強い LPF をわずかに上げ、フェイザーで渦の揺れを付ける。ループしない 1 回の吹き出し",
+  "wave": "noise",
+  "env": { "attack": 180, "sustain": 520, "punch": 0.1, "decay": 320 },
+  "freq": 14000,
+  "lpf": { "cutoff": 1300, "sweep": 0.5, "resonance": 0.6 },
+  "hpf": { "cutoff": 300 },
+  "phaser": { "offsetMs": 5, "sweepMs": 12 },
+  "volume": 0.2,
+  "priority": 30,
+  "maxInstances": 2,
+  "minIntervalMs": 300
+}

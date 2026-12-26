@@ -1,0 +1,34 @@
+{
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "anchor": [
+    8,
+    16
+  ],
+  "animations": {
+    "puff": {
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "fps": 18,
+      "loop": false
+    },
+    "puff_small": {
+      "frames": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "fps": 18,
+      "loop": false
+    }
+  }
+}

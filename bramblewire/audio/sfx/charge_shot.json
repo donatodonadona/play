@@ -1,0 +1,15 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "チャージ弾。shoot より低く太く長い。矩形の下降 + ノイズの尾はフェイザーで",
+  "wave": "saw",
+  "env": { "attack": 0, "sustain": 60, "punch": 0.9, "decay": 280 },
+  "freq": 700,
+  "slide": -48,
+  "minFreq": 90,
+  "phaser": { "offsetMs": 1.5, "sweepMs": 4 },
+  "lpf": { "cutoff": 5000, "sweep": -1.5, "resonance": 0.25 },
+  "hpf": { "cutoff": 90 },
+  "volume": 0.34,
+  "priority": 65,
+  "maxInstances": 1
+}

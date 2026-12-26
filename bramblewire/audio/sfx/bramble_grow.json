@@ -1,0 +1,24 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "種子弾から茨が生えた（契約 4.2）。蔓がきしみながら伸びる: 鋸歯状波を揺らして上げる",
+  "wave": "saw",
+  "env": {
+    "attack": 15,
+    "sustain": 160,
+    "decay": 160
+  },
+  "freq": 150,
+  "slide": 16,
+  "vibrato": {
+    "depth": 0.6,
+    "speed": 22
+  },
+  "lpf": {
+    "cutoff": 1300,
+    "sweep": 0.5
+  },
+  "volume": 0.36,
+  "priority": 50,
+  "maxInstances": 1,
+  "minIntervalMs": 80
+}

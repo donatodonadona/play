@@ -1,0 +1,91 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "ブレーキ（約 0.8 秒）。空気の制動板を立てる: 風を受ける雑音（帯域を下げていく）+ 唸りが下がる（のこぎり波）+ 頭の空気の「シュッ」（高域の雑音）+ 機体のきしみ（矩形の短い下降）",
+  "layers": [
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 10,
+        "sustain": 200,
+        "decay": 500,
+        "curve": 1.6
+      },
+      "lpf": {
+        "cutoff": 4200,
+        "sweep": -2.4
+      },
+      "hpf": {
+        "cutoff": 250
+      },
+      "gainDb": -4,
+      "width": 9,
+      "jitter": {
+        "cutoff": 0.3
+      }
+    },
+    {
+      "wave": "saw",
+      "freq": 180,
+      "env": {
+        "attack": 10,
+        "sustain": 250,
+        "decay": 400,
+        "curve": 1.6
+      },
+      "slide": -16,
+      "drive": 0.35,
+      "lpf": {
+        "cutoff": 1100,
+        "sweep": -1.5
+      },
+      "gainDb": -7
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 0,
+        "sustain": 10,
+        "decay": 90,
+        "curve": 2.5
+      },
+      "hpf": {
+        "cutoff": 5000
+      },
+      "gainDb": -8
+    },
+    {
+      "wave": "square",
+      "freq": 520,
+      "env": {
+        "attack": 0,
+        "sustain": 20,
+        "decay": 140,
+        "curve": 2
+      },
+      "duty": 0.3,
+      "slide": -30,
+      "lpf": {
+        "cutoff": 2500
+      },
+      "gainDb": -16,
+      "at": 20
+    }
+  ],
+  "volume": 0.494,
+  "reverb": {
+    "size": 0.55,
+    "damp": 0.5,
+    "mix": 0.18,
+    "predelay": 8,
+    "lowCut": 300
+  },
+  "variants": 3,
+  "vary": {
+    "pitch": 0.4
+  },
+  "priority": 55,
+  "maxInstances": 1,
+  "minIntervalMs": 150
+}

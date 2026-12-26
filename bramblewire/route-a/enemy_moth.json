@@ -1,0 +1,50 @@
+{
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "anchor": [
+    16,
+    24
+  ],
+  "muzzle": [
+    16,
+    23
+  ],
+  "animations": {
+    "fly": {
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 10,
+      "loop": true
+    },
+    "windup": {
+      "frames": [
+        4,
+        5,
+        6
+      ],
+      "fps": 8,
+      "loop": false
+    },
+    "attack": {
+      "frames": [
+        7,
+        3
+      ],
+      "fps": 10,
+      "loop": false
+    },
+    "hurt": {
+      "frames": [
+        8,
+        2,
+        1
+      ],
+      "fps": 14,
+      "loop": false
+    }
+  }
+}

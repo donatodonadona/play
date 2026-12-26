@@ -1,0 +1,89 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "束ね撃ち・溜め弾を放つ（約 0.7 秒）。鳴らす側が捕まえた数で pitch 0〜3。低い胴鳴り（正弦 110Hz が落ちる・軽く歪ませる）+ 中域の「ズォッ」（のこぎり波が下がりながらフィルタが閉じる）+ 高域の噴き出し（雑音の頭を強く、左右に開く）+ 光のきらめき（正弦の上行）+ 残響",
+  "layers": [
+    {
+      "wave": "sine",
+      "freq": 120,
+      "env": {
+        "attack": 0,
+        "sustain": 30,
+        "decay": 260,
+        "curve": 2
+      },
+      "slide": -120,
+      "drive": 0.35,
+      "gainDb": -5,
+      "send": 0.2
+    },
+    {
+      "wave": "saw",
+      "freq": 520,
+      "env": {
+        "attack": 0,
+        "sustain": 40,
+        "decay": 300,
+        "curve": 2
+      },
+      "slide": -90,
+      "lpf": {
+        "cutoff": 3600,
+        "sweep": -3,
+        "resonance": 0.3
+      },
+      "gainDb": -5,
+      "jitter": {
+        "semis": 0.5
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 0,
+        "sustain": 30,
+        "decay": 320,
+        "punch": 0.6,
+        "curve": 2.5
+      },
+      "hpf": {
+        "cutoff": 1400
+      },
+      "lpf": {
+        "cutoff": 9000,
+        "sweep": -2
+      },
+      "gainDb": -6,
+      "width": 9
+    },
+    {
+      "wave": "sine",
+      "freq": 1320,
+      "env": {
+        "attack": 0,
+        "sustain": 20,
+        "decay": 300,
+        "curve": 3
+      },
+      "slide": 40,
+      "at": 10,
+      "gainDb": -14,
+      "pan": 0.3
+    }
+  ],
+  "volume": 0.661,
+  "reverb": {
+    "size": 0.72,
+    "damp": 0.45,
+    "mix": 0.26,
+    "predelay": 14,
+    "lowCut": 260
+  },
+  "variants": 4,
+  "vary": {
+    "pitch": 0.3
+  },
+  "priority": 70,
+  "maxInstances": 2,
+  "minIntervalMs": 60
+}

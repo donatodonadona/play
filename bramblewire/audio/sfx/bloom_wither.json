@@ -1,0 +1,22 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "萎んで足場が消えた（契約 4.2・10.5）。しぼむ「シュン」: 矩形波が速く下がって途切れる",
+  "wave": "square",
+  "duty": 0.25,
+  "env": {
+    "attack": 0,
+    "sustain": 80,
+    "decay": 230
+  },
+  "freq": 520,
+  "slide": -44,
+  "minFreq": 90,
+  "lpf": {
+    "cutoff": 1800,
+    "sweep": -1
+  },
+  "volume": 0.24,
+  "priority": 55,
+  "maxInstances": 1,
+  "minIntervalMs": 200
+}

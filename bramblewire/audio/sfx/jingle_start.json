@@ -1,0 +1,232 @@
+{
+  "format": "gamekit-chip/1",
+  "title": "Ready",
+  "notes": "開始のジングル（契約 4.2。はじめから・続きから・単独の部屋の開始）。D マイナー、180 BPM、2/4 × 3 小節。主音の分散和音で駆け上がり（A-D-F-A）、属和音 A（導音 C#）を通って D に着地する「さあ行こう」の型。苗床区の曲 a2 と同じ D マイナーで、a2 が属和音だけ C# を使うのと同じ音階に収めた（調外の音が無いので a2 の頭に重なっても濁らない）。鳴っている間 BGM を -8 dB 下げる。手本はロックマンの READY・メトロイドの開始の短い合図の型（推定）。",
+  "tempo": 180,
+  "meter": [
+    2,
+    4
+  ],
+  "master": {
+    "volume": 0.26
+  },
+  "delay": {
+    "beats": 0.5,
+    "feedback": 0.3,
+    "mix": 0.45,
+    "damp": 0.6
+  },
+  "sfx": {
+    "priority": 90,
+    "maxInstances": 1,
+    "minIntervalMs": 800,
+    "duckDb": -8
+  },
+  "channels": [
+    {
+      "id": "lead",
+      "kind": "pulse",
+      "inst": "lead",
+      "volume": 1.0,
+      "pan": 0
+    },
+    {
+      "id": "harm",
+      "kind": "pulse",
+      "inst": "harm",
+      "volume": 1.0,
+      "pan": 0.3
+    },
+    {
+      "id": "bass",
+      "kind": "triangle",
+      "inst": "bass",
+      "volume": 1.0,
+      "pan": 0
+    },
+    {
+      "id": "drums",
+      "kind": "noise",
+      "inst": "snare",
+      "volume": 1.0,
+      "pan": -0.2
+    }
+  ],
+  "instruments": {
+    "lead": {
+      "wave": "pulse",
+      "dutySeq": [
+        50,
+        50,
+        25
+      ],
+      "env": {
+        "a": 1,
+        "d": 220,
+        "s": 0.55,
+        "r": 100
+      },
+      "volume": 0.42,
+      "vibrato": {
+        "depth": 22,
+        "rate": 6,
+        "delay": 160
+      },
+      "delay": 0.2
+    },
+    "harm": {
+      "wave": "pulse",
+      "duty": 25,
+      "env": {
+        "a": 1,
+        "d": 220,
+        "s": 0.45,
+        "r": 100
+      },
+      "volume": 0.26,
+      "delay": 0.15
+    },
+    "bass": {
+      "wave": "triangle",
+      "env": {
+        "a": 1,
+        "d": 0,
+        "s": 1,
+        "r": 60
+      },
+      "volume": 0.6,
+      "volSteps": 0
+    },
+    "fade": {
+      "wave": "pulse",
+      "dutySeq": [
+        50,
+        50,
+        25
+      ],
+      "env": {
+        "a": 1,
+        "d": 700,
+        "s": 0.0,
+        "r": 200
+      },
+      "volume": 0.42,
+      "vibrato": {
+        "depth": 22,
+        "rate": 6,
+        "delay": 160
+      },
+      "delay": 0.3
+    },
+    "fadeH": {
+      "wave": "pulse",
+      "duty": 25,
+      "env": {
+        "a": 1,
+        "d": 700,
+        "s": 0.0,
+        "r": 200
+      },
+      "volume": 0.26,
+      "delay": 0.2
+    },
+    "fadeB": {
+      "wave": "triangle",
+      "env": {
+        "a": 1,
+        "d": 800,
+        "s": 0.0,
+        "r": 100
+      },
+      "volume": 0.6,
+      "volSteps": 0
+    },
+    "snare": {
+      "wave": "noise",
+      "noisePeriod": 5,
+      "sweep": {
+        "semis": 10,
+        "ms": 30
+      },
+      "env": {
+        "a": 0,
+        "d": 120,
+        "s": 0,
+        "r": 10
+      },
+      "volume": 0.3
+    },
+    "hat": {
+      "wave": "noise",
+      "noisePeriod": 0,
+      "env": {
+        "a": 0,
+        "d": 30,
+        "s": 0,
+        "r": 5
+      },
+      "volume": 0.14
+    },
+    "crash": {
+      "wave": "noise",
+      "noisePeriod": 3,
+      "env": {
+        "a": 0,
+        "d": 800,
+        "s": 0,
+        "r": 60
+      },
+      "volume": 0.2
+    }
+  },
+  "kit": {
+    "S": {
+      "inst": "snare"
+    },
+    "H": {
+      "inst": "hat"
+    },
+    "C": {
+      "inst": "crash"
+    }
+  },
+  "patterns": {
+    "L": [
+      "q7 o5 a16 o6 d16 f16 a16 g8 f8 |",
+      "q7 o6 e8 c+8 o5 a8 o6 e8 |",
+      "q8 @fade o6 d4 r4 |"
+    ],
+    "H": [
+      "q7 o5 f16 a16 o6 d16 f16 e8 d8 |",
+      "q7 o5 c+8 o4 a8 e8 a8 |",
+      "q8 @fadeH o5 f4 r4 |"
+    ],
+    "B": [
+      "q6 o3 d8 o2 a8 o3 d8 o2 a8 |",
+      "q6 o2 a8 e8 a8 e8 |",
+      "q8 @fadeB o2 d4 r4 |"
+    ],
+    "D": [
+      "S16 S16 S16 S16 H8 S8 |",
+      "H8 S8 S16 S16 S8 |",
+      "C4 r4 |"
+    ]
+  },
+  "sections": [
+    {
+      "name": "J",
+      "bars": 3,
+      "harmony": "Dm A Dm",
+      "tracks": {
+        "lead": "L",
+        "harm": "H",
+        "bass": "B",
+        "drums": "D"
+      }
+    }
+  ],
+  "order": [
+    "J"
+  ],
+  "loop": null
+}

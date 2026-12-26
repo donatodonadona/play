@@ -1,0 +1,71 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "爆弾を放つ（約 0.7 秒）。発射の「ドン」（正弦 150Hz の速い落ち）+ 上がっていく笛の音（のこぎり波がフィルタを開きながら上がる）+ 噴射の雑音（帯域を絞って左右に開く）",
+  "layers": [
+    {
+      "wave": "sine",
+      "freq": 150,
+      "env": {
+        "attack": 0,
+        "sustain": 15,
+        "decay": 220,
+        "punch": 0.6,
+        "curve": 2.5
+      },
+      "slide": -160,
+      "drive": 0.3,
+      "gainDb": -1,
+      "send": 0.1
+    },
+    {
+      "wave": "saw",
+      "freq": 330,
+      "env": {
+        "attack": 20,
+        "sustain": 300,
+        "decay": 260
+      },
+      "slide": 26,
+      "lpf": {
+        "cutoff": 900,
+        "sweep": 2.2,
+        "resonance": 0.4
+      },
+      "gainDb": -9
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 10,
+        "sustain": 220,
+        "decay": 360,
+        "curve": 1.5
+      },
+      "hpf": {
+        "cutoff": 900
+      },
+      "lpf": {
+        "cutoff": 5000,
+        "sweep": 1
+      },
+      "gainDb": -8,
+      "width": 9
+    }
+  ],
+  "volume": 0.48,
+  "reverb": {
+    "size": 0.72,
+    "damp": 0.45,
+    "mix": 0.26,
+    "predelay": 14,
+    "lowCut": 260
+  },
+  "variants": 3,
+  "vary": {
+    "pitch": 0.4
+  },
+  "priority": 70,
+  "maxInstances": 1,
+  "minIntervalMs": 200
+}

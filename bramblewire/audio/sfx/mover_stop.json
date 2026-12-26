@@ -1,0 +1,22 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "昇降機の停止（契約 4.2・10.7）。動く条件が切れた・道の端に着いた: モーターが下がって止まる（端に着いたときは +4 半音で軽く）",
+  "wave": "saw",
+  "env": {
+    "attack": 0,
+    "sustain": 90,
+    "punch": 0.5,
+    "decay": 200
+  },
+  "freq": 150,
+  "slide": -36,
+  "minFreq": 45,
+  "lpf": {
+    "cutoff": 800,
+    "sweep": -1
+  },
+  "volume": 0.42,
+  "priority": 40,
+  "maxInstances": 1,
+  "minIntervalMs": 200
+}

@@ -1,0 +1,14 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "ボス部屋の扉が下りきった（契約 12.5、0.3 秒）。重い鉄の「ガシャン」: 低く絞ったノイズの強い頭と、粗く量子化した尾",
+  "wave": "noise",
+  "env": { "attack": 0, "sustain": 30, "punch": 1.0, "decay": 270 },
+  "freq": 2600,
+  "slide": -24,
+  "lpf": { "cutoff": 1400, "sweep": -2, "resonance": 0.4 },
+  "crush": { "rateHz": 16000, "bits": 6 },
+  "volume": 0.5,
+  "priority": 70,
+  "maxInstances": 1,
+  "minIntervalMs": 150
+}

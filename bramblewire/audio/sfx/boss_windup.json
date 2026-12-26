@@ -1,0 +1,16 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "予備動作の始まり（契約 12.5、0.3 秒。全技共通。鳴らす側が技で高さを替える: slam −6 / columns +5）。電気が溜まる「ジジジ…」: 細い矩形の上昇 + 速いビブラートで唸らせる",
+  "wave": "square",
+  "duty": 0.125,
+  "dutySweep": 0.6,
+  "env": { "attack": 20, "sustain": 200, "decay": 80 },
+  "freq": 260,
+  "slide": 50,
+  "vibrato": { "depth": 0.7, "speed": 32 },
+  "lpf": { "cutoff": 3200, "resonance": 0.4 },
+  "volume": 0.22,
+  "priority": 60,
+  "maxInstances": 1,
+  "minIntervalMs": 100
+}

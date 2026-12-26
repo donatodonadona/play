@@ -1,0 +1,144 @@
+{
+ "format": "gamekit-chip/1",
+ "title": "Choir windup (great)",
+ "notes": "大きい敵（organ・anthem）の予兆（約 0.70 秒 + 余韻）。空の敵の水晶（高く速く上がる）・砲台の鐘（打って減衰）と分け、低いパイプオルガン（矩形の 5 度と 8 度の和音、フィルタがゆっくり開く）と合唱の「アー」を遅い立ち上がりで膨らませる「聖歌隊が息を吸う」音。全声部を毎秒 5 半音で上げる。聞いた瞬間に重いと分かる低さ。A の 5 度と 8 度だけ。1 拍 = 0.70 秒（86 BPM・1/4 拍子）",
+ "tempo": 86,
+ "meter": [
+  1,
+  4
+ ],
+ "master": {
+  "volume": 0.182
+ },
+ "reverb": {
+  "size": 0.6,
+  "damp": 0.5,
+  "mix": 0.2,
+  "predelay": 10,
+  "lowCut": 280
+ },
+ "sfx": {
+  "priority": 45,
+  "maxInstances": 2,
+  "minIntervalMs": 120
+ },
+ "channels": [
+  {
+   "id": "pipe",
+   "kind": "square",
+   "inst": "pipe",
+   "volume": 1,
+   "pan": -0.1
+  },
+  {
+   "id": "choir",
+   "kind": "saw",
+   "inst": "choir",
+   "volume": 0.8,
+   "pan": 0.1
+  },
+  {
+   "id": "root",
+   "kind": "saw",
+   "inst": "root",
+   "volume": 0.8,
+   "pan": 0
+  }
+ ],
+ "instruments": {
+  "pipe": {
+   "wave": "square",
+   "duty": 30,
+   "chord": true,
+   "slide": 5,
+   "unison": {
+    "voices": 2,
+    "detune": 6,
+    "spread": 0.5
+   },
+   "filter": {
+    "cutoff": 500,
+    "q": 1,
+    "env": 1.8,
+    "attack": 450,
+    "decay": 400,
+    "sustain": 0.8,
+    "keytrack": 0.4
+   },
+   "env": {
+    "a": 220,
+    "d": 0,
+    "s": 1,
+    "r": 260
+   },
+   "reverb": 0.5,
+   "volume": 0.45
+  },
+  "choir": {
+   "wave": "saw",
+   "chord": true,
+   "unison": {
+    "voices": 3,
+    "detune": 18,
+    "spread": 1
+   },
+   "filter": {
+    "type": "bp",
+    "cutoff": 820,
+    "q": 1.3,
+    "keytrack": 0.3
+   },
+   "env": {
+    "a": 260,
+    "d": 0,
+    "s": 1,
+    "r": 300
+   },
+   "vibrato": {
+    "depth": 13,
+    "rate": 5.3,
+    "delay": 200
+   },
+   "reverb": 0.7,
+   "volume": 0.9,
+   "slide": 5
+  },
+  "root": {
+   "wave": "saw",
+   "slide": 5,
+   "filter": {
+    "cutoff": 300,
+    "q": 0.8
+   },
+   "env": {
+    "a": 160,
+    "d": 0,
+    "s": 1,
+    "r": 220
+   },
+   "reverb": 0.3,
+   "volume": 0.6
+  }
+ },
+ "patterns": {
+  "pipe": "q8 o3 {0 7 12} a4 |",
+  "choir": "q8 o4 {0 7 12} a4 |",
+  "root": "q8 o2 a4 |"
+ },
+ "sections": [
+  {
+   "name": "J",
+   "bars": 1,
+   "harmony": "A",
+   "tracks": {
+    "pipe": "pipe",
+    "choir": "choir",
+    "root": "root"
+   }
+  }
+ ],
+ "order": [
+  "J"
+ ],
+ "loop": null
+}

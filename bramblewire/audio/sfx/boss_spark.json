@@ -1,0 +1,13 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "火花を 1 つ落とす（契約 12.5、0.1 秒）。金属的な短周期ノイズの「パチッ」。火花の雨（5 発）で積み重ならないよう小さく、間隔を置く",
+  "wave": "noise_short",
+  "env": { "attack": 0, "sustain": 10, "punch": 0.8, "decay": 80 },
+  "freq": 14000,
+  "slide": -40,
+  "hpf": { "cutoff": 1500 },
+  "volume": 0.24,
+  "priority": 40,
+  "maxInstances": 3,
+  "minIntervalMs": 40
+}

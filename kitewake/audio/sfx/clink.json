@@ -1,0 +1,67 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "効かない所への命中の高い「チッ」（約 0.15 秒）。小さな硝子の打音（正弦 5.2kHz）+ 頭の雑音の一瞬。shield_block と同時に鳴ることがある",
+  "layers": [
+    {
+      "wave": "sine",
+      "freq": 5200,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 120,
+        "curve": 3.5
+      },
+      "gainDb": -6,
+      "jitter": {
+        "semis": 2
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 0,
+        "sustain": 1,
+        "decay": 14
+      },
+      "hpf": {
+        "cutoff": 4000
+      },
+      "gainDb": -6
+    },
+    {
+      "wave": "square",
+      "freq": 2600,
+      "env": {
+        "attack": 0,
+        "sustain": 4,
+        "decay": 30,
+        "curve": 2
+      },
+      "duty": 0.25,
+      "slide": -200,
+      "hpf": {
+        "cutoff": 1000
+      },
+      "gainDb": -16,
+      "jitter": {
+        "semis": 2
+      }
+    }
+  ],
+  "volume": 0.837,
+  "reverb": {
+    "size": 0.55,
+    "damp": 0.5,
+    "mix": 0.18,
+    "predelay": 8,
+    "lowCut": 300
+  },
+  "variants": 4,
+  "vary": {
+    "pitch": 0.8
+  },
+  "priority": 35,
+  "maxInstances": 2,
+  "minIntervalMs": 40
+}

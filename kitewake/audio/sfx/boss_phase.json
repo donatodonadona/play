@@ -1,0 +1,152 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "ボスの段階が変わった・核が開いた（鳴らす側が pitch 5 / 7 も使う、約 1.1 秒）。水晶が軋んで割れ、歌が昂ぶる: のこぎり波 2 本が唸りながら上がる（共鳴つきのフィルタが開く）+ 硝子の割れ（雑音の頭と高い打音 3 つ）+ 低い胴鳴り + 残響",
+  "layers": [
+    {
+      "wave": "saw",
+      "freq": 110,
+      "env": {
+        "attack": 20,
+        "sustain": 420,
+        "decay": 500,
+        "curve": 1.6
+      },
+      "slide": 26,
+      "vibrato": {
+        "depth": 0.5,
+        "speed": 12
+      },
+      "lpf": {
+        "cutoff": 700,
+        "sweep": 1.6,
+        "resonance": 0.45
+      },
+      "drive": 0.3,
+      "gainDb": -4,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "saw",
+      "freq": 110.8,
+      "env": {
+        "attack": 20,
+        "sustain": 420,
+        "decay": 500,
+        "curve": 1.6
+      },
+      "slide": 26,
+      "vibrato": {
+        "depth": 0.5,
+        "speed": 11
+      },
+      "lpf": {
+        "cutoff": 700,
+        "sweep": 1.6,
+        "resonance": 0.45
+      },
+      "drive": 0.3,
+      "gainDb": -4,
+      "pan": 0.4,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 70,
+      "env": {
+        "attack": 0,
+        "sustain": 40,
+        "decay": 500,
+        "punch": 0.6,
+        "curve": 2.2
+      },
+      "slide": -30,
+      "drive": 0.4,
+      "gainDb": -3,
+      "send": 0
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 0,
+        "sustain": 10,
+        "decay": 220,
+        "curve": 2.5
+      },
+      "hpf": {
+        "cutoff": 2500
+      },
+      "gainDb": -7,
+      "width": 8
+    },
+    {
+      "wave": "sine",
+      "freq": 3322,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 300,
+        "curve": 4
+      },
+      "at": 10,
+      "gainDb": -14,
+      "pan": -0.4,
+      "jitter": {
+        "semis": 2,
+        "ms": 15
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 4435,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 260,
+        "curve": 4
+      },
+      "at": 40,
+      "gainDb": -15,
+      "pan": 0.4,
+      "jitter": {
+        "semis": 2,
+        "ms": 15
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 2489,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 340,
+        "curve": 4
+      },
+      "at": 75,
+      "gainDb": -15,
+      "jitter": {
+        "semis": 2,
+        "ms": 20
+      }
+    }
+  ],
+  "volume": 0.269,
+  "reverb": {
+    "size": 0.86,
+    "damp": 0.4,
+    "mix": 0.34,
+    "predelay": 22,
+    "lowCut": 220
+  },
+  "variants": 3,
+  "vary": {
+    "pitch": 0.2
+  },
+  "priority": 85,
+  "maxInstances": 1,
+  "minIntervalMs": 500
+}

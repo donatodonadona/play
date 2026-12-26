@@ -1,0 +1,858 @@
+{
+ "format": "gamekit-chip/1",
+ "title": "Cantor (Boss)",
+ "notes": "ボス「先唱者 / Cantor」の曲（2026-11-06 作り直し。歪んだギターをやめ、管弦楽と「歌う水晶」の合唱にした）。C# マイナー（属和音 G# の導音 B#（= C）を使う和声的短音階）、168 BPM、4/4。編成 13 声: 主旋律のトランペット・ホルン・金管の和音・弦の和音・弦の刻み（16 分）・低弦・聖歌隊の合唱（帯域通過の「アー」の和音）・水晶の鐘（非整数倍の FM。16 分の分散和音で歌う）・ティンパニ・和太鼓・大太鼓・小太鼓・シンバル。イントロ 4 小節（金管と合唱の長い C#m → A G#、ティンパニの連打と和太鼓。ループしない）→ A（主題。C#-G#-C#-D#-E と上がる動機）→ B（A・B で持ち上げて G# で溜める）→ C（サビ。合唱と水晶の鐘が全開）→ D（ブリッジ。半分の速さに聞こえる大太鼓と長い音の主旋律・ホルンのオクターブ）→ C2（サビの繰り返し）→ A へ。ループ 40 小節 = 57.1 秒。段階の編成（kits/railshooter がボスの段階で phase1〜3 を渡す。渡らなければ全部 = phase3）: phase1 = 主旋律・金管・弦の刻み・低弦・打楽器一式（最初から推進力は全開）、phase2 = それにホルン・弦の和音・水晶の鐘、phase3 = さらに聖歌隊の合唱（敵が歌い出す）。",
+ "tempo": 168,
+ "meter": [
+  4,
+  4
+ ],
+ "master": {
+  "volume": 0.22
+ },
+ "delay": {
+  "beats": 0.5,
+  "feedback": 0.25,
+  "mix": 0.26,
+  "damp": 0.55
+ },
+ "reverb": {
+  "size": 0.86,
+  "damp": 0.45,
+  "mix": 0.32,
+  "predelay": 16,
+  "lowCut": 260
+ },
+ "channels": [
+  {
+   "id": "lead",
+   "kind": "saw",
+   "inst": "trumpet",
+   "volume": 0.84,
+   "pan": 0.0
+  },
+  {
+   "id": "horn",
+   "kind": "square",
+   "inst": "horn",
+   "volume": 0.4,
+   "pan": -0.3
+  },
+  {
+   "id": "brass",
+   "kind": "saw",
+   "inst": "brass",
+   "volume": 1.0,
+   "pan": 0.25
+  },
+  {
+   "id": "strings",
+   "kind": "saw",
+   "inst": "strings",
+   "volume": 0.85,
+   "pan": 0.0
+  },
+  {
+   "id": "stac",
+   "kind": "saw",
+   "inst": "stac",
+   "volume": 0.85,
+   "pan": -0.15
+  },
+  {
+   "id": "lowstr",
+   "kind": "saw",
+   "inst": "lowstr",
+   "volume": 0.66,
+   "pan": 0.0
+  },
+  {
+   "id": "choir",
+   "kind": "saw",
+   "inst": "choir",
+   "volume": 0.7,
+   "pan": 0.0
+  },
+  {
+   "id": "crystal",
+   "kind": "sine",
+   "inst": "crystal",
+   "volume": 0.54,
+   "pan": 0.4
+  },
+  {
+   "id": "timp",
+   "kind": "sine",
+   "inst": "timp",
+   "volume": 0.4,
+   "pan": -0.1
+  },
+  {
+   "id": "taiko",
+   "kind": "sine",
+   "inst": "taiko",
+   "volume": 0.35,
+   "pan": -0.2
+  },
+  {
+   "id": "bd",
+   "kind": "sine",
+   "inst": "bd",
+   "volume": 0.52,
+   "pan": 0.0
+  },
+  {
+   "id": "snare",
+   "kind": "sine",
+   "inst": "snare",
+   "volume": 0.6,
+   "pan": 0.1
+  },
+  {
+   "id": "cym",
+   "kind": "white",
+   "inst": "crash",
+   "volume": 1.0,
+   "pan": 0.3
+  }
+ ],
+ "arrangements": {
+  "phase1": [
+   "lead",
+   "brass",
+   "stac",
+   "lowstr",
+   "timp",
+   "taiko",
+   "bd",
+   "snare",
+   "cym"
+  ],
+  "phase2": [
+   "lead",
+   "brass",
+   "stac",
+   "lowstr",
+   "timp",
+   "taiko",
+   "bd",
+   "snare",
+   "cym",
+   "horn",
+   "strings",
+   "crystal"
+  ],
+  "phase3": [
+   "lead",
+   "brass",
+   "stac",
+   "lowstr",
+   "timp",
+   "taiko",
+   "bd",
+   "snare",
+   "cym",
+   "horn",
+   "strings",
+   "crystal",
+   "choir"
+  ]
+ },
+ "instruments": {
+  "trumpet": {
+   "wave": "saw",
+   "unison": {
+    "voices": 2,
+    "detune": 7,
+    "spread": 0.2
+   },
+   "filter": {
+    "cutoff": 1600,
+    "q": 1.0,
+    "env": 1.3,
+    "attack": 30,
+    "decay": 320,
+    "sustain": 0.55,
+    "keytrack": 0.7
+   },
+   "env": {
+    "a": 22,
+    "d": 220,
+    "s": 0.82,
+    "r": 140
+   },
+   "vibrato": {
+    "depth": 16,
+    "rate": 5.4,
+    "delay": 320
+   },
+   "delay": 0.12,
+   "reverb": 0.32,
+   "volume": 0.5
+  },
+  "horn": {
+   "wave": "square",
+   "duty": 45,
+   "unison": {
+    "voices": 2,
+    "detune": 5,
+    "spread": 0.35
+   },
+   "filter": {
+    "cutoff": 650,
+    "q": 0.8,
+    "env": 1.1,
+    "attack": 90,
+    "decay": 420,
+    "sustain": 0.6,
+    "keytrack": 0.5
+   },
+   "env": {
+    "a": 55,
+    "d": 200,
+    "s": 0.9,
+    "r": 220
+   },
+   "vibrato": {
+    "depth": 8,
+    "rate": 4.8,
+    "delay": 400
+   },
+   "reverb": 0.48,
+   "volume": 0.46
+  },
+  "brass": {
+   "wave": "saw",
+   "chord": true,
+   "unison": {
+    "voices": 2,
+    "detune": 10,
+    "spread": 0.5
+   },
+   "filter": {
+    "cutoff": 650,
+    "q": 0.9,
+    "env": 2.0,
+    "attack": 40,
+    "decay": 340,
+    "sustain": 0.45,
+    "keytrack": 0.6
+   },
+   "env": {
+    "a": 22,
+    "d": 260,
+    "s": 0.75,
+    "r": 150
+   },
+   "reverb": 0.36,
+   "volume": 0.4
+  },
+  "brass_long": {
+   "wave": "saw",
+   "chord": true,
+   "unison": {
+    "voices": 2,
+    "detune": 10,
+    "spread": 0.5
+   },
+   "filter": {
+    "cutoff": 600,
+    "q": 0.9,
+    "env": 1.6,
+    "attack": 220,
+    "decay": 700,
+    "sustain": 0.55,
+    "keytrack": 0.6
+   },
+   "env": {
+    "a": 120,
+    "d": 300,
+    "s": 0.85,
+    "r": 320
+   },
+   "reverb": 0.4,
+   "volume": 0.4
+  },
+  "strings": {
+   "wave": "saw",
+   "chord": true,
+   "unison": {
+    "voices": 2,
+    "detune": 16,
+    "spread": 0.9
+   },
+   "filter": {
+    "cutoff": 3400,
+    "q": 0.6,
+    "keytrack": 0.4
+   },
+   "env": {
+    "a": 260,
+    "d": 0,
+    "s": 1,
+    "r": 650
+   },
+   "vibrato": {
+    "depth": 8,
+    "rate": 5.2,
+    "delay": 260
+   },
+   "reverb": 0.55,
+   "volume": 0.3
+  },
+  "stac": {
+   "wave": "saw",
+   "chord": true,
+   "unison": {
+    "voices": 2,
+    "detune": 12,
+    "spread": 0.8
+   },
+   "filter": {
+    "cutoff": 2100,
+    "q": 0.8,
+    "env": 1.2,
+    "decay": 70,
+    "keytrack": 0.4
+   },
+   "env": {
+    "a": 3,
+    "d": 85,
+    "s": 0.18,
+    "r": 55
+   },
+   "reverb": 0.3,
+   "volume": 0.8
+  },
+  "lowstr": {
+   "wave": "saw",
+   "unison": {
+    "voices": 2,
+    "detune": 6,
+    "spread": 0.2
+   },
+   "filter": {
+    "cutoff": 520,
+    "q": 0.9,
+    "env": 1.0,
+    "decay": 110,
+    "sustain": 0.35,
+    "keytrack": 0.5
+   },
+   "env": {
+    "a": 6,
+    "d": 120,
+    "s": 0.6,
+    "r": 70
+   },
+   "reverb": 0.15,
+   "volume": 0.62
+  },
+  "lowstr_long": {
+   "wave": "saw",
+   "unison": {
+    "voices": 2,
+    "detune": 6,
+    "spread": 0.2
+   },
+   "filter": {
+    "cutoff": 420,
+    "q": 0.8,
+    "keytrack": 0.5
+   },
+   "env": {
+    "a": 120,
+    "d": 0,
+    "s": 1,
+    "r": 400
+   },
+   "reverb": 0.25,
+   "volume": 0.6
+  },
+  "choir": {
+   "wave": "saw",
+   "chord": true,
+   "unison": {
+    "voices": 3,
+    "detune": 18,
+    "spread": 1
+   },
+   "filter": {
+    "type": "bp",
+    "cutoff": 820,
+    "q": 1.3,
+    "keytrack": 0.3
+   },
+   "env": {
+    "a": 450,
+    "d": 0,
+    "s": 1,
+    "r": 900
+   },
+   "vibrato": {
+    "depth": 13,
+    "rate": 5.3,
+    "delay": 200
+   },
+   "reverb": 0.7,
+   "volume": 0.9
+  },
+  "crystal": {
+   "wave": "sine",
+   "fm": {
+    "ratio": 2.76,
+    "index": 2.6,
+    "decay": 260,
+    "sustain": 0.15
+   },
+   "env": {
+    "a": 1,
+    "d": 800,
+    "s": 0,
+    "r": 350
+   },
+   "delay": 0.32,
+   "reverb": 0.6,
+   "volume": 0.32
+  },
+  "timp": {
+   "wave": "sine",
+   "sweep": {
+    "semis": 2.5,
+    "ms": 50
+   },
+   "noiseMix": 0.07,
+   "drive": 0.12,
+   "env": {
+    "a": 1,
+    "d": 1000,
+    "s": 0,
+    "r": 250
+   },
+   "reverb": 0.42,
+   "volume": 0.85
+  },
+  "timp_roll": {
+   "wave": "sine",
+   "sweep": {
+    "semis": 1.5,
+    "ms": 30
+   },
+   "noiseMix": 0.07,
+   "drive": 0.1,
+   "env": {
+    "a": 1,
+    "d": 260,
+    "s": 0,
+    "r": 80
+   },
+   "reverb": 0.42,
+   "volume": 0.6
+  },
+  "taiko": {
+   "wave": "sine",
+   "sweep": {
+    "semis": 9,
+    "ms": 70
+   },
+   "noiseMix": 0.1,
+   "drive": 0.25,
+   "env": {
+    "a": 0,
+    "d": 520,
+    "s": 0,
+    "r": 60
+   },
+   "reverb": 0.38,
+   "volume": 0.9
+  },
+  "bd": {
+   "wave": "sine",
+   "sweep": {
+    "semis": 14,
+    "ms": 55
+   },
+   "drive": 0.3,
+   "noiseMix": 0.04,
+   "env": {
+    "a": 0,
+    "d": 520,
+    "s": 0,
+    "r": 60
+   },
+   "reverb": 0.3,
+   "volume": 1
+  },
+  "snare": {
+   "wave": "sine",
+   "sweep": {
+    "semis": 6,
+    "ms": 18
+   },
+   "noiseMix": 0.72,
+   "filter": {
+    "cutoff": 6500,
+    "q": 0.7
+   },
+   "env": {
+    "a": 0,
+    "d": 170,
+    "s": 0,
+    "r": 25
+   },
+   "reverb": 0.32,
+   "volume": 0.9
+  },
+  "crash": {
+   "wave": "white",
+   "filter": {
+    "type": "hp",
+    "cutoff": 3400,
+    "q": 0.5
+   },
+   "env": {
+    "a": 0,
+    "d": 1900,
+    "s": 0,
+    "r": 400
+   },
+   "reverb": 0.35,
+   "volume": 0.5
+  },
+  "swell": {
+   "wave": "white",
+   "filter": {
+    "type": "hp",
+    "cutoff": 3000,
+    "q": 0.5
+   },
+   "env": {
+    "a": 1500,
+    "d": 0,
+    "s": 1,
+    "r": 80
+   },
+   "reverb": 0.45,
+   "volume": 0.17
+  },
+  "tri": {
+   "wave": "white",
+   "filter": {
+    "type": "hp",
+    "cutoff": 8000,
+    "q": 0.7
+   },
+   "env": {
+    "a": 0,
+    "d": 45,
+    "s": 0,
+    "r": 10
+   },
+   "volume": 0.7
+  }
+ },
+ "kit": {
+  "K": {
+   "inst": "bd",
+   "note": "a1"
+  },
+  "S": {
+   "inst": "snare",
+   "note": "g3"
+  },
+  "G": {
+   "inst": "snare",
+   "note": "g3",
+   "v": 6
+  },
+  "C": {
+   "inst": "crash",
+   "note": "c6"
+  },
+  "W": {
+   "inst": "swell",
+   "note": "c6"
+  },
+  "H": {
+   "inst": "tri",
+   "note": "c6"
+  },
+  "J": {
+   "inst": "tri",
+   "note": "c6",
+   "v": 8
+  },
+  "T": {
+   "inst": "taiko",
+   "note": "e2"
+  },
+  "U": {
+   "inst": "taiko",
+   "note": "a1"
+  }
+ },
+ "patterns": {
+  "ST_M": "o4 {0 4 7 12} c+1 |",
+  "SP_M": "o4 {0 4 7} l16 c+8 c+ c+ c+8 c+8 c+8 c+ c+ c+8 c+8 |",
+  "SP8_M": "o4 {0 4 7} l8 v15 c+ v10 c+ c+ v15 c+ v10 c+ c+ v15 c+ v10 c+ |",
+  "SP16_M": "o4 {0 4 7} l16 v15 c+ v9 c+ c+ c+ v13 c+ v9 c+ c+ c+ v15 c+ v9 c+ c+ c+ v13 c+ v9 c+ v13 c+ v9 c+ |",
+  "BR_M": "o3 {0 4 7 12} c+4. c+8 r8 c+8 c+4 |",
+  "BRH_M": "o3 {0 4 7 12} c+2 r8 c+8 c+4 |",
+  "BRL_M": "@brass_long o3 {0 4 7 12} c+1 |",
+  "CHO_M": "o4 {0 4 7 12} c+1 |",
+  "ST_m": "o4 {0 3 7 12} c+1 |",
+  "SP_m": "o4 {0 3 7} l16 c+8 c+ c+ c+8 c+8 c+8 c+ c+ c+8 c+8 |",
+  "SP8_m": "o4 {0 3 7} l8 v15 c+ v10 c+ c+ v15 c+ v10 c+ c+ v15 c+ v10 c+ |",
+  "SP16_m": "o4 {0 3 7} l16 v15 c+ v9 c+ c+ c+ v13 c+ v9 c+ c+ c+ v15 c+ v9 c+ c+ c+ v13 c+ v9 c+ v13 c+ v9 c+ |",
+  "BR_m": "o3 {0 3 7 12} c+4. c+8 r8 c+8 c+4 |",
+  "BRH_m": "o3 {0 3 7 12} c+2 r8 c+8 c+4 |",
+  "BRL_m": "@brass_long o3 {0 3 7 12} c+1 |",
+  "CHO_m": "o4 {0 3 7 12} c+1 |",
+  "ST_s": "o4 {0 5 7 12} c+1 |",
+  "SP_s": "o4 {0 5 7} l16 c+8 c+ c+ c+8 c+8 c+8 c+ c+ c+8 c+8 |",
+  "SP8_s": "o4 {0 5 7} l8 v15 c+ v10 c+ c+ v15 c+ v10 c+ c+ v15 c+ v10 c+ |",
+  "SP16_s": "o4 {0 5 7} l16 v15 c+ v9 c+ c+ c+ v13 c+ v9 c+ c+ c+ v15 c+ v9 c+ c+ c+ v13 c+ v9 c+ v13 c+ v9 c+ |",
+  "BR_s": "o3 {0 5 7 12} c+4. c+8 r8 c+8 c+4 |",
+  "BRH_s": "o3 {0 5 7 12} c+2 r8 c+8 c+4 |",
+  "BRL_s": "@brass_long o3 {0 5 7 12} c+1 |",
+  "CHO_s": "o4 {0 5 7 12} c+1 |",
+  "ST_d": "o4 {0 3 6 12} c+1 |",
+  "SP_d": "o4 {0 3 6} l16 c+8 c+ c+ c+8 c+8 c+8 c+ c+ c+8 c+8 |",
+  "SP8_d": "o4 {0 3 6} l8 v15 c+ v10 c+ c+ v15 c+ v10 c+ c+ v15 c+ v10 c+ |",
+  "SP16_d": "o4 {0 3 6} l16 v15 c+ v9 c+ c+ c+ v13 c+ v9 c+ c+ c+ v15 c+ v9 c+ c+ c+ v13 c+ v9 c+ v13 c+ v9 c+ |",
+  "BR_d": "o3 {0 3 6 12} c+4. c+8 r8 c+8 c+4 |",
+  "BRH_d": "o3 {0 3 6 12} c+2 r8 c+8 c+4 |",
+  "BRL_d": "@brass_long o3 {0 3 6 12} c+1 |",
+  "CHO_d": "o4 {0 3 6 12} c+1 |",
+  "LS": "o2 l8 c+ o3 c+ o2 c+ o3 c+ o2 c+ o3 c+ o2 c+ o3 c+ |",
+  "LSG": "o2 l16 c+8 c+ c+ o3 c+8 o2 c+8 c+8 c+ c+ o3 c+8 o2 c+8 |",
+  "LS16": "o2 l16 c+ c+ o3 c+ o2 c+ c+ c+ o3 c+ o2 c+ c+ c+ o3 c+ o2 c+ c+ c+ o3 c+ o2 c+ |",
+  "LL": "@lowstr_long o2 c+1 |",
+  "TP": "o2 c+4 r2 c+4 |",
+  "TP4": "o2 c+4 c+4 c+4 c+4 |",
+  "TPR": "@timp_roll o2 l16 c+ c+ c+ c+ c+ c+ c+ c+ c+ c+ c+ c+ @timp v15 c+4 |",
+  "TP1": "o2 c+1 |",
+  "BD": "K4 r4 K4 r4 |",
+  "BD2": "K4 r4 K4 r8 K8 |",
+  "BDC": "K4 r8 K8 K4 r4 |",
+  "BD1": "K1 |",
+  "BDH": "K2 K2 |",
+  "BDE": "K4 r2 K8 K8 |",
+  "SN": "S8 G16 G16 S8 G8 S8 G16 G16 S8 G8 |",
+  "SNL": "r4 G4 r4 G4 |",
+  "SNB": "r4 S4 r4 S8 G16 G16 |",
+  "SNR": "l16 G G S G G G S G S S S S S S S S |",
+  "SNF": "l16 r4 r8 G G S S S S S S S S |",
+  "C1": "C1 |",
+  "W1": "W1 |",
+  "TR": "r8 J8 r8 H8 r8 J8 r8 H8 |",
+  "TR16": "l16 J J H J J J H J J J H J J J H J |",
+  "CW": "W2 r4 C4 |",
+  "HP_M": "o4 l16 c+ e g+ o5 c+ e g+ e c+ o4 g+ e c+ e g+ o5 c+ o4 g+ e |",
+  "HP_m": "o4 l16 c+ e g+ o5 c+ e g+ e c+ o4 g+ e c+ e g+ o5 c+ o4 g+ e |",
+  "BL_A": [
+   "o5 c+4. o4 g+8 o5 c+8 d+8 e4 |",
+   "o5 e4. c+8 o4 a4 e4 |",
+   "o4 f+8 g+8 a8 b8 o5 c+4 o4 a4 |",
+   "o4 g+2 o5 c4 d+4 |",
+   "o5 c+4. o4 g+8 o5 c+8 d+8 e4 |",
+   "o5 e8 f+8 e8 d+8 c+4 e4 |",
+   "o5 d+4. c+8 o4 b4 f+4 |",
+   "o4 g+2. r4 |"
+  ],
+  "BL_B": [
+   "o5 c+8 e8 a8 g+8 a4 e4 |",
+   "o5 f+4. e8 d+4 o4 b4 |",
+   "o5 e4 d+8 e8 g+4 e4 |",
+   "o5 c+2. r4 |",
+   "o5 c+8 e8 a8 g+8 a4 o6 c+4 |",
+   "o5 b4. a8 f+4 d+4 |",
+   "o5 d+4 c4 o4 g+4 o5 c4 |",
+   "o5 d+2. r4 |"
+  ],
+  "BL_C": [
+   "o5 g+2 e4 c+4 |",
+   "o5 f+2 d+4 o4 b4 |",
+   "o5 e4. f+8 e4 c+4 |",
+   "o5 d+2. c4 |",
+   "o5 g+4. a8 g+4 e4 |",
+   "o5 f+4. g+8 f+4 d+4 |",
+   "o5 e8 f+8 g+8 a8 o6 c+4 o5 a4 |",
+   "o5 g+2. r4 |"
+  ],
+  "BL_D": [
+   "o5 a2. g+4 |",
+   "o5 g+2 d+2 |",
+   "o5 e2. c+4 |",
+   "o5 c+1 |",
+   "o5 f+2 a2 |",
+   "o5 g+2 o6 c2 |",
+   "o6 c+2. o5 a4 |",
+   "o5 g+2 d+4 c4 |"
+  ],
+  "BH_A": [
+   "o4 e1 |",
+   "o4 e1 |",
+   "o4 f+1 |",
+   "o4 g+2 d+2 |",
+   "o4 e1 |",
+   "o4 c+1 |",
+   "o4 d+1 |",
+   "o4 c2 d+2 |"
+  ],
+  "BH_B": [
+   "o4 e1 |",
+   "o4 f+1 |",
+   "o4 e1 |",
+   "o4 g+1 |",
+   "o4 e1 |",
+   "o4 d+1 |",
+   "o4 d+1 |",
+   "o4 c1 |"
+  ],
+  "BH_C": [
+   "o4 e2 g+2 |",
+   "o4 d+2 f+2 |",
+   "o4 c+2 e2 |",
+   "o4 c2 g+2 |",
+   "o4 e2 c+2 |",
+   "o4 d+2 o3 b2 |",
+   "o4 c+2 e2 |",
+   "o4 d+2 c2 |"
+  ],
+  "CR_m": "o5 l16 c+ g+ e o6 c+ o5 g+ e c+ g+ e o6 c+ o5 g+ e o6 e c+ o5 g+ e |",
+  "CR_M": "o5 l16 c+ g+ f o6 c+ o5 g+ f c+ g+ f o6 c+ o5 g+ f o6 f c+ o5 g+ f |",
+  "CR_s": "o5 l16 c+ g+ f+ o6 c+ o5 g+ f+ c+ g+ f+ o6 c+ o5 g+ f+ o6 f+ c+ o5 g+ f+ |",
+  "CR_d": "o5 l16 c+ g e o6 c+ o5 g e c+ g e o6 c+ o5 g e o6 e c+ o5 g e |",
+  "CRS": "o6 c+2 o5 g+2 |",
+  "TK": "T8 r8 U8 T8 r8 T8 U8 r8 |",
+  "TK2": "T8 T16 T16 U8 T8 T8 T16 T16 U8 U8 |",
+  "TKH": "U4 r4 T4 r8 T8 |"
+ },
+ "sections": [
+  {
+   "name": "I",
+   "bars": 4,
+   "harmony": "C#m C#m A G#",
+   "tracks": {
+    "brass": "BRL_m BRL_m BRL_M-4 BRL_M-5",
+    "choir": "CHO_m CHO_m CHO_M-4 CHO_M-5",
+    "lowstr": "LL LL LL-4 LL-5",
+    "timp": "TPR TPR TPR-4 TPR-5",
+    "taiko": "TKH*3 TK2",
+    "cym": "W1 _ W1 C1",
+    "bd": "BD1 _ BD1 BDH",
+    "crystal": "CRS _ CRS _"
+   }
+  },
+  {
+   "name": "A",
+   "bars": 8,
+   "harmony": "C#m A F#m G# C#m A B G#",
+   "tracks": {
+    "lead": "BL_A",
+    "brass": "BR_m BR_M-4 BR_m-7 BR_M-5 BR_m BR_M-4 BR_M-2 BR_M-5",
+    "stac": "SP16_m SP16_M-4 SP16_m-7 SP16_M-5 SP16_m SP16_M-4 SP16_M-2 SP16_M-5",
+    "lowstr": "LS16 LS16-4 LS16-7 LS16-5 LS16 LS16-4 LS16-2 LS16-5",
+    "timp": "TP TP-4 TP-7 TP-5 TP TP-4 TP-2 TP-5",
+    "bd": "BDC*8",
+    "snare": "SNB*7 SNR",
+    "taiko": "TK*8",
+    "cym": "C1 TR16*3 C1 TR16*3",
+    "horn": "BH_A",
+    "strings": "ST_m ST_M-4 ST_m-7 ST_M-5 ST_m ST_M-4 ST_M-2 ST_M-5",
+    "choir": "CHO_m CHO_M-4 CHO_m-7 CHO_M-5 CHO_m CHO_M-4 CHO_M-2 CHO_M-5",
+    "crystal": "CR_m CR_M-4 CR_m-7 CR_M-5 CR_m CR_M-4 CR_M-2 CR_M-5"
+   }
+  },
+  {
+   "name": "B",
+   "bars": 8,
+   "harmony": "A B C#m C#m A B G# G#",
+   "tracks": {
+    "lead": "BL_B",
+    "brass": "BRH_M-4 BRH_M-2 BRH_m BRH_m BRH_M-4 BRH_M-2 BRH_M-5 BRH_M-5",
+    "stac": "SP_M-4 SP_M-2 SP_m SP_m SP_M-4 SP_M-2 SP_M-5 SP_M-5",
+    "lowstr": "LSG-4 LSG-2 LSG LSG LSG-4 LSG-2 LSG-5 LSG-5",
+    "timp": "TP-4 TP-2 TP TP TP-4 TP-2 TP-5 TP-5",
+    "bd": "BD2*8",
+    "snare": "SN*7 SNR",
+    "taiko": "TKH*8",
+    "cym": "TR*7 CW",
+    "horn": "BH_B",
+    "strings": "ST_M-4 ST_M-2 ST_m ST_m ST_M-4 ST_M-2 ST_M-5 ST_M-5",
+    "choir": "CHO_M-4 CHO_M-2 CHO_m CHO_m CHO_M-4 CHO_M-2 CHO_M-5 CHO_M-5",
+    "crystal": "CRS*8"
+   }
+  },
+  {
+   "name": "C",
+   "bars": 8,
+   "harmony": "C#m B A G# C#m B A G#",
+   "tracks": {
+    "lead": "BL_C",
+    "brass": "BR_m BR_M-2 BR_M-4 BR_M-5 BR_m BR_M-2 BR_M-4 BR_M-5",
+    "stac": "SP16_m SP16_M-2 SP16_M-4 SP16_M-5 SP16_m SP16_M-2 SP16_M-4 SP16_M-5",
+    "lowstr": "LS16 LS16-2 LS16-4 LS16-5 LS16 LS16-2 LS16-4 LS16-5",
+    "timp": "TP4 TP4-2 TP4-4 TP4-5 TP4 TP4-2 TP4-4 TP4-5",
+    "bd": "BDC*8",
+    "snare": "SN*8",
+    "taiko": "TK2*8",
+    "cym": "C1 TR16*3 C1 TR16*3",
+    "horn": "BH_C",
+    "strings": "ST_m ST_M-2 ST_M-4 ST_M-5 ST_m ST_M-2 ST_M-4 ST_M-5",
+    "choir": "CHO_m CHO_M-2 CHO_M-4 CHO_M-5 CHO_m CHO_M-2 CHO_M-4 CHO_M-5",
+    "crystal": "CR_m CR_M-2 CR_M-4 CR_M-5 CR_m CR_M-2 CR_M-4 CR_M-5"
+   }
+  },
+  {
+   "name": "D",
+   "bars": 8,
+   "harmony": "F#m G# C#m A F#m G# A G#",
+   "tracks": {
+    "lead": "BL_D",
+    "brass": "BRL_m-7 BRL_M-5 BRL_m BRL_M-4 BRL_m-7 BRL_M-5 BRL_M-4 BRL_M-5",
+    "stac": "SP8_m-7 SP8_M-5 SP8_m SP8_M-4 SP8_m-7 SP8_M-5 SP8_M-4 SP8_M-5",
+    "lowstr": "LL-7 LL-5 LL LL-4 LL-7 LL-5 LL-4 LL-5",
+    "timp": "TP1-7 TP1-5 TP1 TP1-4 TP1-7 TPR-5 TP1-4 TPR-5",
+    "bd": "BDH*8",
+    "taiko": "TKH*8",
+    "cym": "C1 _*3 C1 _*2 W1",
+    "horn": "BL_D-12",
+    "strings": "ST_m-7 ST_M-5 ST_m ST_M-4 ST_m-7 ST_M-5 ST_M-4 ST_M-5",
+    "choir": "CHO_m-7 CHO_M-5 CHO_m CHO_M-4 CHO_m-7 CHO_M-5 CHO_M-4 CHO_M-5",
+    "crystal": "CRS*8",
+    "snare": "_*7 SNR"
+   }
+  },
+  {
+   "name": "C2",
+   "bars": 8,
+   "harmony": "C#m B A G# C#m B A G#",
+   "tracks": {
+    "lead": "BL_C",
+    "brass": "BR_m BR_M-2 BR_M-4 BR_M-5 BR_m BR_M-2 BR_M-4 BR_M-5",
+    "stac": "SP16_m SP16_M-2 SP16_M-4 SP16_M-5 SP16_m SP16_M-2 SP16_M-4 SP16_M-5",
+    "lowstr": "LS16 LS16-2 LS16-4 LS16-5 LS16 LS16-2 LS16-4 LS16-5",
+    "timp": "TP4 TP4-2 TP4-4 TP4-5 TP4 TP4-2 TP4-4 TP4-5",
+    "bd": "BDC*7 BDE",
+    "snare": "SN*7 SNR",
+    "taiko": "TK2*8",
+    "cym": "C1 TR16*3 C1 TR16*2 CW",
+    "horn": "BH_C",
+    "strings": "ST_m ST_M-2 ST_M-4 ST_M-5 ST_m ST_M-2 ST_M-4 ST_M-5",
+    "choir": "CHO_m CHO_M-2 CHO_M-4 CHO_M-5 CHO_m CHO_M-2 CHO_M-4 CHO_M-5",
+    "crystal": "CR_m CR_M-2 CR_M-4 CR_M-5 CR_m CR_M-2 CR_M-4 CR_M-5"
+   }
+  }
+ ],
+ "order": [
+  "I",
+  "A",
+  "B",
+  "C",
+  "D",
+  "C2"
+ ],
+ "loop": "A"
+}

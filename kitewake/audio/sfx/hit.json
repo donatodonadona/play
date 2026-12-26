@@ -1,0 +1,77 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "敵に当たったが倒していない（約 0.2 秒）。水晶の殻を叩く: 硝子の打音（正弦 2.6kHz と非整数倍 2.76 倍の倍音が速く減衰）+ 頭の「カッ」（高域の雑音の一瞬）+ 低い「コッ」（三角波の速い下降）。変化 6 通り（打音の高さ ±1.5 半音）で、同じ敵に当て続けても鳴りが替わる",
+  "layers": [
+    {
+      "wave": "sine",
+      "freq": 2600,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 130,
+        "curve": 3
+      },
+      "gainDb": -2,
+      "jitter": {
+        "semis": 1.5
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 7176,
+      "env": {
+        "attack": 0,
+        "sustain": 1,
+        "decay": 60,
+        "curve": 3
+      },
+      "gainDb": -10,
+      "pan": 0.2,
+      "jitter": {
+        "semis": 1.5
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 18,
+        "curve": 2
+      },
+      "hpf": {
+        "cutoff": 2500
+      },
+      "gainDb": -6
+    },
+    {
+      "wave": "triangle",
+      "freq": 420,
+      "env": {
+        "attack": 0,
+        "sustain": 4,
+        "decay": 45,
+        "curve": 2
+      },
+      "slide": -500,
+      "gainDb": -5,
+      "send": 0
+    }
+  ],
+  "volume": 0.667,
+  "reverb": {
+    "size": 0.55,
+    "damp": 0.5,
+    "mix": 0.18,
+    "predelay": 8,
+    "lowCut": 300
+  },
+  "variants": 6,
+  "vary": {
+    "pitch": 0.6
+  },
+  "priority": 50,
+  "maxInstances": 3,
+  "minIntervalMs": 30
+}

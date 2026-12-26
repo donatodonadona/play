@@ -1,0 +1,14 @@
+{
+  "format": "gamekit-sfx/1",
+  "wave": "square",
+  "duty": 0.5,
+  "env": { "attack": 0, "sustain": 20, "punch": 0.6, "decay": 100 },
+  "freq": 720,
+  "slide": -260,
+  "arp": { "semis": 7, "ms": 25 },
+  "crush": { "bits": 4 },
+  "volume": 0.26,
+  "priority": 60,
+  "maxInstances": 3,
+  "minIntervalMs": 25
+}

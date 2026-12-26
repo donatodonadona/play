@@ -1,0 +1,13 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "メニューのカーソル移動・値の変更（契約 11.4、約 0.05 秒）。高く細い矩形の一瞬。連打しても耳に刺さらないよう小さく、HPF で低い所を削る",
+  "wave": "square",
+  "duty": 0.125,
+  "env": { "attack": 0, "sustain": 14, "punch": 0.3, "decay": 36 },
+  "freq": 1568,
+  "hpf": { "cutoff": 600 },
+  "volume": 0.14,
+  "priority": 30,
+  "maxInstances": 2,
+  "minIntervalMs": 30
+}

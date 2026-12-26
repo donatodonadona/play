@@ -1,0 +1,16 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "ボスの鋲が継ぎ目を継いだ / 切った（契約 12.5、0.3 秒。切るときは鳴らす側が −5 半音）。電気がつながる「ジッ・ジッ」: 上昇を 2 回繰り返す",
+  "wave": "square",
+  "duty": 0.25,
+  "env": { "attack": 0, "sustain": 160, "punch": 0.4, "decay": 140 },
+  "freq": 330,
+  "slide": 60,
+  "repeatMs": 110,
+  "vibrato": { "depth": 0.5, "speed": 40 },
+  "hpf": { "cutoff": 200 },
+  "volume": 0.22,
+  "priority": 65,
+  "maxInstances": 1,
+  "minIntervalMs": 120
+}

@@ -1,0 +1,16 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "体力が尽きて倒れた合図。player_hurt より低く長く下がり続ける（しおれて倒れる演出 約 1 秒に合わせる）",
+  "wave": "square",
+  "duty": 0.25,
+  "dutySweep": -0.3,
+  "env": { "attack": 0, "sustain": 260, "decay": 520 },
+  "freq": 440,
+  "slide": -16,
+  "minFreq": 70,
+  "vibrato": { "depth": 1.2, "speed": 9 },
+  "lpf": { "cutoff": 2400, "sweep": -0.8 },
+  "volume": 0.3,
+  "priority": 95,
+  "maxInstances": 1
+}

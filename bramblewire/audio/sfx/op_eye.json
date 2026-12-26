@@ -1,0 +1,26 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "オープニング カット 8。目が灯る: 低い唸りが上がって落ち着く（起動）",
+  "wave": "square",
+  "duty": 0.5,
+  "env": {
+    "attack": 260,
+    "sustain": 420,
+    "decay": 700
+  },
+  "freq": 98,
+  "slide": 9,
+  "vibrato": {
+    "depth": 0.25,
+    "speed": 7
+  },
+  "lpf": {
+    "cutoff": 1400,
+    "sweep": 0.6,
+    "resonance": 0.5
+  },
+  "volume": 0.2,
+  "priority": 70,
+  "maxInstances": 1,
+  "minIntervalMs": 300
+}

@@ -1,0 +1,53 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "無線が入る合図（約 0.2 秒のさえずり）。話者ごとに pitch -5/0/5/9。無線の空電（帯域を絞った雑音の一瞬）+ 37ms ごとに上がる小さな跳ね 4 回（矩形）。話者の高さを聞き分けたいので揺らぎは小さく",
+  "layers": [
+    {
+      "wave": "noise",
+      "freq": 20000,
+      "env": {
+        "attack": 0,
+        "sustain": 20,
+        "decay": 40
+      },
+      "hpf": {
+        "cutoff": 1200
+      },
+      "lpf": {
+        "cutoff": 3500
+      },
+      "gainDb": -12
+    },
+    {
+      "wave": "square",
+      "freq": 1047,
+      "env": {
+        "attack": 0,
+        "sustain": 40,
+        "decay": 110
+      },
+      "duty": 0.25,
+      "slide": 90,
+      "repeatMs": 37,
+      "hpf": {
+        "cutoff": 500
+      },
+      "lpf": {
+        "cutoff": 5000
+      },
+      "at": 20,
+      "gainDb": -3,
+      "jitter": {
+        "semis": 0
+      }
+    }
+  ],
+  "volume": 0.459,
+  "variants": 2,
+  "vary": {
+    "pitch": 0.1
+  },
+  "priority": 45,
+  "maxInstances": 1,
+  "minIntervalMs": 80
+}

@@ -1,0 +1,21 @@
+{
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "anchor": [
+    8,
+    8
+  ],
+  "animations": {
+    "play": {
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 20,
+      "loop": false
+    }
+  }
+}

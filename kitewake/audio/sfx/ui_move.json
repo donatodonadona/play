@@ -1,0 +1,55 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "メニューのカーソル移動（約 0.08 秒）。木の札を軽く弾くような「コッ」: 正弦 1.76kHz の短い打音 + 三角波の 1 オクターブ下 + 頭の雑音。連打しても刺さらない小ささ",
+  "layers": [
+    {
+      "wave": "sine",
+      "freq": 1760,
+      "env": {
+        "attack": 0,
+        "sustain": 4,
+        "decay": 60,
+        "curve": 2.5
+      },
+      "gainDb": -4,
+      "jitter": {
+        "semis": 0.3
+      }
+    },
+    {
+      "wave": "triangle",
+      "freq": 880,
+      "env": {
+        "attack": 0,
+        "sustain": 4,
+        "decay": 40,
+        "curve": 2
+      },
+      "gainDb": -9,
+      "jitter": {
+        "semis": 0.3
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 0,
+        "sustain": 1,
+        "decay": 8
+      },
+      "hpf": {
+        "cutoff": 5000
+      },
+      "gainDb": -14
+    }
+  ],
+  "volume": 0.634,
+  "variants": 3,
+  "vary": {
+    "pitch": 0.15
+  },
+  "priority": 30,
+  "maxInstances": 2,
+  "minIntervalMs": 30
+}

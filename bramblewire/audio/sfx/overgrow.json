@@ -1,0 +1,24 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "茂らす（契約 4.2）。鉢に投げ入れた種から蔦が伸びる葉擦れ: 低いところから開いていくノイズ（フィルタを上へ掃く）",
+  "wave": "noise",
+  "env": {
+    "attack": 25,
+    "sustain": 120,
+    "decay": 230
+  },
+  "freq": 5200,
+  "slide": 10,
+  "lpf": {
+    "cutoff": 900,
+    "sweep": 2.2,
+    "resonance": 0.3
+  },
+  "hpf": {
+    "cutoff": 200
+  },
+  "volume": 0.27,
+  "priority": 55,
+  "maxInstances": 1,
+  "minIntervalMs": 80
+}

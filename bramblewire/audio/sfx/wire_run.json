@@ -1,0 +1,31 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "線を光が走る（契約 4.2・10.3。30 歩 = 0.5 秒）。継ぎ目から装置へ向かって上がっていく細い唸り。光が端子に着く頃に高さが止まる",
+  "wave": "square",
+  "duty": 0.25,
+  "env": {
+    "attack": 10,
+    "sustain": 380,
+    "decay": 120
+  },
+  "freq": 330,
+  "slide": 36,
+  "vibrato": {
+    "depth": 0.4,
+    "speed": 28
+  },
+  "phaser": {
+    "offsetMs": 1.5,
+    "sweepMs": 6
+  },
+  "hpf": {
+    "cutoff": 300
+  },
+  "lpf": {
+    "cutoff": 4200
+  },
+  "volume": 0.24,
+  "priority": 45,
+  "maxInstances": 1,
+  "minIntervalMs": 120
+}

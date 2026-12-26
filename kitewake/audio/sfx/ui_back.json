@@ -1,0 +1,65 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "戻る（約 0.3 秒）。B5 → E5 の 5 度下への 2 音（正弦 + 三角波）。決定より低く短い",
+  "layers": [
+    {
+      "wave": "sine",
+      "freq": 988,
+      "env": {
+        "attack": 0,
+        "sustain": 30,
+        "decay": 60,
+        "curve": 2
+      },
+      "gainDb": -5,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 659,
+      "env": {
+        "attack": 0,
+        "sustain": 30,
+        "decay": 160,
+        "curve": 2.5
+      },
+      "at": 50,
+      "gainDb": -5,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "triangle",
+      "freq": 494,
+      "env": {
+        "attack": 0,
+        "sustain": 30,
+        "decay": 120,
+        "curve": 2
+      },
+      "at": 50,
+      "gainDb": -11,
+      "jitter": {
+        "semis": 0
+      }
+    }
+  ],
+  "volume": 0.654,
+  "reverb": {
+    "size": 0.55,
+    "damp": 0.5,
+    "mix": 0.18,
+    "predelay": 8,
+    "lowCut": 300
+  },
+  "variants": 1,
+  "vary": {
+    "pitch": 0
+  },
+  "priority": 40,
+  "maxInstances": 1,
+  "minIntervalMs": 50
+}

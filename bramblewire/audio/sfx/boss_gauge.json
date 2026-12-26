@@ -1,0 +1,13 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "体力ゲージが 1 目盛り満ちる（契約 12.5、0.03 秒。4 歩ごと）。鳴らす側が目盛りの割合で高さを 0〜+12 半音上げる（runtime.ts）",
+  "wave": "square",
+  "duty": 0.25,
+  "env": { "attack": 0, "sustain": 10, "decay": 22 },
+  "freq": 523,
+  "hpf": { "cutoff": 250 },
+  "volume": 0.15,
+  "priority": 35,
+  "maxInstances": 2,
+  "minIntervalMs": 0
+}

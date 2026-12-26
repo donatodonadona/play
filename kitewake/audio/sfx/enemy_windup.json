@@ -1,0 +1,102 @@
+{
+ "format": "gamekit-chip/1",
+ "title": "Choir windup (sky)",
+ "notes": "空の敵が撃つ前の予兆（約 0.35 秒 + 余韻）。聖歌隊の「撃つ前に和音が鳴る」個性の核。水晶の鐘（非整数倍の FM）の A の長三和音を同時に鳴らし、毎秒 12 半音で上へずらして「和音が上がる」と聞かせる + 高い 5 度のきらめき。鳴らす側が敵ごとに pitch を替える。数が重なっても煩くないよう控えめ。1 拍 = 0.349 秒（172 BPM・1/4 拍子）",
+ "tempo": 172,
+ "meter": [
+  1,
+  4
+ ],
+ "master": {
+  "volume": 0.353
+ },
+ "reverb": {
+  "size": 0.6,
+  "damp": 0.5,
+  "mix": 0.2,
+  "predelay": 10,
+  "lowCut": 280
+ },
+ "sfx": {
+  "priority": 40,
+  "maxInstances": 2,
+  "minIntervalMs": 60
+ },
+ "channels": [
+  {
+   "id": "glass",
+   "kind": "sine",
+   "inst": "glass",
+   "volume": 1,
+   "pan": -0.15
+  },
+  {
+   "id": "spark",
+   "kind": "sine",
+   "inst": "spark",
+   "volume": 0.7,
+   "pan": 0.25
+  }
+ ],
+ "instruments": {
+  "glass": {
+   "wave": "sine",
+   "fm": {
+    "ratio": 2.76,
+    "index": 1.8,
+    "decay": 200,
+    "sustain": 0.3
+   },
+   "env": {
+    "a": 4,
+    "d": 420,
+    "s": 0.2,
+    "r": 200
+   },
+   "delay": 0.32,
+   "reverb": 0.6,
+   "volume": 0.32,
+   "chord": true,
+   "slide": 12
+  },
+  "spark": {
+   "wave": "sine",
+   "fm": {
+    "ratio": 4,
+    "index": 1.4,
+    "decay": 160,
+    "sustain": 0.1
+   },
+   "env": {
+    "a": 2,
+    "d": 300,
+    "s": 0,
+    "r": 150
+   },
+   "delay": 0.32,
+   "reverb": 0.5,
+   "volume": 0.3,
+   "chord": true,
+   "slide": 12
+  }
+ },
+ "patterns": {
+  "glass": "q8 o5 {0 4 7 12} a4 |",
+  "spark": "q8 o6 {0 7} e4 |"
+ },
+ "sections": [
+  {
+   "name": "J",
+   "bars": 1,
+   "harmony": "A",
+   "tracks": {
+    "glass": "glass",
+    "spark": "spark"
+   }
+  }
+ ],
+ "order": [
+  "J"
+ ],
+ "loop": null
+}

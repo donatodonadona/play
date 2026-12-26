@@ -1,0 +1,27 @@
+{
+  "frameWidth": 48,
+  "frameHeight": 16,
+  "anchor": [
+    24,
+    16
+  ],
+  "animations": {
+    "off": {
+      "frames": [
+        0
+      ],
+      "fps": 1,
+      "loop": true
+    },
+    "on": {
+      "frames": [
+        1,
+        2,
+        3,
+        2
+      ],
+      "fps": 10,
+      "loop": true
+    }
+  }
+}

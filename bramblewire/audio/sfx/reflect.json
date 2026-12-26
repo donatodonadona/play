@@ -1,0 +1,24 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "跳ね板が弾を曲げた（契約 4.2・10.6）。高い金属の「キン」: 細い矩形波が 4 度上へ跳ねる。種子弾は -3 半音",
+  "wave": "square",
+  "duty": 0.125,
+  "env": {
+    "attack": 0,
+    "sustain": 20,
+    "punch": 0.5,
+    "decay": 110
+  },
+  "freq": 1760,
+  "arp": {
+    "semis": 5,
+    "ms": 25
+  },
+  "hpf": {
+    "cutoff": 600
+  },
+  "volume": 0.26,
+  "priority": 45,
+  "maxInstances": 2,
+  "minIntervalMs": 40
+}

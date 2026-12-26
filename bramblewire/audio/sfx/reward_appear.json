@@ -1,0 +1,28 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "継ぎ目がそろい部屋の報酬が出た（契約 4.2）。きらめき: 高い矩形波がオクターブで跳ね、120ms ごとに繰り返す",
+  "wave": "square",
+  "duty": 0.5,
+  "env": {
+    "attack": 0,
+    "sustain": 260,
+    "decay": 260
+  },
+  "freq": 1320,
+  "arp": {
+    "semis": 12,
+    "ms": 50
+  },
+  "repeatMs": 120,
+  "vibrato": {
+    "depth": 0.3,
+    "speed": 30
+  },
+  "hpf": {
+    "cutoff": 500
+  },
+  "volume": 0.15,
+  "priority": 70,
+  "maxInstances": 1,
+  "minIntervalMs": 300
+}

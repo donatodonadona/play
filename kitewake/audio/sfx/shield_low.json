@@ -1,0 +1,124 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "シールドが残りわずかの警告（約 0.75 秒）。高低 2 音の警報（B5 → G#5 → B5、矩形 + 1 オクターブ下の正弦で芯を太く）。被弾の音に埋もれない高さ。毎回同じに聞こえる方が警報として読めるので揺らぎは掛けない",
+  "layers": [
+    {
+      "wave": "square",
+      "freq": 988,
+      "env": {
+        "attack": 0,
+        "sustain": 110,
+        "decay": 40
+      },
+      "duty": 0.5,
+      "lpf": {
+        "cutoff": 4500
+      },
+      "hpf": {
+        "cutoff": 300
+      },
+      "gainDb": -4,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "square",
+      "freq": 831,
+      "env": {
+        "attack": 0,
+        "sustain": 110,
+        "decay": 40
+      },
+      "duty": 0.5,
+      "lpf": {
+        "cutoff": 4500
+      },
+      "hpf": {
+        "cutoff": 300
+      },
+      "at": 180,
+      "gainDb": -4,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "square",
+      "freq": 988,
+      "env": {
+        "attack": 0,
+        "sustain": 140,
+        "decay": 120
+      },
+      "duty": 0.5,
+      "lpf": {
+        "cutoff": 4500
+      },
+      "hpf": {
+        "cutoff": 300
+      },
+      "at": 360,
+      "gainDb": -4,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 494,
+      "env": {
+        "attack": 0,
+        "sustain": 110,
+        "decay": 40
+      },
+      "gainDb": -8,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 415,
+      "env": {
+        "attack": 0,
+        "sustain": 110,
+        "decay": 40
+      },
+      "at": 180,
+      "gainDb": -8,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 494,
+      "env": {
+        "attack": 0,
+        "sustain": 140,
+        "decay": 120
+      },
+      "at": 360,
+      "gainDb": -8,
+      "jitter": {
+        "semis": 0
+      }
+    }
+  ],
+  "volume": 0.578,
+  "reverb": {
+    "size": 0.55,
+    "damp": 0.5,
+    "mix": 0.18,
+    "predelay": 8,
+    "lowCut": 300
+  },
+  "variants": 1,
+  "vary": {
+    "pitch": 0
+  },
+  "priority": 89,
+  "maxInstances": 1,
+  "minIntervalMs": 600
+}

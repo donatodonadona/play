@@ -1,0 +1,19 @@
+{
+  "frameWidth": 16,
+  "frameHeight": 16,
+  "anchor": [
+    8,
+    8
+  ],
+  "animations": {
+    "fly": {
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "fps": 18,
+      "loop": true
+    }
+  }
+}

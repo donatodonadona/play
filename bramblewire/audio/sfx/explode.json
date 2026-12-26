@@ -1,0 +1,12 @@
+{
+  "format": "gamekit-sfx/1",
+  "wave": "noise",
+  "env": { "attack": 0, "sustain": 70, "punch": 0.7, "decay": 620 },
+  "freq": 9000,
+  "slide": -36,
+  "lpf": { "cutoff": 3500, "sweep": -2.2, "resonance": 0.15 },
+  "phaser": { "offsetMs": 2, "sweepMs": 6 },
+  "volume": 0.42,
+  "priority": 70,
+  "maxInstances": 2
+}

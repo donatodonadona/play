@@ -1,0 +1,294 @@
+{
+ "format": "gamekit-chip/1",
+ "title": "Cantor falls",
+ "notes": "ボス撃破（約 2 秒 + 余韻）。深い爆発の胴鳴り（正弦の速い落ち・歪み）と地鳴り（低域の雑音）の上で、聖歌隊の水晶の鐘が C# マイナーの分散和音で 16 分で崩れ落ち、合唱と弦が C#m から A の長三和音（ステージ曲の主和音）へ移って余韻を残す。「歌が止んで静かに沈む」= 短調から、灯の戻る長調へ。続く jingle_clear（A 長調）にそのままつながる。鳴っている間だけ BGM を -10 dB 下げる。120 BPM・4/4 の 1 小節 = 2 秒",
+ "tempo": 120,
+ "meter": [
+  4,
+  4
+ ],
+ "master": {
+  "volume": 0.231
+ },
+ "reverb": {
+  "size": 0.86,
+  "damp": 0.4,
+  "mix": 0.36,
+  "predelay": 20,
+  "lowCut": 220
+ },
+ "sfx": {
+  "priority": 96,
+  "maxInstances": 1,
+  "minIntervalMs": 1000,
+  "duckDb": -10
+ },
+ "channels": [
+  {
+   "id": "boom",
+   "kind": "sine",
+   "inst": "boom",
+   "volume": 1,
+   "pan": 0
+  },
+  {
+   "id": "rumble",
+   "kind": "white",
+   "inst": "rumble",
+   "volume": 0.9,
+   "pan": 0
+  },
+  {
+   "id": "cym",
+   "kind": "white",
+   "inst": "crash",
+   "volume": 0.8,
+   "pan": 0.2
+  },
+  {
+   "id": "crystal",
+   "kind": "sine",
+   "inst": "crystal",
+   "volume": 0.85,
+   "pan": 0.3
+  },
+  {
+   "id": "choir",
+   "kind": "saw",
+   "inst": "choir",
+   "volume": 0.8,
+   "pan": 0
+  },
+  {
+   "id": "strings",
+   "kind": "saw",
+   "inst": "strings",
+   "volume": 0.7,
+   "pan": 0
+  },
+  {
+   "id": "lowstr",
+   "kind": "saw",
+   "inst": "lowstr_long",
+   "volume": 0.7,
+   "pan": 0
+  },
+  {
+   "id": "timp",
+   "kind": "sine",
+   "inst": "timp",
+   "volume": 0.6,
+   "pan": -0.1
+  }
+ ],
+ "instruments": {
+  "boom": {
+   "wave": "sine",
+   "sweep": {
+    "semis": 24,
+    "ms": 140
+   },
+   "drive": 0.6,
+   "noiseMix": 0.05,
+   "env": {
+    "a": 0,
+    "d": 1700,
+    "s": 0,
+    "r": 200
+   },
+   "reverb": 0.2,
+   "volume": 1
+  },
+  "rumble": {
+   "wave": "white",
+   "filter": {
+    "type": "lp",
+    "cutoff": 900,
+    "q": 0.7,
+    "env": 1.5,
+    "decay": 300,
+    "sustain": 0.3
+   },
+   "env": {
+    "a": 0,
+    "d": 1800,
+    "s": 0,
+    "r": 300
+   },
+   "reverb": 0.4,
+   "volume": 0.6
+  },
+  "crash": {
+   "wave": "white",
+   "filter": {
+    "type": "hp",
+    "cutoff": 3400,
+    "q": 0.5
+   },
+   "env": {
+    "a": 0,
+    "d": 1900,
+    "s": 0,
+    "r": 400
+   },
+   "reverb": 0.35,
+   "volume": 0.5
+  },
+  "crystal": {
+   "wave": "sine",
+   "fm": {
+    "ratio": 2.76,
+    "index": 2.6,
+    "decay": 260,
+    "sustain": 0.15
+   },
+   "env": {
+    "a": 1,
+    "d": 800,
+    "s": 0,
+    "r": 350
+   },
+   "delay": 0.32,
+   "reverb": 0.6,
+   "volume": 0.32
+  },
+  "choir": {
+   "wave": "saw",
+   "chord": true,
+   "unison": {
+    "voices": 3,
+    "detune": 18,
+    "spread": 1
+   },
+   "filter": {
+    "type": "bp",
+    "cutoff": 820,
+    "q": 1.3,
+    "keytrack": 0.3
+   },
+   "env": {
+    "a": 450,
+    "d": 0,
+    "s": 1,
+    "r": 900
+   },
+   "vibrato": {
+    "depth": 13,
+    "rate": 5.3,
+    "delay": 200
+   },
+   "reverb": 0.7,
+   "volume": 0.9
+  },
+  "strings": {
+   "wave": "saw",
+   "chord": true,
+   "unison": {
+    "voices": 2,
+    "detune": 16,
+    "spread": 0.9
+   },
+   "filter": {
+    "cutoff": 3400,
+    "q": 0.6,
+    "keytrack": 0.4
+   },
+   "env": {
+    "a": 260,
+    "d": 0,
+    "s": 1,
+    "r": 650
+   },
+   "vibrato": {
+    "depth": 8,
+    "rate": 5.2,
+    "delay": 260
+   },
+   "reverb": 0.55,
+   "volume": 0.3
+  },
+  "lowstr_long": {
+   "wave": "saw",
+   "unison": {
+    "voices": 2,
+    "detune": 6,
+    "spread": 0.2
+   },
+   "filter": {
+    "cutoff": 420,
+    "q": 0.8,
+    "keytrack": 0.5
+   },
+   "env": {
+    "a": 120,
+    "d": 0,
+    "s": 1,
+    "r": 400
+   },
+   "reverb": 0.25,
+   "volume": 0.6
+  },
+  "timp": {
+   "wave": "sine",
+   "sweep": {
+    "semis": 2.5,
+    "ms": 50
+   },
+   "noiseMix": 0.07,
+   "drive": 0.12,
+   "env": {
+    "a": 1,
+    "d": 1000,
+    "s": 0,
+    "r": 250
+   },
+   "reverb": 0.42,
+   "volume": 0.85
+  }
+ },
+ "kit": {
+  "X": {
+   "inst": "boom",
+   "note": "e1"
+  },
+  "R": {
+   "inst": "rumble",
+   "note": "c4"
+  },
+  "C": {
+   "inst": "crash",
+   "note": "c6"
+  }
+ },
+ "patterns": {
+  "boom": "X1 |",
+  "rumble": "R1 |",
+  "cym": "C1 |",
+  "crystal": "q7 l16 o6 g+ e c+ o5 g+ o6 e c+ o5 g+ e q8 o5 a2 |",
+  "choir": "o4 {0 3 7 12} c+2 {0 4 7 12} o3 a2 |",
+  "strings": "o3 {0 3 7 12} c+2 {0 4 7 12} o2 a2 |",
+  "lowstr": "o2 c+4 o1 g+4 o2 a2 |",
+  "timp": "o2 c+4 r4 o1 a2 |"
+ },
+ "sections": [
+  {
+   "name": "J",
+   "bars": 1,
+   "harmony": "C#m",
+   "tracks": {
+    "boom": "boom",
+    "rumble": "rumble",
+    "cym": "cym",
+    "crystal": "crystal",
+    "choir": "choir",
+    "strings": "strings",
+    "lowstr": "lowstr",
+    "timp": "timp"
+   }
+  }
+ ],
+ "order": [
+  "J"
+ ],
+ "loop": null
+}

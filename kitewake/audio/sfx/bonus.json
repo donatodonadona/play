@@ -1,0 +1,99 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "束ね撃ちで 2 機目・3 機目を落とした上乗せ（約 0.6 秒）。鳴らす側が 2 機目 pitch 0、3 機目 pitch 4。灯の鐘の 3 音（E6・G#6・B6 を 45ms ずつずらして駆け上がり、長く残る）+ 金色のきらめき（高い矩形の 8 度）+ 頭の雑音",
+  "layers": [
+    {
+      "wave": "sine",
+      "freq": 1319,
+      "env": {
+        "attack": 0,
+        "sustain": 10,
+        "decay": 520,
+        "curve": 2.5
+      },
+      "gainDb": -4,
+      "pan": -0.25,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 1661,
+      "env": {
+        "attack": 0,
+        "sustain": 10,
+        "decay": 480,
+        "curve": 2.5
+      },
+      "at": 45,
+      "gainDb": -4,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 1976,
+      "env": {
+        "attack": 0,
+        "sustain": 10,
+        "decay": 460,
+        "curve": 2.5
+      },
+      "at": 90,
+      "gainDb": -3,
+      "pan": 0.25,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "square",
+      "freq": 3951,
+      "env": {
+        "attack": 0,
+        "sustain": 20,
+        "decay": 160,
+        "curve": 2
+      },
+      "at": 90,
+      "duty": 0.25,
+      "hpf": {
+        "cutoff": 1500
+      },
+      "gainDb": -17,
+      "jitter": {
+        "semis": 0
+      }
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 25
+      },
+      "hpf": {
+        "cutoff": 6000
+      },
+      "gainDb": -15
+    }
+  ],
+  "volume": 0.455,
+  "reverb": {
+    "size": 0.86,
+    "damp": 0.4,
+    "mix": 0.34,
+    "predelay": 22,
+    "lowCut": 220
+  },
+  "variants": 1,
+  "vary": {
+    "pitch": 0
+  },
+  "priority": 60,
+  "maxInstances": 2,
+  "minIntervalMs": 60
+}

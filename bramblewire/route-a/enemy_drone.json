@@ -1,0 +1,53 @@
+{
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "anchor": [
+    16,
+    24
+  ],
+  "animations": {
+    "fly": {
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fps": 14,
+      "loop": true
+    },
+    "off": {
+      "frames": [
+        4
+      ],
+      "fps": 1,
+      "loop": true
+    },
+    "windup": {
+      "frames": [
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "loop": false
+    },
+    "attack": {
+      "frames": [
+        8,
+        9
+      ],
+      "fps": 12,
+      "loop": true
+    },
+    "hurt": {
+      "frames": [
+        10,
+        11,
+        12
+      ],
+      "fps": 14,
+      "loop": false
+    }
+  }
+}

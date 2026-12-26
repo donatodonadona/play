@@ -1,0 +1,42 @@
+{
+  "format": "gamekit-chip/1",
+  "title": "Lineman Down",
+  "notes": "ボス撃破のジングル（契約 12.3・12.5。最後の大きな爆発の瞬間。BGM は止まっている）。150 BPM、1 小節。低い轟音（三角波の急降下と長いノイズ）の上で、高い所から 16 分で A マイナーの分散和音を落とし（電気が抜けていく）、C の和音で止める。続けて鳴るクリアのジングル（F 長調）への属音になるようにした。長さは約 1.7 秒で、契約の目安（2〜3 秒）より短い: 撃破の連鎖の最後の爆発（DEFEAT_FINALE = 110 歩）からクリアのジングル（撃破 180 歩の終わり + 光の 30 歩）までが約 1.67 秒しかなく、長いと 2 つが重なるため。",
+  "tempo": 150,
+  "meter": [4, 4],
+  "master": { "volume": 0.3 },
+  "delay": { "beats": 0.25, "feedback": 0.35, "mix": 0.4, "damp": 0.5 },
+  "sfx": { "priority": 93, "maxInstances": 1, "minIntervalMs": 500 },
+
+  "channels": [
+    { "id": "lead",  "kind": "pulse",    "inst": "lead", "volume": 1.0, "pan": 0.15 },
+    { "id": "harm",  "kind": "pulse",    "inst": "harm", "volume": 1.0, "pan": -0.25 },
+    { "id": "bass",  "kind": "triangle", "inst": "boom", "volume": 1.0, "pan": 0 },
+    { "id": "noise", "kind": "noise",    "inst": "rumble", "volume": 1.0, "pan": 0 }
+  ],
+
+  "instruments": {
+    "lead":   { "wave": "pulse", "duty": 25, "env": { "a": 0, "d": 90, "s": 0.4, "r": 30 }, "volume": 0.36, "delay": 0.3 },
+    "leadF":  { "wave": "pulse", "dutySeq": [50, 50, 25], "env": { "a": 1, "d": 650, "s": 0.0, "r": 150 }, "volume": 0.4, "vibrato": { "depth": 18, "rate": 6, "delay": 120 }, "delay": 0.3 },
+    "harm":   { "wave": "pulse", "duty": 12.5, "env": { "a": 0, "d": 90, "s": 0.4, "r": 30 }, "volume": 0.24, "delay": 0.2 },
+    "harmF":  { "wave": "pulse", "duty": 25, "env": { "a": 1, "d": 650, "s": 0.0, "r": 150 }, "volume": 0.26, "delay": 0.2 },
+    "boom":   { "wave": "triangle", "sweep": { "semis": 30, "ms": 380 }, "env": { "a": 0, "d": 600, "s": 0.0, "r": 60 }, "volume": 0.8, "volSteps": 0 },
+    "bassF":  { "wave": "triangle", "env": { "a": 2, "d": 700, "s": 0.0, "r": 100 }, "volume": 0.6, "volSteps": 0 },
+    "rumble": { "wave": "noise", "noisePeriod": 11, "env": { "a": 0, "d": 1100, "s": 0, "r": 80 }, "volume": 0.4 }
+  },
+
+  "kit": { "X": { "inst": "rumble" } },
+
+  "patterns": {
+    "L": "q7 l16 o6 e c o5 a e c o4 a e c q8 @leadF o5 c2 |",
+    "H": "q7 l16 o5 c o4 a e c o4 a e c o3 a q8 @harmF o4 g2 |",
+    "B": "q8 o2 a2 @bassF o2 c2 |",
+    "N": "X2 r2 |"
+  },
+
+  "sections": [
+    { "name": "J", "bars": 1, "harmony": "C", "tracks": { "lead": "L", "harm": "H", "bass": "B", "noise": "N" } }
+  ],
+  "order": ["J"],
+  "loop": null
+}

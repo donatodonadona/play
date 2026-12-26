@@ -1,0 +1,26 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "オープニング カット 7 の山。湿った根に電流が走る「バチッ…」（通電床の放電より強く長い）",
+  "wave": "noise",
+  "env": {
+    "attack": 0,
+    "sustain": 80,
+    "punch": 1.0,
+    "decay": 900
+  },
+  "freq": 16000,
+  "slide": -16,
+  "lpf": {
+    "cutoff": 9000,
+    "sweep": -1.3,
+    "resonance": 0.4
+  },
+  "vibrato": {
+    "depth": 3,
+    "speed": 40
+  },
+  "volume": 0.3,
+  "priority": 80,
+  "maxInstances": 1,
+  "minIntervalMs": 300
+}

@@ -1,0 +1,15 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "稲妻の柱（契約 12.5、0.4 秒）。高い所から急に落ちる白いノイズの「バリッ」+ フェイザーの尾。撃破の爆発より明るく、頭が鋭い",
+  "wave": "noise",
+  "env": { "attack": 0, "sustain": 40, "punch": 1.0, "decay": 360 },
+  "freq": 22000,
+  "slide": -30,
+  "phaser": { "offsetMs": 0.8, "sweepMs": 8 },
+  "lpf": { "cutoff": 9000, "sweep": -3, "resonance": 0.2 },
+  "hpf": { "cutoff": 200 },
+  "volume": 0.4,
+  "priority": 75,
+  "maxInstances": 2,
+  "minIntervalMs": 60
+}

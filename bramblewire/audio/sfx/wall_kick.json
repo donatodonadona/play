@@ -1,0 +1,15 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "壁蹴り。硬いものを蹴る短い打音 + ジャンプより高い上昇音",
+  "wave": "square",
+  "duty": 0.25,
+  "env": { "attack": 0, "sustain": 25, "punch": 0.8, "decay": 110 },
+  "freq": 420,
+  "slide": 160,
+  "deltaSlide": -400,
+  "arp": { "semis": 5, "ms": 30 },
+  "hpf": { "cutoff": 160 },
+  "volume": 0.24,
+  "priority": 45,
+  "maxInstances": 1
+}

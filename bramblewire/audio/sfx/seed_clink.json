@@ -1,0 +1,15 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "種子弾が敵に弾かれた「カン」。高く短い金属音（矩形の細いデューティ + 5 度上のアルペジオ）。hit_enemy より高く軽く、効いていないことを伝える",
+  "wave": "square",
+  "duty": 0.125,
+  "env": { "attack": 0, "sustain": 12, "punch": 0.5, "decay": 90 },
+  "freq": 2100,
+  "slide": -30,
+  "arp": { "semis": 5, "ms": 18 },
+  "hpf": { "cutoff": 900 },
+  "volume": 0.18,
+  "priority": 40,
+  "maxInstances": 2,
+  "minIntervalMs": 40
+}

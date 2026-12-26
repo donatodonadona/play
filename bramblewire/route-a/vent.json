@@ -1,0 +1,35 @@
+{
+  "frameWidth": 32,
+  "frameHeight": 16,
+  "anchor": [
+    16,
+    16
+  ],
+  "animations": {
+    "off": {
+      "frames": [
+        0
+      ],
+      "fps": 1,
+      "loop": true
+    },
+    "on": {
+      "frames": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "fps": 16,
+      "loop": true
+    },
+    "warn": {
+      "frames": [
+        1,
+        5
+      ],
+      "fps": 6,
+      "loop": true
+    }
+  }
+}

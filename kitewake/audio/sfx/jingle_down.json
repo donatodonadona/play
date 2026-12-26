@@ -1,0 +1,298 @@
+{
+ "format": "gamekit-chip/1",
+ "title": "Kite down",
+ "notes": "撃墜されたときのジングル（約 1.9 秒 + 余韻）。撃墜はステージ曲（A）の途中でもボス曲（C# マイナー）の途中でも起きるので、両方の調に共通する 5 音（A・B・C#・E・F#）だけで書く。ヴァイオリンが E-C#-B-A と下りて F# に沈み（最後の F# は少しずつ垂れ下がる）、ホルンが下で重ね、弦の F#m の和音・低弦・遠い灯台の鐘・ティンパニの弱い一打。96 BPM・3/4 の 1 小節。鳴っている間だけ BGM を -8 dB 下げる",
+ "tempo": 96,
+ "meter": [
+  3,
+  4
+ ],
+ "master": {
+  "volume": 0.277
+ },
+ "reverb": {
+  "size": 0.86,
+  "damp": 0.4,
+  "mix": 0.36,
+  "predelay": 20,
+  "lowCut": 220
+ },
+ "sfx": {
+  "priority": 95,
+  "maxInstances": 1,
+  "minIntervalMs": 1000,
+  "duckDb": -8
+ },
+ "channels": [
+  {
+   "id": "lead",
+   "kind": "saw",
+   "inst": "violin",
+   "volume": 0.95,
+   "pan": 0
+  },
+  {
+   "id": "horn",
+   "kind": "square",
+   "inst": "horn",
+   "volume": 0.8,
+   "pan": -0.3
+  },
+  {
+   "id": "strings",
+   "kind": "saw",
+   "inst": "strings",
+   "volume": 0.8,
+   "pan": 0
+  },
+  {
+   "id": "lowstr",
+   "kind": "saw",
+   "inst": "lowstr_long",
+   "volume": 0.6,
+   "pan": 0
+  },
+  {
+   "id": "bell",
+   "kind": "sine",
+   "inst": "lbell",
+   "volume": 0.6,
+   "pan": 0.35
+  },
+  {
+   "id": "timp",
+   "kind": "sine",
+   "inst": "timp",
+   "volume": 0.5,
+   "pan": -0.1
+  }
+ ],
+ "instruments": {
+  "violin": {
+   "wave": "saw",
+   "unison": {
+    "voices": 3,
+    "detune": 12,
+    "spread": 0.35
+   },
+   "filter": {
+    "cutoff": 2600,
+    "q": 0.7,
+    "keytrack": 0.5
+   },
+   "env": {
+    "a": 70,
+    "d": 200,
+    "s": 0.9,
+    "r": 260
+   },
+   "vibrato": {
+    "depth": 14,
+    "rate": 5.6,
+    "delay": 180
+   },
+   "reverb": 0.45,
+   "volume": 0.42
+  },
+  "sink": {
+   "wave": "saw",
+   "unison": {
+    "voices": 3,
+    "detune": 12,
+    "spread": 0.35
+   },
+   "filter": {
+    "cutoff": 2600,
+    "q": 0.7,
+    "keytrack": 0.5
+   },
+   "env": {
+    "a": 70,
+    "d": 200,
+    "s": 0.9,
+    "r": 260
+   },
+   "vibrato": {
+    "depth": 14,
+    "rate": 5.6,
+    "delay": 180
+   },
+   "reverb": 0.45,
+   "volume": 0.42,
+   "slide": -1.2
+  },
+  "horn": {
+   "wave": "square",
+   "duty": 45,
+   "unison": {
+    "voices": 2,
+    "detune": 5,
+    "spread": 0.35
+   },
+   "filter": {
+    "cutoff": 650,
+    "q": 0.8,
+    "env": 1.1,
+    "attack": 90,
+    "decay": 420,
+    "sustain": 0.6,
+    "keytrack": 0.5
+   },
+   "env": {
+    "a": 55,
+    "d": 200,
+    "s": 0.9,
+    "r": 220
+   },
+   "vibrato": {
+    "depth": 8,
+    "rate": 4.8,
+    "delay": 400
+   },
+   "reverb": 0.48,
+   "volume": 0.46
+  },
+  "hsink": {
+   "wave": "square",
+   "duty": 45,
+   "unison": {
+    "voices": 2,
+    "detune": 5,
+    "spread": 0.35
+   },
+   "filter": {
+    "cutoff": 650,
+    "q": 0.8,
+    "env": 1.1,
+    "attack": 90,
+    "decay": 420,
+    "sustain": 0.6,
+    "keytrack": 0.5
+   },
+   "env": {
+    "a": 55,
+    "d": 200,
+    "s": 0.9,
+    "r": 220
+   },
+   "vibrato": {
+    "depth": 8,
+    "rate": 4.8,
+    "delay": 400
+   },
+   "reverb": 0.48,
+   "volume": 0.46,
+   "slide": -1.2
+  },
+  "strings": {
+   "wave": "saw",
+   "chord": true,
+   "unison": {
+    "voices": 2,
+    "detune": 16,
+    "spread": 0.9
+   },
+   "filter": {
+    "cutoff": 3400,
+    "q": 0.6,
+    "keytrack": 0.4
+   },
+   "env": {
+    "a": 260,
+    "d": 0,
+    "s": 1,
+    "r": 650
+   },
+   "vibrato": {
+    "depth": 8,
+    "rate": 5.2,
+    "delay": 260
+   },
+   "reverb": 0.55,
+   "volume": 0.3
+  },
+  "lowstr_long": {
+   "wave": "saw",
+   "unison": {
+    "voices": 2,
+    "detune": 6,
+    "spread": 0.2
+   },
+   "filter": {
+    "cutoff": 420,
+    "q": 0.8,
+    "keytrack": 0.5
+   },
+   "env": {
+    "a": 120,
+    "d": 0,
+    "s": 1,
+    "r": 400
+   },
+   "reverb": 0.25,
+   "volume": 0.6
+  },
+  "lbell": {
+   "wave": "sine",
+   "fm": {
+    "ratio": 3.5,
+    "index": 2.2,
+    "decay": 700,
+    "sustain": 0.12
+   },
+   "env": {
+    "a": 2,
+    "d": 3200,
+    "s": 0,
+    "r": 1400
+   },
+   "delay": 0.25,
+   "reverb": 0.75,
+   "volume": 0.36
+  },
+  "timp": {
+   "wave": "sine",
+   "sweep": {
+    "semis": 2.5,
+    "ms": 50
+   },
+   "noiseMix": 0.07,
+   "drive": 0.12,
+   "env": {
+    "a": 1,
+    "d": 1000,
+    "s": 0,
+    "r": 250
+   },
+   "reverb": 0.42,
+   "volume": 0.85
+  }
+ },
+ "patterns": {
+  "lead": "q7 o5 e8 c+8 o4 b8 a8 q8 @sink f+4 |",
+  "horn": "q7 o4 a8 a8 f+8 e8 q8 @hsink c+4 |",
+  "strings": "o3 {0 3 7 12} f+2. |",
+  "lowstr": "o2 a4 o3 c+4 o2 f+4 |",
+  "bell": "r4 o4 a2 |",
+  "timp": "r2 o2 f+4 |"
+ },
+ "sections": [
+  {
+   "name": "J",
+   "bars": 1,
+   "harmony": "F#m7",
+   "tracks": {
+    "lead": "lead",
+    "horn": "horn",
+    "strings": "strings",
+    "lowstr": "lowstr",
+    "bell": "bell",
+    "timp": "timp"
+   }
+  }
+ ],
+ "order": [
+  "J"
+ ],
+ "loop": null
+}

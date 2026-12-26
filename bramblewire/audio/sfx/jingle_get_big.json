@@ -1,0 +1,232 @@
+{
+  "format": "gamekit-chip/1",
+  "title": "Got It",
+  "notes": "大きな取得のジングル（契約 4.2。能力・武器 — 種子弾など）。F 長調（a2 の D マイナーの平行調）、160 BPM、2/4 × 3 小節。8 分 3 連で F の和音を 2 オクターブ駆け上がり、属和音 C で一度張って F に解決する。a2 と音階が同じ（調外の音が無い）ので重なっても濁らない。鳴っている間 BGM を -8 dB 下げる。小さな取得（jingle_get_small）と同じ F の和音で終わるので、2 つが同じ家族に聞こえる。",
+  "tempo": 160,
+  "meter": [
+    2,
+    4
+  ],
+  "master": {
+    "volume": 0.26
+  },
+  "delay": {
+    "beats": 0.5,
+    "feedback": 0.3,
+    "mix": 0.45,
+    "damp": 0.6
+  },
+  "sfx": {
+    "priority": 91,
+    "maxInstances": 1,
+    "minIntervalMs": 800,
+    "duckDb": -8
+  },
+  "channels": [
+    {
+      "id": "lead",
+      "kind": "pulse",
+      "inst": "lead",
+      "volume": 1.0,
+      "pan": 0
+    },
+    {
+      "id": "harm",
+      "kind": "pulse",
+      "inst": "harm",
+      "volume": 1.0,
+      "pan": 0.3
+    },
+    {
+      "id": "bass",
+      "kind": "triangle",
+      "inst": "bass",
+      "volume": 1.0,
+      "pan": 0
+    },
+    {
+      "id": "drums",
+      "kind": "noise",
+      "inst": "snare",
+      "volume": 1.0,
+      "pan": -0.2
+    }
+  ],
+  "instruments": {
+    "lead": {
+      "wave": "pulse",
+      "dutySeq": [
+        50,
+        50,
+        25
+      ],
+      "env": {
+        "a": 1,
+        "d": 220,
+        "s": 0.55,
+        "r": 100
+      },
+      "volume": 0.42,
+      "vibrato": {
+        "depth": 22,
+        "rate": 6,
+        "delay": 160
+      },
+      "delay": 0.2
+    },
+    "harm": {
+      "wave": "pulse",
+      "duty": 25,
+      "env": {
+        "a": 1,
+        "d": 220,
+        "s": 0.45,
+        "r": 100
+      },
+      "volume": 0.26,
+      "delay": 0.15
+    },
+    "bass": {
+      "wave": "triangle",
+      "env": {
+        "a": 1,
+        "d": 0,
+        "s": 1,
+        "r": 60
+      },
+      "volume": 0.6,
+      "volSteps": 0
+    },
+    "fade": {
+      "wave": "pulse",
+      "dutySeq": [
+        50,
+        50,
+        25
+      ],
+      "env": {
+        "a": 1,
+        "d": 700,
+        "s": 0.0,
+        "r": 200
+      },
+      "volume": 0.42,
+      "vibrato": {
+        "depth": 22,
+        "rate": 6,
+        "delay": 160
+      },
+      "delay": 0.3
+    },
+    "fadeH": {
+      "wave": "pulse",
+      "duty": 25,
+      "env": {
+        "a": 1,
+        "d": 700,
+        "s": 0.0,
+        "r": 200
+      },
+      "volume": 0.26,
+      "delay": 0.2
+    },
+    "fadeB": {
+      "wave": "triangle",
+      "env": {
+        "a": 1,
+        "d": 800,
+        "s": 0.0,
+        "r": 100
+      },
+      "volume": 0.6,
+      "volSteps": 0
+    },
+    "snare": {
+      "wave": "noise",
+      "noisePeriod": 5,
+      "sweep": {
+        "semis": 10,
+        "ms": 30
+      },
+      "env": {
+        "a": 0,
+        "d": 120,
+        "s": 0,
+        "r": 10
+      },
+      "volume": 0.3
+    },
+    "hat": {
+      "wave": "noise",
+      "noisePeriod": 0,
+      "env": {
+        "a": 0,
+        "d": 30,
+        "s": 0,
+        "r": 5
+      },
+      "volume": 0.14
+    },
+    "crash": {
+      "wave": "noise",
+      "noisePeriod": 3,
+      "env": {
+        "a": 0,
+        "d": 800,
+        "s": 0,
+        "r": 60
+      },
+      "volume": 0.2
+    }
+  },
+  "kit": {
+    "S": {
+      "inst": "snare"
+    },
+    "H": {
+      "inst": "hat"
+    },
+    "C": {
+      "inst": "crash"
+    }
+  },
+  "patterns": {
+    "L": [
+      "q7 o5 c12 f12 a12 o6 c12 f12 a12 |",
+      "q7 o6 g8 e8 c8 e8 |",
+      "q8 @fade o6 f4 r4 |"
+    ],
+    "H": [
+      "q7 o4 a12 o5 c12 f12 a12 o6 c12 f12 |",
+      "q7 o5 e8 c8 o4 g8 o5 c8 |",
+      "q8 @fadeH o5 a4 r4 |"
+    ],
+    "B": [
+      "q6 o2 f8 o3 c8 o2 f8 o3 c8 |",
+      "q6 o2 c8 g8 c8 g8 |",
+      "q8 @fadeB o2 f4 r4 |"
+    ],
+    "D": [
+      "H8 H8 H8 S8 |",
+      "S16 S16 S8 S8 S8 |",
+      "C4 r4 |"
+    ]
+  },
+  "sections": [
+    {
+      "name": "J",
+      "bars": 3,
+      "harmony": "F C F",
+      "tracks": {
+        "lead": "L",
+        "harm": "H",
+        "bass": "B",
+        "drums": "D"
+      }
+    }
+  ],
+  "order": [
+    "J"
+  ],
+  "loop": null
+}

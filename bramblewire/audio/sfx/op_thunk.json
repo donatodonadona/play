@@ -1,0 +1,21 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "オープニング カット 9。筒が受け皿に落ちる「コトン」",
+  "wave": "triangle",
+  "env": {
+    "attack": 0,
+    "sustain": 20,
+    "punch": 0.9,
+    "decay": 200
+  },
+  "freq": 180,
+  "slide": -40,
+  "arp": {
+    "semis": -5,
+    "ms": 40
+  },
+  "volume": 0.6,
+  "priority": 60,
+  "maxInstances": 1,
+  "minIntervalMs": 150
+}

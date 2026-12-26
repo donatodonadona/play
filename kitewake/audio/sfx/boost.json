@@ -1,0 +1,93 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "ブースト（約 1.1 秒）。凧の推進器が吹かす: 低い唸り（のこぎり波 2 本の唸り、フィルタが開きながら上がる・歪み）+ 風の噴き出し（白色雑音の低域フィルタを開いていく、左右に開く）+ 胴の「ボッ」（正弦の点火）",
+  "layers": [
+    {
+      "wave": "saw",
+      "freq": 82,
+      "env": {
+        "attack": 30,
+        "sustain": 380,
+        "decay": 600,
+        "curve": 1.5
+      },
+      "slide": 10,
+      "drive": 0.5,
+      "lpf": {
+        "cutoff": 500,
+        "sweep": 1.6,
+        "resonance": 0.3
+      },
+      "gainDb": -4
+    },
+    {
+      "wave": "saw",
+      "freq": 82.8,
+      "env": {
+        "attack": 30,
+        "sustain": 380,
+        "decay": 600,
+        "curve": 1.5
+      },
+      "slide": 10,
+      "drive": 0.5,
+      "lpf": {
+        "cutoff": 500,
+        "sweep": 1.6,
+        "resonance": 0.3
+      },
+      "gainDb": -4,
+      "pan": 0.4
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 60,
+        "sustain": 380,
+        "decay": 650,
+        "curve": 1.6
+      },
+      "lpf": {
+        "cutoff": 700,
+        "sweep": 2.4,
+        "resonance": 0.2
+      },
+      "gainDb": -4,
+      "width": 10,
+      "jitter": {
+        "cutoff": 0.3
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 110,
+      "env": {
+        "attack": 0,
+        "sustain": 10,
+        "decay": 180,
+        "punch": 0.6,
+        "curve": 2.5
+      },
+      "slide": -60,
+      "drive": 0.3,
+      "gainDb": -3,
+      "send": 0
+    }
+  ],
+  "volume": 0.31,
+  "reverb": {
+    "size": 0.72,
+    "damp": 0.45,
+    "mix": 0.26,
+    "predelay": 14,
+    "lowCut": 260
+  },
+  "variants": 3,
+  "vary": {
+    "pitch": 0.4
+  },
+  "priority": 55,
+  "maxInstances": 1,
+  "minIntervalMs": 150
+}

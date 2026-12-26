@@ -1,0 +1,18 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "電気が切れて / 過負荷で落ちた（契約 12.5、0.5 秒）。しぼむ音: 矩形が加速しながら下がり、ゆっくり揺れ、高域が閉じていく。隙ができたことを知らせる大事な合図なので埋もれない音量",
+  "wave": "square",
+  "duty": 0.25,
+  "dutySweep": -0.3,
+  "env": { "attack": 0, "sustain": 180, "punch": 0.3, "decay": 320 },
+  "freq": 760,
+  "slide": -24,
+  "deltaSlide": -40,
+  "minFreq": 70,
+  "vibrato": { "depth": 0.8, "speed": 11 },
+  "lpf": { "cutoff": 4000, "sweep": -1.2 },
+  "volume": 0.26,
+  "priority": 80,
+  "maxInstances": 1,
+  "minIntervalMs": 200
+}

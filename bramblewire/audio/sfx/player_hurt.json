@@ -1,0 +1,13 @@
+{
+  "format": "gamekit-sfx/1",
+  "wave": "square",
+  "duty": 0.25,
+  "env": { "attack": 0, "sustain": 60, "punch": 0.3, "decay": 260 },
+  "freq": 520,
+  "slide": -40,
+  "vibrato": { "depth": 1.5, "speed": 24 },
+  "crush": { "rateHz": 11025 },
+  "volume": 0.3,
+  "priority": 90,
+  "maxInstances": 1
+}

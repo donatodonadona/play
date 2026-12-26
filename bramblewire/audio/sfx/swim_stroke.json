@@ -1,0 +1,14 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "泳ぎのひとかき（A3）。くぐもった水の押しを短く。立ち上がりをなだらかにし、低く小さく置いて連打で煩くしない",
+  "wave": "noise",
+  "env": { "attack": 30, "sustain": 25, "decay": 95 },
+  "freq": 6000,
+  "slide": -12,
+  "lpf": { "cutoff": 900, "sweep": 1.2, "resonance": 0.5 },
+  "hpf": { "cutoff": 220 },
+  "volume": 0.14,
+  "priority": 25,
+  "maxInstances": 1,
+  "minIntervalMs": 110
+}

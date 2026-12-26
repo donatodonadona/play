@@ -1,0 +1,15 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "継ぎ目へ鋲を撃つ（契約 12.5、0.1 秒）。主人公の shoot より低く硬い「キン」: 50% の矩形の下降 + 4 度上のはね",
+  "wave": "square",
+  "duty": 0.5,
+  "env": { "attack": 0, "sustain": 15, "punch": 0.6, "decay": 75 },
+  "freq": 990,
+  "slide": -120,
+  "arp": { "semis": 5, "ms": 20 },
+  "hpf": { "cutoff": 300 },
+  "volume": 0.2,
+  "priority": 55,
+  "maxInstances": 2,
+  "minIntervalMs": 60
+}

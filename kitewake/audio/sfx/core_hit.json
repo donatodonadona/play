@@ -1,0 +1,91 @@
+{
+  "format": "gamekit-sfx/2",
+  "notes": "ボス・中ボスの核への命中（効いた、約 0.6 秒）。水晶の核が鳴る明るい鐘「キャン！」: 正弦 1568Hz（G6）と非整数倍 2.76 倍の倍音（硝子の鐘の響き）+ 5 度上へ一瞬跳ぶ芯 + 頭の打撃（低い三角波の「コッ」と高域の雑音）+ 残響。clink / armor_thud（効かない）と取り違えない高さと長さ",
+  "layers": [
+    {
+      "wave": "sine",
+      "freq": 1568,
+      "env": {
+        "attack": 0,
+        "sustain": 10,
+        "decay": 520,
+        "curve": 2.6
+      },
+      "gainDb": -3,
+      "jitter": {
+        "semis": 0.6
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 4328,
+      "env": {
+        "attack": 0,
+        "sustain": 6,
+        "decay": 300,
+        "curve": 3.2
+      },
+      "gainDb": -11,
+      "pan": 0.3,
+      "jitter": {
+        "semis": 0.6
+      }
+    },
+    {
+      "wave": "sine",
+      "freq": 2349,
+      "env": {
+        "attack": 0,
+        "sustain": 4,
+        "decay": 160,
+        "curve": 3
+      },
+      "gainDb": -9,
+      "pan": -0.3,
+      "jitter": {
+        "semis": 0.6
+      }
+    },
+    {
+      "wave": "triangle",
+      "freq": 360,
+      "env": {
+        "attack": 0,
+        "sustain": 6,
+        "decay": 70,
+        "curve": 2
+      },
+      "slide": -300,
+      "gainDb": -5,
+      "send": 0
+    },
+    {
+      "wave": "noise",
+      "freq": 44000,
+      "env": {
+        "attack": 0,
+        "sustain": 2,
+        "decay": 24
+      },
+      "hpf": {
+        "cutoff": 3500
+      },
+      "gainDb": -6
+    }
+  ],
+  "volume": 0.867,
+  "reverb": {
+    "size": 0.72,
+    "damp": 0.45,
+    "mix": 0.26,
+    "predelay": 14,
+    "lowCut": 260
+  },
+  "variants": 4,
+  "vary": {
+    "pitch": 0.3
+  },
+  "priority": 75,
+  "maxInstances": 2,
+  "minIntervalMs": 45
+}

@@ -1,0 +1,14 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "地上・空中ダッシュ。噴射の短い息。ノイズを高い所から下げ、HPF で軽くする（足音の land と混ざらない）",
+  "wave": "noise",
+  "env": { "attack": 4, "sustain": 40, "punch": 0.5, "decay": 140 },
+  "freq": 16000,
+  "slide": -30,
+  "lpf": { "cutoff": 6000, "sweep": -2.5, "resonance": 0.35 },
+  "hpf": { "cutoff": 500 },
+  "volume": 0.16,
+  "priority": 45,
+  "maxInstances": 2,
+  "minIntervalMs": 50
+}

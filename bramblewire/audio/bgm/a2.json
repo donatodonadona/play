@@ -1,0 +1,200 @@
+{
+  "format": "gamekit-chip/1",
+  "title": "Insulator Hymn",
+  "notes": "A2 導管回廊。D マイナー（ナチュラル。属和音だけ A / A7 で導音 C# を使う）、112 BPM、4/4、イントロ無しの 40 小節を丸ごとループ（約 85.7 秒）。A(主題) → B(上行で溜める) → A'(主題の前半 4 小節をそのまま戻し、後半を変えて Dm に解決。2026-10-31 に主題の再現を足した: 1 周に主題の頭を 2 度聞かせて覚えさせる) → C(平行調 F へ寄って明るむ) → D(Gm-Bb の凪、Asus4-A で頭へ返す。通電ではベースが A の分散で駆け上がって頭へつなぐ)。休眠 = lead・pad・amb（旋律、波形メモリの分散和音、火花と葉擦れのノイズ）。通電 = それに motor（12.5% の 16 分の機械音）・bass（8 分の三角波）・kick・drums を足す。旋律と和声は pad までで閉じているので、休眠だけでも曲として立つように書いた。pad は全編 lead より下に置き、bass が抜けても低音の支えを pad の根音で持つ。",
+  "tempo": 112,
+  "meter": [4, 4],
+  "master": { "volume": 0.2 },
+  "delay": { "beats": 0.75, "feedback": 0.36, "mix": 0.55, "damp": 0.6 },
+
+  "channels": [
+    { "id": "lead",  "kind": "pulse",    "inst": "lead",   "volume": 1.0, "pan": 0 },
+    { "id": "pad",   "kind": "wave",     "inst": "pad",    "volume": 1.0, "pan": -0.35 },
+    { "id": "amb",   "kind": "noise",    "inst": "spark",  "volume": 1.0, "pan": 0.45 },
+    { "id": "motor", "kind": "pulse",    "inst": "motor",  "volume": 1.0, "pan": 0.3 },
+    { "id": "bass",  "kind": "triangle", "inst": "bass",   "volume": 1.0, "pan": 0 },
+    { "id": "kick",  "kind": "triangle", "inst": "kick",   "volume": 1.0, "pan": 0 },
+    { "id": "drums", "kind": "noise",    "inst": "hat",    "volume": 1.0, "pan": -0.15 }
+  ],
+
+  "arrangements": {
+    "dormant": ["lead", "pad", "amb"],
+    "powered": ["lead", "pad", "amb", "motor", "bass", "kick", "drums"]
+  },
+
+  "instruments": {
+    "lead":   { "wave": "pulse", "dutySeq": [50, 50, 25], "env": { "a": 3, "d": 320, "s": 0.58, "r": 130 }, "volume": 0.44, "vibrato": { "depth": 18, "rate": 5.2, "delay": 260 }, "delay": 0.26 },
+    "pad":    { "wave": "wave", "table": [8, 9, 11, 12, 13, 14, 15, 15, 15, 15, 14, 13, 12, 11, 9, 8, 7, 6, 4, 3, 2, 1, 0, 0, 0, 0, 1, 2, 3, 4, 6, 7], "env": { "a": 6, "d": 520, "s": 0.32, "r": 220 }, "volume": 0.34, "delay": 0.34 },
+    "spark":  { "wave": "noise", "noisePeriod": 2, "noise": "short", "env": { "a": 0, "d": 22, "s": 0, "r": 6 }, "volume": 0.11, "delay": 0.45 },
+    "rustle": { "wave": "noise", "noisePeriod": 9, "env": { "a": 70, "d": 320, "s": 0, "r": 80 }, "volume": 0.08 },
+    "motor":  { "wave": "pulse", "duty": 12.5, "env": { "a": 0, "d": 70, "s": 0.22, "r": 12 }, "volume": 0.17 },
+    "bass":   { "wave": "triangle", "env": { "a": 1, "d": 0, "s": 1, "r": 25 }, "volume": 0.62, "volSteps": 0 },
+    "kick":   { "wave": "triangle", "sweep": { "semis": 26, "ms": 50 }, "env": { "a": 0, "d": 120, "s": 0, "r": 10 }, "volume": 0.75, "volSteps": 0 },
+    "snare":  { "wave": "noise", "noisePeriod": 5, "sweep": { "semis": 10, "ms": 30 }, "env": { "a": 0, "d": 160, "s": 0, "r": 10 }, "volume": 0.34 },
+    "hat":    { "wave": "noise", "noisePeriod": 0, "env": { "a": 0, "d": 30, "s": 0, "r": 5 }, "volume": 0.15 },
+    "ohat":   { "wave": "noise", "noisePeriod": 0, "env": { "a": 0, "d": 140, "s": 0, "r": 20 }, "volume": 0.12 }
+  },
+
+  "kit": {
+    "T": { "inst": "spark" },
+    "R": { "inst": "rustle" },
+    "K": { "inst": "kick", "note": "a1" },
+    "S": { "inst": "snare" },
+    "H": { "inst": "hat" },
+    "O": { "inst": "ohat" }
+  },
+
+  "patterns": {
+    "L_ah": [
+      "q7 o4 d8 a8 o5 d4. c8 o4 a8 f8 |",
+      "o4 b-4. a8 g8 f8 d8 f8 |",
+      "o4 g4 c4 e8 f8 g8 b-8 |",
+      "o4 a2 r8 e8 a8 o5 c8 |"
+    ],
+    "L_ae": [
+      "q7 o5 d4. c8 o4 a8 f8 a8 o5 d8 |",
+      "o5 f4. e-8 d4 c8 d8 |",
+      "o4 b-4 o5 d4 g4. f8 |",
+      "o5 e2 c+4 o4 a4 |"
+    ],
+    "L_b": [
+      "q7 o5 d4 f4 d8 c8 o4 b-4 |",
+      "o5 e4 g4 e8 d8 c4 |",
+      "o5 f4. e8 d8 c8 d8 e8 |",
+      "o5 f2 a4 r4 |",
+      "o5 b-4. a8 g4 d4 |",
+      "o5 c4 d8 e8 g4 e4 |",
+      "o5 a4. g8 f4 c4 |",
+      "o5 c+2 o4 a4 e4 |"
+    ],
+    "L_a2e": [
+      "q7 o4 f4 a4 o5 d4 f4 |",
+      "o5 g4. f8 d4 o4 b-4 |",
+      "o4 a4 o5 c+4 e4 g4 |",
+      "o5 f2 d2 |"
+    ],
+    "L_c": [
+      "q7 o5 c4 f4 a4. g8 |",
+      "o5 g4 e4 c4 o4 g4 |",
+      "o4 b-8 o5 c8 d4 g4 d8 o4 b-8 |",
+      "o5 a2 f4 d4 |",
+      "o5 d4 f4 b-4. a8 |",
+      "o5 a8 g8 f4 c4 f4 |",
+      "o5 g4. a8 b-4 a8 g8 |",
+      "o5 a2 e4 c+4 |"
+    ],
+    "L_d": [
+      "q8 o4 g2. b-4 |",
+      "o5 d2. c8 o4 b-8 |",
+      "o5 f2. d8 c8 |",
+      "o4 b-1 |",
+      "o4 g4. a8 b-4 o5 d4 |",
+      "o5 g2 d4 o4 b-8 a8 |",
+      "o4 a4 o5 d4 e2 |",
+      "o5 c+2 e4 r4 |"
+    ],
+
+    "P_m":  "o3 d4 a4 o4 d4 f4 |",
+    "P_M":  "o3 d4 a4 o4 d4 f+4 |",
+    "P_7":  "o3 d4 a4 o4 c4 f+4 |",
+    "P_m8": "l8 o3 d a o4 d f a f d o3 a |",
+    "P_M8": "l8 o3 d a o4 d f+ a f+ d o3 a |",
+    "P_mw": "o3 d2 a4 o4 f4 |",
+    "P_Mw": "o3 d2 a4 o4 f+4 |",
+    "P_sw": "o3 d2 a4 o4 g4 |",
+
+    "E_a": ["r4 T16 r16 r8 r2 |", "r8 T16 T16 r4 R2 |"],
+    "E_b": ["R2 r8 T16 r16 r4 |", "r4 r16 T16 r8 T16 r16 T16 r16 r4 |"],
+
+    "M_m": "q5 l16 o3 d a o4 d o3 a d a o4 d o3 a d a o4 d o3 a d a o4 f o3 a |",
+    "M_M": "q5 l16 o3 d a o4 d o3 a d a o4 d o3 a d a o4 d o3 a d a o4 f+ o3 a |",
+    "M_s": "q5 l16 o3 d a o4 d o3 a d a o4 d o3 a d a o4 d o3 a d a o4 g o3 a |",
+
+    "B_8":  "q6 o2 d8 d8 o3 d8 o2 d8 d8 d8 o3 d8 o2 d8 |",
+    "B_8b": "q6 o2 d8 d8 a8 d8 o3 d8 o2 d8 a8 d8 |",
+    "B_h":  "q7 o2 d2 d4. d8 |",
+    "B_runA": "q6 o1 a8 o2 a8 o1 a8 o2 a8 c+8 e8 g8 c+8 |",
+
+    "K_a":    "K4 r4 K4 r8 K8 |",
+    "K_b":    "K4 r8 K8 K4 r8 K8 |",
+    "K_d":    "K2 r2 |",
+    "K_fill": "K8 K8 K8 K8 K16 K16 K16 K16 K8 K8 |",
+
+    "D_a":    "H8 H8 S8 H8 H8 H8 S8 H8 |",
+    "D_a2":   "H8 H16 H16 S8 H8 H8 H16 H16 S8 O8 |",
+    "D_c":    "O8 H8 S8 H8 O8 H8 S8 H8 |",
+    "D_d":    "r4 H4 r4 H4 |",
+    "D_fill": "S16 S16 H8 S8 H8 S16 S16 S16 S16 S8 S8 |"
+  },
+
+  "sections": [
+    {
+      "name": "A", "bars": 8,
+      "harmony": "Dm Bb C Am Dm Bb Gm A",
+      "tracks": {
+        "lead":  "L_ah L_ae",
+        "pad":   "P_m P_M-4 P_M-2 P_m-5 P_m P_M-4 P_m-7 P_M-5",
+        "amb":   "E_a E_b E_a E_b",
+        "motor": "M_m M_M-4 M_M-2 M_m-5 M_m M_M-4 M_m-7 M_M-5",
+        "bass":  "B_8 B_8-4 B_8-2 B_8-5 B_8 B_8-4 B_8+5 B_8b-5",
+        "kick":  "K_a*7 K_b",
+        "drums": "D_a*3 D_a2 D_a*3 D_a2"
+      }
+    },
+    {
+      "name": "B", "bars": 8,
+      "harmony": "Bb C Dm Dm Gm C F A",
+      "tracks": {
+        "lead":  "L_b",
+        "pad":   "P_M8-4 P_M8-2 P_m8 P_m8 P_m8-7 P_M8-2 P_M8-9 P_M8-5",
+        "amb":   "E_b E_a E_b E_a",
+        "motor": "M_M-4 M_M-2 M_m M_m M_m-7 M_M-2 M_M-9 M_M-5",
+        "bass":  "B_8b-4 B_8b-2 B_8 B_8b B_8+5 B_8-2 B_8+3 B_8b-5",
+        "kick":  "K_b*7 K_fill",
+        "drums": "D_a*3 D_a2 D_a*2 D_a2 D_fill"
+      }
+    },
+    {
+      "name": "A2", "bars": 8,
+      "harmony": "Dm Bb C Am Dm Bb A7 Dm",
+      "tracks": {
+        "lead":  "L_ah L_a2e",
+        "pad":   "P_m P_M-4 P_M-2 P_m-5 P_m P_M-4 P_7-5 P_m",
+        "amb":   "E_a E_b E_a E_b",
+        "motor": "M_m M_M-4 M_M-2 M_m-5 M_m M_M-4 M_M-5 M_m",
+        "bass":  "B_8 B_8-4 B_8-2 B_8-5 B_8 B_8-4 B_8b-5 B_8",
+        "kick":  "K_a*7 K_b",
+        "drums": "D_a*3 D_a2 D_a*3 D_a2"
+      }
+    },
+    {
+      "name": "C", "bars": 8,
+      "harmony": "F C Gm Dm Bb F Gm A",
+      "tracks": {
+        "lead":  "L_c",
+        "pad":   "P_M8-9 P_M8-2 P_m8-7 P_m8 P_M8-4 P_M8-9 P_m8-7 P_M8-5",
+        "amb":   "E_b E_a E_b E_a",
+        "motor": "M_M-9 M_M-2 M_m-7 M_m M_M-4 M_M-9 M_m-7 M_M-5",
+        "bass":  "B_8+3 B_8-2 B_8+5 B_8 B_8-4 B_8+3 B_8+5 B_8b-5",
+        "kick":  "K_b*7 K_fill",
+        "drums": "D_c*7 D_fill"
+      }
+    },
+    {
+      "name": "D", "bars": 8,
+      "harmony": "Gm Gm Bb Bb Gm Gm Asus4 A",
+      "tracks": {
+        "lead":  "L_d",
+        "pad":   "P_mw-7 P_mw-7 P_Mw-4 P_Mw-4 P_mw-7 P_mw-7 P_sw-5 P_Mw-5",
+        "amb":   "E_a E_b E_a E_b",
+        "motor": "M_m-7 M_m-7 M_M-4 M_M-4 M_m-7 M_m-7 M_s-5 M_M-5",
+        "bass":  "B_h+5 B_h+5 B_h-4 B_h-4 B_h+5 B_h+5 B_h-5 B_runA",
+        "kick":  "K_d*7 K_fill",
+        "drums": "D_d*6 D_a D_fill"
+      }
+    }
+  ],
+
+  "order": ["A", "B", "A2", "C", "D"],
+  "loop": "A"
+}

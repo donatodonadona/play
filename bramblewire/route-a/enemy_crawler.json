@@ -1,0 +1,64 @@
+{
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "anchor": [
+    16,
+    32
+  ],
+  "animations": {
+    "idle": {
+      "frames": [
+        0,
+        1
+      ],
+      "fps": 3,
+      "loop": true
+    },
+    "walk": {
+      "frames": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "windup": {
+      "frames": [
+        5,
+        6,
+        7
+      ],
+      "fps": 8,
+      "loop": false
+    },
+    "attack": {
+      "frames": [
+        8,
+        9
+      ],
+      "fps": 14,
+      "loop": true
+    },
+    "hurt": {
+      "frames": [
+        10,
+        11,
+        12
+      ],
+      "fps": 14,
+      "loop": false
+    },
+    "stunned": {
+      "frames": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "fps": 8,
+      "loop": true
+    }
+  }
+}

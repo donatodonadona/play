@@ -1,0 +1,19 @@
+{
+  "format": "gamekit-sfx/1",
+  "notes": "昇降機の走行音（契約 4.2・10.7。24 歩ごと・画面の近くだけ）。低い三角波の短い唸り。頻繁に鳴るので小さく",
+  "wave": "triangle",
+  "env": {
+    "attack": 10,
+    "sustain": 50,
+    "decay": 100
+  },
+  "freq": 78,
+  "vibrato": {
+    "depth": 0.5,
+    "speed": 24
+  },
+  "volume": 0.27,
+  "priority": 10,
+  "maxInstances": 1,
+  "minIntervalMs": 150
+}

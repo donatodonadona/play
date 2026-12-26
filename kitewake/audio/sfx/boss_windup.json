@@ -1,0 +1,174 @@
+{
+ "format": "gamekit-chip/1",
+ "title": "Cantor windup",
+ "notes": "ボスの攻撃の予兆（約 0.5 秒 + 余韻）。enemy_windup の大きい版: 聖歌隊の合唱と低い金管で C# 短三和音（ボス曲の主和音）を膨らませ、水晶の鐘が上で 5 度を鳴らし、ティンパニの根音で支える。全声部を毎秒 7 半音で上げて重く迫り上がる。鳴らす側が技ごとに pitch を替える。1 拍 = 0.5 秒（120 BPM・1/4 拍子）",
+ "tempo": 120,
+ "meter": [
+  1,
+  4
+ ],
+ "master": {
+  "volume": 0.268
+ },
+ "reverb": {
+  "size": 0.6,
+  "damp": 0.5,
+  "mix": 0.2,
+  "predelay": 10,
+  "lowCut": 280
+ },
+ "sfx": {
+  "priority": 70,
+  "maxInstances": 1,
+  "minIntervalMs": 150
+ },
+ "channels": [
+  {
+   "id": "choir",
+   "kind": "saw",
+   "inst": "choir",
+   "volume": 0.9,
+   "pan": 0
+  },
+  {
+   "id": "brass",
+   "kind": "saw",
+   "inst": "brass",
+   "volume": 0.85,
+   "pan": 0.2
+  },
+  {
+   "id": "glass",
+   "kind": "sine",
+   "inst": "glass",
+   "volume": 0.7,
+   "pan": -0.3
+  },
+  {
+   "id": "timp",
+   "kind": "sine",
+   "inst": "timp",
+   "volume": 0.7,
+   "pan": 0
+  }
+ ],
+ "instruments": {
+  "choir": {
+   "wave": "saw",
+   "chord": true,
+   "unison": {
+    "voices": 3,
+    "detune": 18,
+    "spread": 1
+   },
+   "filter": {
+    "type": "bp",
+    "cutoff": 820,
+    "q": 1.3,
+    "keytrack": 0.3
+   },
+   "env": {
+    "a": 120,
+    "d": 0,
+    "s": 1,
+    "r": 300
+   },
+   "vibrato": {
+    "depth": 13,
+    "rate": 5.3,
+    "delay": 200
+   },
+   "reverb": 0.7,
+   "volume": 0.9,
+   "slide": 7
+  },
+  "brass": {
+   "wave": "saw",
+   "chord": true,
+   "unison": {
+    "voices": 2,
+    "detune": 10,
+    "spread": 0.5
+   },
+   "filter": {
+    "cutoff": 650,
+    "q": 0.9,
+    "env": 2,
+    "attack": 40,
+    "decay": 340,
+    "sustain": 0.45,
+    "keytrack": 0.6
+   },
+   "env": {
+    "a": 60,
+    "d": 300,
+    "s": 0.8,
+    "r": 200
+   },
+   "reverb": 0.36,
+   "volume": 0.4,
+   "slide": 7
+  },
+  "glass": {
+   "wave": "sine",
+   "fm": {
+    "ratio": 2.76,
+    "index": 2.6,
+    "decay": 260,
+    "sustain": 0.15
+   },
+   "env": {
+    "a": 1,
+    "d": 800,
+    "s": 0,
+    "r": 350
+   },
+   "delay": 0.32,
+   "reverb": 0.6,
+   "volume": 0.32,
+   "chord": true,
+   "slide": 7
+  },
+  "timp": {
+   "wave": "sine",
+   "sweep": {
+    "semis": 2.5,
+    "ms": 50
+   },
+   "noiseMix": 0.07,
+   "drive": 0.12,
+   "env": {
+    "a": 1,
+    "d": 1000,
+    "s": 0,
+    "r": 250
+   },
+   "reverb": 0.42,
+   "volume": 0.85,
+   "slide": 7
+  }
+ },
+ "patterns": {
+  "choir": "q8 o4 {0 3 7 12} c+4 |",
+  "brass": "q8 o3 {0 3 7} c+4 |",
+  "glass": "q8 o5 {0 7} g+4 |",
+  "timp": "q8 o2 c+4 |"
+ },
+ "sections": [
+  {
+   "name": "J",
+   "bars": 1,
+   "harmony": "C#m",
+   "tracks": {
+    "choir": "choir",
+    "brass": "brass",
+    "glass": "glass",
+    "timp": "timp"
+   }
+  }
+ ],
+ "order": [
+  "J"
+ ],
+ "loop": null
+}
